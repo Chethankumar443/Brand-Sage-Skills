@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://chethankumar443.github.io/ai-optimization-ledger/sitemap.xml

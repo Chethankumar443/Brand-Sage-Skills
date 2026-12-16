@@ -1,0 +1,8 @@
+# Reference material used while writing the brand foundations; not part of the skill.
+Brand-building-skills/
+
+# Local junk
+.DS_Store
+Thumbs.db
+node_modules/
+*.log

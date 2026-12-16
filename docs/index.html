@@ -1,0 +1,358 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Optimization Ledger — Free AEO, GEO &amp; SEO Agent Skill (MIT, open source)</title>
+<meta name="description" content="Free, open-source Agent Skill for AEO, GEO and SEO. Turns your brand documents into seo-geo.md, then audits AI search visibility, crawler access, schema and content — with evidence IDs and no API keys.">
+<meta name="author" content="Chethan Kumar Jagadish Ulavi">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://chethankumar443.github.io/ai-optimization-ledger/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AI Optimization Ledger">
+<meta property="og:title" content="AI Optimization Ledger — Free AEO, GEO &amp; SEO Agent Skill">
+<meta property="og:description" content="A free, MIT-licensed Agent Skill that learns your brand once into seo-geo.md, then audits AI search visibility, crawler access, schema, keyword maps and content — honestly.">
+<meta property="og:url" content="https://chethankumar443.github.io/ai-optimization-ledger/">
+<meta property="og:license" content="https://github.com/Chethankumar443/ai-optimization-ledger/blob/main/LICENSE">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="AI Optimization Ledger — Free AEO, GEO &amp; SEO Agent Skill">
+<meta name="twitter:description" content="Free, open-source AEO + GEO + SEO Agent Skill with persistent brand memory in seo-geo.md. Plain Markdown. No scripts, no API keys.">
+<style>
+  :root {
+    --ink: #111827;
+    --muted: #4b5563;
+    --paper: #f9fafb;
+    --card: #ffffff;
+    --line: #e5e7eb;
+    --signal: #0f766e;
+    --signal-dark: #115e59;
+    --code-bg: #f3f4f6;
+    --max: 920px;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    font-family: Inter, "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif;
+    color: var(--ink);
+    background: var(--card);
+    line-height: 1.65;
+    font-size: 17px;
+  }
+  a { color: var(--signal-dark); text-decoration-thickness: 1px; text-underline-offset: 2px; }
+  a:hover { color: var(--ink); }
+  .wrap { max-width: var(--max); margin: 0 auto; padding: 0 22px; }
+  header.site {
+    border-bottom: 1px solid var(--line);
+    background: rgba(255,255,255,.94);
+    position: sticky; top: 0; z-index: 10;
+    backdrop-filter: saturate(140%) blur(6px);
+  }
+  header.site .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 62px; }
+  .brand { font-weight: 700; letter-spacing: -0.01em; font-size: 1rem; color: var(--ink); text-decoration: none; }
+  nav.main a { margin-left: 16px; font-size: .93rem; text-decoration: none; color: var(--muted); }
+  nav.main a:hover { color: var(--ink); }
+  @media (max-width: 640px) { nav.main a:nth-child(n+4) { display: none; } }
+  .hero { padding: 64px 0 40px; background: linear-gradient(180deg, #ffffff 0%, var(--paper) 100%); border-bottom: 1px solid var(--line); }
+  .eyebrow { margin: 0 0 12px; font-size: .82rem; letter-spacing: .08em; text-transform: uppercase; color: var(--signal-dark); font-weight: 700; }
+  h1 { margin: 0 0 10px; font-size: clamp(2.1rem, 5.4vw, 3.25rem); line-height: 1.08; letter-spacing: -0.025em; }
+  .tagline { margin: 0 0 22px; font-size: clamp(1.1rem, 2.4vw, 1.3rem); color: var(--muted); font-weight: 500; }
+  .lead { font-size: 1.08rem; max-width: 760px; margin: 0 0 26px; }
+  .cta { display: flex; flex-wrap: wrap; gap: 12px; margin: 0 0 14px; }
+  .btn { display: inline-block; padding: 11px 18px; border-radius: 8px; font-weight: 650; font-size: .96rem; text-decoration: none; border: 1px solid var(--ink); }
+  .btn.primary { background: var(--ink); color: #ffffff; }
+  .btn.primary:hover { background: #1f2937; color: #fff; }
+  .btn.ghost { background: #fff; color: var(--ink); border-color: var(--line); }
+  .btn.ghost:hover { border-color: var(--ink); color: var(--ink); }
+  .meta-line { font-size: .9rem; color: var(--muted); margin: 0; }
+  main section { padding: 46px 0; border-bottom: 1px solid var(--line); }
+  main section:last-of-type { border-bottom: 0; }
+  h2 { font-size: clamp(1.45rem, 3vw, 1.9rem); line-height: 1.2; letter-spacing: -0.015em; margin: 0 0 10px; }
+  h3 { font-size: 1.1rem; margin: 26px 0 8px; letter-spacing: -0.005em; }
+  p { margin: 0 0 14px; }
+  .answer { font-size: 1.06rem; }
+  table { width: 100%; border-collapse: collapse; margin: 16px 0 8px; font-size: .95rem; }
+  th, td { text-align: left; vertical-align: top; padding: 10px 12px; border-bottom: 1px solid var(--line); }
+  th { background: var(--paper); font-weight: 650; white-space: nowrap; }
+  .table-scroll { overflow-x: auto; }
+  .facts th { width: 190px; }
+  ol.steps { counter-reset: step; list-style: none; padding: 0; margin: 18px 0 0; }
+  ol.steps li { position: relative; padding: 0 0 18px 46px; }
+  ol.steps li::before {
+    counter-increment: step; content: counter(step);
+    position: absolute; left: 0; top: 1px; width: 30px; height: 30px; border-radius: 50%;
+    background: var(--ink); color: #fff; font-weight: 700; font-size: .9rem; display: grid; place-items: center;
+  }
+  ol.steps li strong { display: block; margin-bottom: 2px; }
+  pre { background: var(--code-bg); border: 1px solid var(--line); border-radius: 8px; padding: 14px 16px; overflow-x: auto; font-size: .88rem; line-height: 1.55; margin: 10px 0 16px; }
+  code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; font-size: .9em; }
+  pre code { font-size: 1em; }
+  .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; margin: 20px 0 4px; }
+  .card { border: 1px solid var(--line); border-radius: 10px; padding: 16px 18px; background: var(--card); }
+  .card h3 { margin: 0 0 6px; font-size: 1rem; }
+  .card p { margin: 0; font-size: .94rem; color: var(--muted); }
+  .faq details { border-bottom: 1px solid var(--line); padding: 14px 0; }
+  .faq details:first-of-type { border-top: 1px solid var(--line); }
+  .faq summary { cursor: pointer; font-weight: 650; font-size: 1.02rem; }
+  .faq details p { margin: 10px 0 2px; color: #1f2937; }
+  .note { background: var(--paper); border-left: 3px solid var(--signal); padding: 14px 16px; border-radius: 0 8px 8px 0; font-size: .95rem; }
+  ul.clean { padding-left: 20px; margin: 12px 0 4px; }
+  ul.clean li { margin-bottom: 7px; }
+  footer.site { padding: 34px 0 46px; background: var(--paper); border-top: 1px solid var(--line); font-size: .92rem; color: var(--muted); }
+  footer.site a { color: var(--ink); }
+  .footer-links { display: flex; flex-wrap: wrap; gap: 8px 18px; margin: 0 0 10px; }
+  .skip { position: absolute; left: -9999px; }
+  .skip:focus { left: 12px; top: 10px; background: #fff; padding: 8px 12px; z-index: 20; }
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://chethankumar443.github.io/ai-optimization-ledger/#website",
+      "url": "https://chethankumar443.github.io/ai-optimization-ledger/",
+      "name": "AI Optimization Ledger",
+      "description": "Free, open-source AEO, GEO and SEO Agent Skill with persistent brand memory in seo-geo.md.",
+      "inLanguage": "en",
+      "publisher": { "@id": "https://chethankumar443.github.io/ai-optimization-ledger/#author" }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://chethankumar443.github.io/ai-optimization-ledger/#software",
+      "name": "AI Optimization Ledger",
+      "alternateName": "ai-optimization-ledger",
+      "applicationCategory": "BusinessApplication",
+      "applicationSubCategory": "SEO, AEO and GEO Agent Skill",
+      "operatingSystem": "Any Agent Skills host: Claude Code, Codex, Cursor, OpenCode, Antigravity",
+      "description": "Free, MIT-licensed Agent Skill for SEO, AEO (Answer Engine Optimization) and GEO (Generative Engine Optimization). Builds a persistent brand profile in seo-geo.md, then audits visibility, AI crawler access, schema, keyword maps and content, runs honest experiments, and writes back what changed.",
+      "url": "https://chethankumar443.github.io/ai-optimization-ledger/",
+      "downloadUrl": "https://github.com/Chethankumar443/ai-optimization-ledger",
+      "codeRepository": "https://github.com/Chethankumar443/ai-optimization-ledger",
+      "softwareVersion": "2.1.0",
+      "datePublished": "2026-12-17",
+      "license": "https://github.com/Chethankumar443/ai-optimization-ledger/blob/main/LICENSE",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "author": { "@id": "https://chethankumar443.github.io/ai-optimization-ledger/#author" },
+      "keywords": "AEO, GEO, SEO, Answer Engine Optimization, Generative Engine Optimization, AI search visibility, AI Overviews, ChatGPT visibility, Agent Skills, Claude Code skill, Codex skill, brand profile"
+    },
+    {
+      "@type": "Person",
+      "@id": "https://chethankumar443.github.io/ai-optimization-ledger/#author",
+      "name": "Chethan Kumar Jagadish Ulavi",
+      "url": "https://github.com/Chethankumar443",
+      "sameAs": ["https://github.com/Chethankumar443"]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="/ai-optimization-ledger/">AI Optimization Ledger</a>
+    <nav class="main" aria-label="Main">
+      <a href="#what-it-does">What it does</a>
+      <a href="#install">Install</a>
+      <a href="#playbooks">Playbooks</a>
+      <a href="#faq">FAQ</a>
+      <a href="https://github.com/Chethankumar443/ai-optimization-ledger">GitHub</a>
+    </nav>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap">
+    <p class="eyebrow">Free &amp; open source &middot; MIT &middot; Plain Markdown</p>
+    <h1>AI Optimization Ledger</h1>
+    <p class="tagline">Be the answer. Keep the record.</p>
+    <p class="lead"><strong>AI Optimization Ledger is a free, open-source Agent Skill for AEO (Answer Engine Optimization), GEO (Generative Engine Optimization) and SEO.</strong> It turns your brand's own documents into one persistent profile, <code>seo-geo.md</code>, so every audit, rewrite, schema fix, keyword map, question set and content brief starts from knowing who you are &mdash; and every run writes back what changed, with evidence IDs and dated recheck notes.</p>
+    <div class="cta">
+      <a class="btn primary" href="#install">Install the skill</a>
+      <a class="btn ghost" href="https://github.com/Chethankumar443/ai-optimization-ledger">View on GitHub</a>
+    </div>
+    <p class="meta-line">v2.1.0 &middot; Last reviewed 2026-12-17 &middot; Author: Chethan Kumar Jagadish Ulavi &middot; No scripts, no API keys, no subscriptions</p>
+  </div>
+</div>
+
+<main id="main">
+  <section id="overview" aria-labelledby="overview-h">
+    <div class="wrap">
+      <h2 id="overview-h">What is AI Optimization Ledger?</h2>
+      <p class="answer">It is a single installable skill folder that teaches your existing AI agent how to run an honest search and AI-answer visibility program for a brand. You drop the brand's documents (site copy, notes, product pages, past audits) in a project folder, ask the agent to set up the profile, and it writes <code>seo-geo.md</code> at the project root. From then on, every task reads that file first, follows a focused playbook, checks the live pages with the agent's own tools, and updates the profile at the end.</p>
+      <div class="table-scroll">
+        <table class="facts">
+          <tbody>
+            <tr><th>What it is</th><td>One Agent Skill (plain Markdown) for SEO, AEO and GEO, with persistent brand memory</td></tr>
+            <tr><th>Price</th><td>Free. MIT license. No account, no API key, no subscription</td></tr>
+            <tr><th>Works with</th><td>Claude Code, Codex, Cursor, OpenCode, Antigravity and other Agent Skills hosts</td></tr>
+            <tr><th>Requires</th><td>An agent that can read/write files and fetch web pages. Nothing else</td></tr>
+            <tr><th>Memory file</th><td><code>seo-geo.md</code> &mdash; visible, editable Markdown in your project</td></tr>
+            <tr><th>Version</th><td>2.1.0 (2026-12-17)</td></tr>
+            <tr><th>Author</th><td>Chethan Kumar Jagadish Ulavi (<a href="https://github.com/Chethankumar443">@Chethankumar443</a>)</td></tr>
+            <tr><th>Repository</th><td><a href="https://github.com/Chethankumar443/ai-optimization-ledger">github.com/Chethankumar443/ai-optimization-ledger</a></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section id="what-it-does" aria-labelledby="what-h">
+    <div class="wrap">
+      <h2 id="what-h">What it does</h2>
+      <p class="answer">The skill runs one loop: learn the brand once, act from that knowledge every time, and write back what changed. It does not run scripts or call paid APIs; it uses whatever tools your agent already has.</p>
+      <ol class="steps">
+        <li><strong>Learns your brand once.</strong> You point your agent at your documents and ask it to set up your brand profile. It reads what is there, asks only for real gaps, and writes <code>seo-geo.md</code>: brand facts, audience, voice, competitors, canonical facts, a frozen buyer question set, keyword clusters and history. It never invents a fact; unknowns are marked <code>TO CONFIRM</code>.</li>
+        <li><strong>Audits visibility honestly.</strong> The visibility audit checks raw HTML, robots.txt, indexability, rendering, answer fit, evidence, entity markup and presence. Every finding and every score point cites an evidence ID from an evidence ledger, and anything unmeasured is marked &ldquo;not measured&rdquo;. A blind-answer test shows whether a page can answer a buyer question on its own.</li>
+        <li><strong>Checks access and entity markup.</strong> It parses robots.txt for search, answer and training crawlers separately, checks Search Console AI controls and rendering, verifies crawler hits in server logs where shared, validates JSON-LD field by field against the visible page, and generates schema from verified facts only.</li>
+        <li><strong>Shapes content and plans pages.</strong> It rewrites pages answer-first, runs an editorial content-shape check, keeps numbers source-backed, applies a three-tier quote rule, and writes answer-first content briefs. A keyword research playbook builds prioritized topic clusters from free sources without inventing search volume.</li>
+        <li><strong>Measures without theatre.</strong> A frozen question set with stable IDs and <code>k/n</code> runs tracks whether assistants name, cite or recommend the brand. A migration guard protects URLs through a redesign or replatform. An experiment playbook pre-registers one change with test and control pages and reports &ldquo;worked&rdquo;, &ldquo;no detectable effect&rdquo;, &ldquo;inconclusive&rdquo; or &ldquo;made it worse&rdquo;.</li>
+        <li><strong>Writes back.</strong> Every run updates <code>seo-geo.md</code>: history, findings, actions, recheck dates. The next session starts smarter than the last.</li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="install" aria-labelledby="install-h">
+    <div class="wrap">
+      <h2 id="install-h">Install</h2>
+      <p class="answer">Pick one option. The first works for every supported host and installs the skill from the repository's <code>skills/ai-optimization-ledger/</code> folder.</p>
+
+      <h3>Option A &mdash; <code>npx skills</code> (recommended for any host)</h3>
+<pre><code># install into the current project
+npx skills add Chethankumar443/ai-optimization-ledger
+
+# or install globally for all your projects
+npx skills add Chethankumar443/ai-optimization-ledger --global</code></pre>
+
+      <h3>Option B &mdash; Claude Code plugin marketplace</h3>
+<pre><code>claude plugin marketplace add Chethankumar443/ai-optimization-ledger
+claude plugin install ai-optimization-ledger@ai-optimization-ledger</code></pre>
+
+      <h3>Option C &mdash; copy the folder by hand</h3>
+      <p>Copy <code>skills/ai-optimization-ledger/</code> into your agent's skills directory. One copy in <code>.agents/skills/ai-optimization-ledger/</code> works for Antigravity, OpenCode, Codex and most hosts that follow the open Agent Skills standard. Claude Code uses <code>.claude/skills/ai-optimization-ledger/</code>.</p>
+      <p class="note">Full install table, per-host folder paths and examples are in the <a href="https://github.com/Chethankumar443/ai-optimization-ledger#install">README</a>.</p>
+    </div>
+  </section>
+
+  <section id="playbooks" aria-labelledby="playbooks-h">
+    <div class="wrap">
+      <h2 id="playbooks-h">Playbooks inside the skill</h2>
+      <p class="answer">Each playbook is a reference file the agent loads only when a task needs it. The hub file carries the hard rules: brand file first, evidence IDs, one readiness score, no fabricated platform numbers, no manipulation.</p>
+      <div class="table-scroll">
+        <table>
+          <thead><tr><th>Playbook</th><th>Use it for</th><th>What you get</th></tr></thead>
+          <tbody>
+            <tr><td><code>onboarding.md</code></td><td>Set up, rebuild or refresh the brand profile from documents</td><td><code>seo-geo.md</code> written from real sources, gaps listed as questions</td></tr>
+            <tr><td><code>visibility-audit.md</code></td><td>Audit a page or a whole site for search and AI-answer visibility</td><td>Answer Readiness Score (readiness heuristic), findings with evidence IDs, blind-answer test, answer probe</td></tr>
+            <tr><td><code>ai-access.md</code></td><td>Crawler access, robots.txt, rendering, llms.txt, Search Console AI controls, server-log hit checks</td><td>Exact directives, verification steps, what could not be checked</td></tr>
+            <tr><td><code>structured-data.md</code></td><td>Validate, fix or generate Schema.org JSON-LD</td><td>Schema inventory, validation, parity check against the visible page, ready JSON-LD</td></tr>
+            <tr><td><code>answer-content.md</code></td><td>Score, rewrite or clean up page content</td><td>Content scorecard, before/after passages, content shape check (not an AI detector)</td></tr>
+            <tr><td><code>answer-brief.md</code></td><td>Plan a new page or improve an existing one</td><td>Answer-first content brief with proof needed and what not to claim</td></tr>
+            <tr><td><code>keyword-research.md</code></td><td>Find ranking keywords and topic clusters from free sources</td><td>Prioritized keyword map (0&ndash;125 heuristic), clusters mapped to pages, no invented volume</td></tr>
+            <tr><td><code>question-set.md</code></td><td>Track AI visibility with a fixed buyer question set</td><td>Stable IDs, intent mix, CSV, how to run with <code>k/n</code> repeats</td></tr>
+            <tr><td><code>change-guard.md</code></td><td>Guard a migration, redesign or replatform</td><td>No-JS baseline, redirect map review, post-launch parity, robots diff</td></tr>
+            <tr><td><code>experiments-and-attribution.md</code></td><td>Test whether a change worked; attribute business results honestly</td><td>Pre-registered test plan, test/control readout, attribution ladder</td></tr>
+            <tr><td><code>policy-refresh.md</code></td><td>Refresh crawler, schema and Search Console facts</td><td>Dated volatile-facts table, primary-source watchlist, change report</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section id="why" aria-labelledby="why-h">
+    <div class="wrap">
+      <h2 id="why-h">Why it is different from other GEO and SEO skills</h2>
+      <p class="answer">Most AI-search skills give you a score, a long checklist or a script. AI Optimization Ledger is built around memory and honest measurement: the brand profile persists between sessions, and every claim is tied to something the agent actually checked.</p>
+      <div class="cards">
+        <div class="card"><h3>One memory, read and written</h3><p><code>seo-geo.md</code> is read before every task and updated after it. You never re-explain the brand to a new session.</p></div>
+        <div class="card"><h3>Evidence before findings</h3><p>Every finding and every score point cites an evidence ID. Verified, directional and not-measured evidence are kept apart.</p></div>
+        <div class="card"><h3>No invented platform scores</h3><p>No fake &ldquo;ChatGPT 68/100&rdquo;. Without a real measurement tool, presence is reported as a labelled web-search proxy with counts.</p></div>
+        <div class="card"><h3>Dated, source-backed rules</h3><p>2026 platform facts cite operator documentation, and a refresh protocol keeps them current with a review date.</p></div>
+        <div class="card"><h3>Measurement you can defend</h3><p>Frozen question sets, three-run probes, blind-answer tests, schema parity and pre-registered experiments.</p></div>
+        <div class="card"><h3>Zero dependencies</h3><p>Plain Markdown. No scripts, no keys, no vendor lock-in. Works wherever the agent can read files and fetch pages.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-h">
+    <div class="wrap">
+      <h2 id="faq-h">Frequently asked questions</h2>
+      <div class="faq">
+        <details open>
+          <summary>Is AI Optimization Ledger free?</summary>
+          <p>Yes. It is free and open source under the MIT license. There is no paid tier, no account and no API key. Your agent's own model and web-search usage is billed by whoever provides your agent.</p>
+        </details>
+        <details>
+          <summary>What is the difference between SEO, AEO and GEO?</summary>
+          <p>SEO (Search Engine Optimization) is about being found and ranked in classic search results. AEO (Answer Engine Optimization) is about being the direct answer to a question &mdash; in featured snippets, local results and AI assistants. GEO (Generative Engine Optimization) is about being included, cited and recommended in AI-generated answers such as Google AI Overviews, AI Mode, ChatGPT, Perplexity, Claude and Copilot. The three share most of their foundation: pages that can be crawled, render without JavaScript, answer a real question clearly and show evidence. This skill treats them as one discipline.</p>
+        </details>
+        <details>
+          <summary>Which AI agents does the skill work with?</summary>
+          <p>Any host that follows the open Agent Skills format, including Claude Code, Codex, Cursor, OpenCode and Antigravity. The skill is plain Markdown, so it needs no runtime and no special tools beyond file access and web fetching.</p>
+        </details>
+        <details>
+          <summary>Does it need API keys or paid SEO tools?</summary>
+          <p>No. The core workflow uses only the host agent's tools: reading and writing files, fetching pages, web search and running code. If your host already has Search Console access, a browser tool or paid keyword data, the skill may use it as a sharper evidence source and says so; third-party numbers are recorded with the tool name and date.</p>
+        </details>
+        <details>
+          <summary>Does it guarantee AI citations or rankings?</summary>
+          <p>No, and it will not pretend to. It fixes what is controllable (crawler access, clear answer structure, evidence, entity consistency, tracking) and says plainly what is not (what any model answers). It also refuses manipulation such as cloaking, hidden text, fake reviews or prompt injection aimed at models.</p>
+        </details>
+        <details>
+          <summary>How does it measure whether ChatGPT or Perplexity cites a brand?</summary>
+          <p>It builds a frozen set of buyer questions with stable IDs and intent types (vendor selection, comparison, specific need, educational, plus separate brand-validation questions). The questions are run on each engine at least three times per check date and logged as counts (<code>k/n</code>) for three separate things: whether the brand is named, whether its own domain is cited, and whether it is recommended. Without a real assistant tool it uses a clearly labelled web-search proxy and never fabricates a platform score.</p>
+        </details>
+        <details>
+          <summary>Does adding llms.txt help AI search visibility?</summary>
+          <p>Google's documentation says Google Search ignores <code>llms.txt</code> and similar AI text files: they neither help nor hurt Google visibility. No major AI search system has confirmed using it. The skill reports llms.txt as optional and never scores it; it can still generate a short valid one if you want the optionality for non-Google tools.</p>
+        </details>
+        <details>
+          <summary>How is it different from paid AI-visibility trackers?</summary>
+          <p>Trackers show you a dashboard of mentions across assistants; they tell you the score, not what to change. AI Optimization Ledger works on the pages and entity facts you control, explains the evidence behind each finding, gives exact fixes, and keeps the record in <code>seo-geo.md</code>. If you use a tracker, its export can be added as a data source.</p>
+        </details>
+        <details>
+          <summary>What is seo-geo.md?</summary>
+          <p>It is a plain Markdown file at your project root that acts as the brand's memory: brand snapshot, audience, positioning, canonical facts, voice, profiles, a frozen buyer question set, keyword clusters, competitors, access policy, visibility history, probe log, findings, actions, open questions, recheck schedule and an experiments log. You can open and edit it at any time.</p>
+        </details>
+        <details>
+          <summary>Can I use it for my clients or my own website?</summary>
+          <p>Yes. Run it in each client's project folder with its own <code>seo-geo.md</code>. The MIT license lets you use, modify and share it, provided the copyright notice is kept.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="limits" aria-labelledby="limits-h">
+    <div class="wrap">
+      <h2 id="limits-h">Honest limits</h2>
+      <ul class="clean">
+        <li>It is a skill: instructions the agent follows, not enforced software.</li>
+        <li>It does not execute JavaScript. Rendering checks compare raw HTML with what the user sees or shares; rendered comparison is &ldquo;not checked&rdquo; when no tool can render.</li>
+        <li>It does not estimate how often buyers ask an AI a question; no assistant publishes that volume. Keyword priority uses a published heuristic, not invented search volume.</li>
+        <li>It reports what it actually checked. Proxies are labelled as proxies, and anything unmeasurable is listed under &ldquo;Not measured&rdquo;.</li>
+        <li>It cannot force any AI system to recommend you, and it refuses cloaking, hidden text, fake reviews and prompt injection aimed at models.</li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="footer-links">
+      <a href="https://github.com/Chethankumar443/ai-optimization-ledger">GitHub repository</a>
+      <a href="https://github.com/Chethankumar443/ai-optimization-ledger/blob/main/README.md">README</a>
+      <a href="https://github.com/Chethankumar443/ai-optimization-ledger/releases">Releases</a>
+      <a href="https://github.com/Chethankumar443/ai-optimization-ledger/blob/main/LICENSE">MIT License</a>
+      <a href="https://github.com/Chethankumar443">@Chethankumar443</a>
+    </div>
+    <p>AI Optimization Ledger v2.1.0. Author and owner: Chethan Kumar Jagadish Ulavi. MIT License &copy; 2026. Last reviewed 2026-12-17.</p>
+  </div>
+</footer>
+</body>
+</html>

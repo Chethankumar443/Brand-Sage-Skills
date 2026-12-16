@@ -1,0 +1,19 @@
+# AI Optimization Ledger
+
+> Free, open-source (MIT) Agent Skill for AEO (Answer Engine Optimization), GEO (Generative Engine Optimization) and SEO. It turns a brand's documents into one persistent Markdown profile, seo-geo.md, then audits visibility, AI crawler access, schema and content, builds keyword maps and frozen buyer question sets, guards site migrations, runs honest experiments, and writes back what changed using the host agent's own tools. No scripts, no API keys, no subscriptions.
+
+## Core pages
+
+- [Overview](https://chethankumar443.github.io/ai-optimization-ledger/): what the skill does, install options, playbooks, FAQ and honest limits.
+- [GitHub repository](https://github.com/Chethankumar443/ai-optimization-ledger): source, README, skill files, releases and license.
+- [README](https://github.com/Chethankumar443/ai-optimization-ledger/blob/main/README.md): install for every host, usage examples and repository layout.
+- [Skill file](https://github.com/Chethankumar443/ai-optimization-ledger/blob/main/skills/ai-optimization-ledger/SKILL.md): the hub rules, routing table and quality gate.
+- [License](https://github.com/Chethankumar443/ai-optimization-ledger/blob/main/LICENSE): MIT (c) 2026 Chethan Kumar Jagadish Ulavi.
+
+## Key facts
+
+- Author: Chethan Kumar Jagadish Ulavi (@Chethankumar443)
+- Version: 2.1.0 (last reviewed 2026-12-17)
+- Price: free, MIT license
+- Works with: Claude Code, Codex, Cursor, OpenCode, Antigravity and other Agent Skills hosts
+- Install: `npx skills add Chethankumar443/ai-optimization-ledger`

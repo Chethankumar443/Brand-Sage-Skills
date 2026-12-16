@@ -1,0 +1,33 @@
+{
+  "name": "ai-optimization-ledger",
+  "description": "AI Optimization Ledger: brand-aware SEO, AEO and GEO skill for any Agent Skills host. Plain Markdown, no scripts, no API keys.",
+  "owner": {
+    "name": "Chethan Kumar Jagadish Ulavi",
+    "url": "https://github.com/Chethankumar443"
+  },
+  "plugins": [
+    {
+      "name": "ai-optimization-ledger",
+      "source": "./",
+      "description": "Brand-aware SEO, AEO and GEO skill with persistent brand memory in seo-geo.md. Learns the brand once from its own documents, then audits visibility, AI crawler access, schema and content, builds buyer question sets, guards migrations, tests changes honestly and writes back what changed.",
+      "version": "2.1.0",
+      "author": {
+        "name": "Chethan Kumar Jagadish Ulavi",
+        "url": "https://github.com/Chethankumar443"
+      },
+      "homepage": "https://github.com/Chethankumar443/ai-optimization-ledger",
+      "repository": "https://github.com/Chethankumar443/ai-optimization-ledger",
+      "license": "MIT",
+      "keywords": [
+        "seo",
+        "aeo",
+        "geo",
+        "ai-search",
+        "structured-data",
+        "brand-profile",
+        "ai-visibility",
+        "site-migration"
+      ]
+    }
+  ]
+}
