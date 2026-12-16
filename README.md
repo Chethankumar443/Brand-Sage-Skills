@@ -8,7 +8,7 @@ No scripts. No API keys. No subscriptions. Just Markdown, run by the agent you a
 
 [Website](https://chethankumar443.github.io/ai-optimization-ledger/) · [Install](#install) · [Use](#use) · [Playbooks](#playbooks) · [FAQ](#faq) · [License](#license)
 
-Author and owner: **Chethan Kumar Jagadish Ulavi** ([@Chethankumar443](https://github.com/Chethankumar443)). License: MIT. Version: 2.1.0 (last reviewed 2026-12-17).
+Author and owner: **Chethan Kumar Jagadish Ulavi** ([@Chethankumar443](https://github.com/Chethankumar443)). License: MIT. Version: 2.1.1 (last reviewed 2026-12-17).
 
 ## What is AI Optimization Ledger?
 
@@ -22,7 +22,7 @@ Works with Claude Code, Codex, Cursor, OpenCode, Antigravity and other Agent Ski
 | **Price** | Free. MIT license. No account, no API key, no subscription |
 | **Requires** | An agent that can read/write files and fetch web pages |
 | **Memory file** | `seo-geo.md` in your project root — visible and editable |
-| **Version** | 2.1.0 (2026-12-17) |
+| **Version** | 2.1.1 (2026-12-17) |
 
 ## What it does
 

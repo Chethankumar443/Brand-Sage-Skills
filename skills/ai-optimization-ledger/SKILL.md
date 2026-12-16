@@ -1,23 +1,24 @@
 ---
 name: ai-optimization-ledger
 description: >-
-  Brand-aware SEO, AEO (Answer Engine Optimization) and GEO (Generative Engine
-  Optimization) skill with persistent brand memory in seo-geo.md. Use to set
-  up or refresh a brand profile from documents; audit how a brand is found,
-  understood and cited in Google AI Overviews, AI Mode, ChatGPT, Perplexity,
-  Claude, Copilot, Gemini or classic search; check AI crawler access
-  (robots.txt, rendering, llms.txt, Search Console AI controls); validate or
-  generate Schema.org JSON-LD; rewrite content answer-ready; find ranking
-  keywords and topic clusters; build a fixed buyer question set; guard a
-  migration or redesign; test whether a change worked; write a content brief;
-  or refresh GEO rules. Triggers: AEO, GEO, SEO, AI search visibility, AI
-  citations, AI Overviews, ChatGPT visibility, seo-geo.md, brand profile,
-  schema, structured data, JSON-LD, E-E-A-T, AI crawlers, answer engine,
-  keyword research, keyword map, topic clusters, AI visibility tracking,
-  prompt set, site migration, did it work, AI attribution.
+  SEO, AEO (Answer Engine Optimization) and GEO (Generative Engine
+  Optimization) skill with persistent brand memory in seo-geo.md. Brand profile
+  setup/refresh from documents; visibility audit: found, understood and cited
+  in AI Overviews, AI Mode, ChatGPT, Perplexity, Claude, Copilot, Gemini,
+  search; AI crawler access (robots.txt, llms.txt, rendering, Search Console AI
+  controls); validate/generate Schema.org JSON-LD; answer-ready citable
+  rewrites; ranking keywords and topic clusters; fixed buyer question sets;
+  migration, redesign, replatform guard; change tests; answer-first content
+  briefs; GEO rule refresh when policies change. Triggers: AEO, GEO, SEO, AI
+  search visibility, AI citations, AI Overviews, ChatGPT visibility,
+  seo-geo.md, brand profile, schema, structured data, JSON-LD, E-E-A-T,
+  content brief, AI crawlers, robots.txt, llms.txt, answer engine, keyword
+  research, what keywords should we target, keyword map, topic clusters, AI
+  visibility tracking, prompt set, site migration, did it work, AI
+  attribution.
 license: MIT
 metadata:
-  version: "2.1.0"
+  version: "2.1.1"
   author: "Chethan Kumar Jagadish Ulavi"
   author_url: "https://github.com/Chethankumar443"
   last_reviewed: "2026-12-17"

@@ -1,8 +1,8 @@
 {
   "name": "ai-optimization-ledger",
   "displayName": "AI Optimization Ledger",
-  "version": "2.1.0",
-  "description": "Brand-aware SEO, AEO and GEO skill with persistent brand memory in seo-geo.md. Turns brand documents into a living profile, then audits visibility, checks AI crawler access, validates schema, rewrites content, builds buyer question sets, guards migrations, designs honest experiments and writes answer-first briefs from it using the host agent's own tools.",
+  "version": "2.1.1",
+  "description": "Brand-aware SEO, AEO and GEO skill with persistent brand memory in seo-geo.md. Turns brand documents into a living profile, then audits visibility, checks AI crawler access (robots.txt, rendering, llms.txt, Search Console AI controls), validates schema, rewrites content, finds ranking keywords, builds buyer question sets, guards migrations, designs honest experiments and writes answer-first briefs from it using the host agent's own tools.",
   "author": {
     "name": "Chethan Kumar Jagadish Ulavi",
     "url": "https://github.com/Chethankumar443"
@@ -22,10 +22,13 @@
     "json-ld",
     "schema-org",
     "robots-txt",
+    "llms-txt",
     "content-brief",
+    "keyword-research",
     "brand-profile",
     "ai-visibility",
     "site-migration",
-    "answer-readiness"
+    "answer-readiness",
+    "agent-skills"
   ]
 }

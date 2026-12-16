@@ -13,7 +13,7 @@
 ## Key facts
 
 - Author: Chethan Kumar Jagadish Ulavi (@Chethankumar443)
-- Version: 2.1.0 (last reviewed 2026-12-17)
+- Version: 2.1.1 (last reviewed 2026-12-17)
 - Price: free, MIT license
 - Works with: Claude Code, Codex, Cursor, OpenCode, Antigravity and other Agent Skills hosts
 - Install: `npx skills add Chethankumar443/ai-optimization-ledger`
