@@ -7,7 +7,7 @@ import tailwindcss from '@tailwindcss/vite';
 // `astro build` writes the static site straight into ../docs (committed, served by Pages).
 export default defineConfig({
   site: 'https://chethankumar443.github.io',
-  base: '/sage',
+  base: '/Brand-Sage-Skills',
   trailingSlash: 'always',
   outDir: '../docs',
   integrations: [react()],

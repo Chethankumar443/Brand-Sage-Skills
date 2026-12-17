@@ -7,7 +7,7 @@ export const site = {
   skillId: "sage",
   tagline: "Get your product found, trusted, and ranked.",
   origin: "https://chethankumar443.github.io",
-  base: "/sage/",
+  base: "/Brand-Sage-Skills/",
   home: "https://chethankumar443.github.io/Brand-Sage-Skills/",
   repo: "https://github.com/Chethankumar443/Brand-Sage-Skills",
   repoSlug: "Chethankumar443/Brand-Sage-Skills",

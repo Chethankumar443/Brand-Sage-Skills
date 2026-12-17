@@ -1,7 +1,7 @@
 # Sage
 Be the answer. Keep the record.
 
-URL: https://chethankumar443.github.io/sage/
+URL: https://chethankumar443.github.io/Brand-Sage-Skills/
 Repository: https://github.com/Chethankumar443/Brand-Sage-Skills
 Author: Chethan Kumar Jagadish Ulavi (https://github.com/Chethankumar443, chethan.ulavi.00075@gmail.com)
 License: MIT, copyright 2026 Chethan Kumar Jagadish Ulavi
