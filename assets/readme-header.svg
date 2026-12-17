@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 360" fill="none" role="img" aria-label="Sage — Brand Sage Skill: Search, Answer, GEO Engine">
+  <defs>
+    <radialGradient id="spotLeft" cx="20%" cy="20%" r="60%">
+      <stop offset="0%" stop-color="#123b2c" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#123b2c" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="spotRight" cx="82%" cy="80%" r="55%">
+      <stop offset="0%" stop-color="#1d5942" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#1d5942" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="960" height="360" rx="20" fill="#f7f4ec"/>
+  <rect width="960" height="360" rx="20" fill="url(#spotLeft)"/>
+  <rect width="960" height="360" rx="20" fill="url(#spotRight)"/>
+  <rect x="0.75" y="0.75" width="958.5" height="358.5" rx="19.25" stroke="#dfd9cc" stroke-width="1.5"/>
+
+  <!-- Centered Logo Mark -->
+  <g transform="translate(442, 46) scale(0.1267) translate(-450, -450)">
+    <path d="M1000 550L1000 750A50 50 0 0 1 950 800A50 50 0 0 1 900 750L900 650A50 50 0 0 0 850 600L750 600A50 50 0 0 0 700 650A50 50 0 0 0 750 700A50 50 0 0 1 800 750A50 50 0 0 1 750 800A50 50 0 0 1 700 750A50 50 0 0 0 650 700A50 50 0 0 0 600 750L600 850A50 50 0 0 0 650 900L750 900A50 50 0 0 1 800 950A50 50 0 0 1 750 1000L550 1000A50 50 0 0 1 500 950L500 750A50 50 0 0 1 550 700A50 50 0 0 0 600 650A50 50 0 0 1 650 600A50 50 0 0 0 700 550A50 50 0 0 1 750 500L950 500A50 50 0 0 1 1000 550Z" fill="#123b2c"/>
+  </g>
+
+  <!-- Brand Title -->
+  <text x="480" y="172" text-anchor="middle" fill="#1a1917" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="52" font-weight="700" letter-spacing="-1.5">Sage</text>
+  <text x="480" y="200" text-anchor="middle" fill="#1d5942" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="600" letter-spacing="3.5">BRAND SAGE SKILL</text>
+
+  <!-- S A G E Acronym Pills -->
+  <g transform="translate(174, 224)">
+    <rect x="0" y="0" width="142" height="44" rx="22" fill="#fcfaf5" stroke="#c4bca9"/>
+    <text x="71" y="27" text-anchor="middle" fill="#123b2c" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" font-weight="600">S · Search</text>
+
+    <rect x="156" y="0" width="142" height="44" rx="22" fill="#fcfaf5" stroke="#c4bca9"/>
+    <text x="227" y="27" text-anchor="middle" fill="#123b2c" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" font-weight="600">A · Answer</text>
+
+    <rect x="312" y="0" width="142" height="44" rx="22" fill="#fcfaf5" stroke="#c4bca9"/>
+    <text x="383" y="27" text-anchor="middle" fill="#123b2c" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" font-weight="600">G · GEO</text>
+
+    <rect x="468" y="0" width="142" height="44" rx="22" fill="#fcfaf5" stroke="#c4bca9"/>
+    <text x="539" y="27" text-anchor="middle" fill="#123b2c" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" font-weight="600">E · Engine</text>
+  </g>
+
+  <!-- Tagline -->
+  <text x="480" y="312" text-anchor="middle" fill="#4e4c46" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="16" font-weight="500">Get your product found, trusted, and ranked — in plain Markdown.</text>
+</svg>
