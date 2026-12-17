@@ -82,7 +82,7 @@ const ogSvg = `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630"
   <text x="1128" y="568" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="${INK_SOFT}">chethankumar443.github.io/sage</text>
   <circle cx="1116" cy="116" r="78" fill="none" stroke="${BRASS}" stroke-width="2"/>
   <circle cx="1116" cy="116" r="66" fill="none" stroke="${BRASS}" stroke-width="1"/>
-  <text x="1116" y="112" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="25" fill="${GREEN}">v2.2.0</text>
+  <text x="1116" y="112" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="25" fill="${GREEN}">v2.3.0</text>
   <text x="1116" y="138" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" letter-spacing="1.6" fill="${GREEN}">REVIEWED 2026</text>
 </svg>`;
 await sharp(Buffer.from(ogSvg)).png().toFile(path.join(publicDir, "og-image.png"));
@@ -173,7 +173,7 @@ const readmeBanner = `<svg xmlns="http://www.w3.org/2000/svg" width="1280" heigh
     <circle cx="96" cy="96" r="92" stroke-width="2.4"/>
     <circle cx="96" cy="96" r="80" stroke-width="1"/>
     <text x="96" y="89" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="29" fill="${BRASS_SOFT}" stroke="none">Sage</text>
-    <text x="96" y="116" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" letter-spacing="2" fill="${BRASS_SOFT}" stroke="none">v2.2.0 · 2026</text>
+    <text x="96" y="116" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" letter-spacing="2" fill="${BRASS_SOFT}" stroke="none">v2.3.0 · 2026</text>
   </g>
 </svg>
 `;

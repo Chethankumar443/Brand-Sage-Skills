@@ -37,6 +37,9 @@ finding is reported without an evidence ID.
   titles and internal links that point to the pages that should rank.
 - Timeline honesty: tell the user SEO is slow and is the foundation the other
   four disciplines build on. Never promise a ranking date.
+- Platform facts: keep the SEO table in `references/policy-refresh.md`
+  current (Search Essentials, crawl/index basics, spam policies, sitemaps,
+  mobile-first indexing, Bing guidelines and IndexNow).
 
 ### AEO: answered
 
@@ -48,6 +51,9 @@ finding is reported without an evidence ID.
   the Answer fit dimension of `references/visibility-audit.md`.
 - Blind-answer test from the visibility audit: can the page answer a buyer
   question on its own? If not, it cannot be the answer.
+- Platform facts: keep the AEO table in `references/policy-refresh.md`
+  current (featured snippets, snippet controls, visual elements, live and
+  retired rich-result types).
 
 ### GEO: cited
 
@@ -57,9 +63,11 @@ finding is reported without an evidence ID.
   the brand's own claims.
 - Playbooks: `references/visibility-audit.md` (Answer Presence Probe with
   `k/n` runs and a labelled web-search proxy), `references/question-set.md`
-  for a frozen question set, `references/policy-refresh.md` for current
-  platform rules, and `references/experiments-and-attribution.md` to test
-  whether a change moved citations.
+  for a frozen question set and `references/experiments-and-attribution.md`
+  to test whether a change moved citations.
+- Platform facts: keep the GEO table in `references/policy-refresh.md`
+  current (Google AI features and controls, per-platform crawlers, snippets,
+  grounding behavior).
 
 ### AIO: remembered right
 
@@ -71,6 +79,9 @@ finding is reported without an evidence ID.
   conflicts are reported as findings with dates, never quietly resolved.
 - Playbooks: `references/structured-data.md`, `references/seo-geo-file.md` and
   the Entity dimension of `references/visibility-audit.md`.
+- Platform facts: keep the AIO table in `references/policy-refresh.md`
+  current (Organization and ProfilePage markup, Schema.org releases,
+  generative-AI usage controls, entity-clarity guidance).
 
 ### SXO: converted
 
@@ -85,6 +96,9 @@ finding is reported without an evidence ID.
 - Playbook: the page-experience pass inside `references/answer-content.md`
   and `references/answer-brief.md`; report SXO findings with evidence IDs and
   mark speed that could not be measured as Not measured.
+- Platform facts: keep the SXO table in `references/policy-refresh.md`
+  current (Core Web Vitals metrics and thresholds, page-experience questions,
+  interstitial guidance).
 
 ## The chain in one page
 

@@ -10,7 +10,7 @@
       "name": "sage",
       "source": "./",
       "description": "Sage: brand-aware SEO, AEO, GEO, AIO and SXO skill with persistent brand memory in seo-geo.md. Learns the brand once from its own documents, then audits visibility, AI crawler access (robots.txt, rendering, llms.txt, Search Console AI controls), schema, entity facts, page experience and content, finds ranking keywords, builds buyer question sets, guards migrations, tests changes honestly and writes back what changed.",
-      "version": "2.2.0",
+      "version": "2.3.0",
       "author": {
         "name": "Chethan Kumar Jagadish Ulavi",
         "url": "https://github.com/Chethankumar443"

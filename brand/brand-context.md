@@ -13,7 +13,7 @@ Foundation file. Every other brand document and the skill itself are written fro
 - **Category**: Search and answer visibility for brands (SEO + AEO + GEO + AIO + SXO, one chain)
 - **Description**: A brand-aware skill that turns a company's own documents into a living profile (`seo-geo.md`), then audits and improves how the brand shows up in classic search and in AI answers across five disciplines: found (SEO), answered (AEO), cited (GEO), remembered right (AIO) and converted (SXO). It keeps a dated record of every check.
 - **Form**: One portable Agent Skill. Plain Markdown. No scripts, no API keys, no vendor lock-in.
-- **Stage**: v2.2.0 (December 2026)
+- **Stage**: v2.3.0 (December 2026)
 - **License**: MIT (c) 2026 Chethan Kumar Jagadish Ulavi
 
 ## Audience

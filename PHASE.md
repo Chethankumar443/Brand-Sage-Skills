@@ -52,7 +52,7 @@ Last updated: 2026-12-17. Read `memory.md` first for context and decisions.
 - [x] Create looping terminal demo GIF `assets/readme-demo.gif` (there is no `/brag` command installed in this environment; GIF is the embedded demo).
 - [x] Rewrite README with prompt-first workflow, onboarding questions, `seo-geo.md` field tables, five disciplines, install/use/update/uninstall for all three routes, host paths, troubleshooting, playbooks and repo tree.
 - [x] State the repository URL explicitly and note that profile URL is attribution only.
-- [ ] Optionally produce an MP4 version of the demo if a video tool is installed later.
+- [x] Produce a 30-second 16:9 MP4 version of the demo with HyperFrames (`assets/sage-demo.mp4`, silent 1920x1080, 30fps) plus poster `assets/sage-demo-poster.png`; embed it in README.
 
 ## Phase 5: Project memory and contributor instructions (done)
 
@@ -75,5 +75,15 @@ Last updated: 2026-12-17. Read `memory.md` first for context and decisions.
 
 - [x] Run a real visual QA screenshot pass and fix any spacing or typography issues (headless Chrome CDP pass, mobile overflow fixed).
 - [ ] Test `npx skills add Chethankumar443/sage` and `claude plugin marketplace add Chethankumar443/sage` when a clean environment is available.
-- [ ] Consider adding an MP4 demo and uploading it as a GitHub attachment if desired.
-- [ ] Re-run a GEO policy refresh when `last_reviewed` is more than 90 days old.
+- [x] Add an MP4 demo to the README (HyperFrames 16:9 render, poster, linked embed).
+- [ ] Re-run the five-discipline policy refresh when `last_reviewed` is more than 90 days old.
+
+## Phase 8: v2.3.0 five-discipline policy refresh (done, publish pending)
+
+- [x] Expand `skills/sage/references/policy-refresh.md` to all five disciplines (SEO, AEO, GEO, AIO, SXO) with separate volatile-facts tables, per-discipline primary-source watchlists, procedure and report template.
+- [x] Run a live primary-source refresh on 2026-12-17 and record Changed / Unchanged / Could not verify results.
+- [x] Add per-discipline platform-fact hooks to `five-disciplines.md`, update `SKILL.md` routing row and description (1022 characters), template §15 and `seo-geo-file.md` write-back row.
+- [x] Bump version to 2.3.0 across skill frontmatter, plugin/marketplace manifests, site package files, `site/src/data/site.ts`, `site/scripts/generate-assets.mjs`, `README.md` and `brand/brand-context.md`.
+- [x] Regenerate `og-image.png` and `assets/readme-banner.svg`; rebuild `docs/`; run Hallmark sloplint (clean).
+- [x] Update site and README copy to the five-discipline refresh prompt and embed the MP4 demo.
+- [ ] Commit, push, tag and publish release v2.3.0; verify the live site shows v2.3.0.

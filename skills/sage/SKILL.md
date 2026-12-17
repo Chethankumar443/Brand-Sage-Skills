@@ -3,13 +3,14 @@ name: sage
 description: >-
   SEO, AEO (Answer Engine Optimization), GEO (Generative Engine Optimization),
   AIO (AI Optimization) and SXO (Search Experience Optimization) skill with
-  persistent brand memory in seo-geo.md. Brand profile from documents;
+  brand memory in seo-geo.md. Brand profile from docs;
   visibility audit: found, answered, cited, remembered, converted in Google,
   AI Overviews, ChatGPT, Perplexity, Claude, Copilot, Gemini; AI crawler access
   (robots.txt, llms.txt, rendering, Search Console controls);
-  validate/generate Schema.org JSON-LD; answer-ready rewrites; ranking keywords
+  validate Schema.org JSON-LD; answer-ready rewrites; ranking keywords
   and topic clusters; buyer questions; migration/replatform guard; change
-  tests; answer-first content briefs; GEO rule refresh. Triggers: AIO, SXO,
+  tests; answer-first content briefs; policy refresh across all five
+  disciplines. Triggers: AIO, SXO,
   AEO, GEO, SEO, AI optimization, AI search visibility, AI citations, AI
   Overviews, ChatGPT visibility, seo-geo.md, brand profile, schema, structured
   data, JSON-LD, E-E-A-T, content brief, AI crawlers, robots.txt, llms.txt,
@@ -17,7 +18,7 @@ description: >-
   tracking, prompt set, site migration, did it work, AI attribution.
 license: MIT
 metadata:
-  version: "2.2.0"
+  version: "2.3.0"
   author: "Chethan Kumar Jagadish Ulavi"
   author_url: "https://github.com/Chethankumar443"
   last_reviewed: "2026-12-17"
@@ -96,7 +97,7 @@ Never invent profile facts when the file does not exist.
 | Check a migration, redesign, replatform, URL change or a site that just relaunched | `references/change-guard.md` | No-JS baseline, redirect/parity/robots checks, one prioritized launch list |
 | Ask "did that fix work?", "how do we test X?", "what return are we getting from AI?" | `references/experiments-and-attribution.md` | Pre-registered experiment readout or an honest attribution finding; logged in §16 |
 | Update the profile with new facts or after changes | `references/seo-geo-file.md` | Updated `seo-geo.md` with log entries |
-| Refresh GEO rules / "is this still current?" / `last_reviewed` is stale | `references/policy-refresh.md` | Change list with sources and dates, updated reference files and `last_reviewed` |
+| Refresh platform rules for SEO, AEO, GEO, AIO or SXO / "is this still current?" / `last_reviewed` is stale | `references/policy-refresh.md` | Change list by discipline with sources and dates, updated reference files and `last_reviewed` |
 | Copy the exact shape of a finished report | `references/worked-example.md` | (Format reference only — never reuse its facts) |
 
 If the request spans several rows ("full audit and fix everything"), run them

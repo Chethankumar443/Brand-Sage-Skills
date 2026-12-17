@@ -9,7 +9,7 @@ Read this file first. It is the working memory of the repository: what the proje
 - **Tagline:** Be the answer. Keep the record.
 - **Author and owner:** Chethan Kumar Jagadish Ulavi (GitHub Chethankumar443, email chethan.ulavi.00075@gmail.com).
 - **License:** MIT, copyright 2026 Chethan Kumar Jagadish Ulavi.
-- **Skill version:** 2.2.0, last reviewed 2026-12-17.
+- **Skill version:** 2.3.0, last reviewed 2026-12-17.
 - **Skill id and folder:** `sage`, `skills/sage/`.
 - **Repository:** https://github.com/Chethankumar443/sage (renamed from `ai-optimization-ledger`).
 - **Website:** https://chethankumar443.github.io/sage/ (GitHub Pages project site, base `/sage`, served from `docs/`).
@@ -34,7 +34,7 @@ Hosts: Antigravity, OpenCode, Claude Code, Codex, Cursor and other Agent Skills 
 - `skills/sage/SKILL.md`: hub, rules, routing, evidence ledger, quality gate.
 - `skills/sage/references/`: 13 playbooks plus `five-disciplines.md`.
 - `skills/sage/assets/seo-geo.template.md`: profile template, schema_version 3, 16 sections.
-- `.claude-plugin/plugin.json`, `.claude-plugin/marketplace.json`: Claude Code plugin and marketplace manifests, plugin name `sage`, version 2.2.0.
+- `.claude-plugin/plugin.json`, `.claude-plugin/marketplace.json`: Claude Code plugin and marketplace manifests, plugin name `sage`, version 2.3.0.
 - `.agents/plugins/marketplace.json`: local plugin listing.
 - `site/`: Astro 7.5.2 + React 19.3.1 + Tailwind 4.3.5 source. `npm run build` outputs `../docs`.
 - `site/src/data/site.ts`: single source for facts, playbooks, disciplines, host paths, FAQ, install commands, version.
@@ -45,7 +45,7 @@ Hosts: Antigravity, OpenCode, Claude Code, Codex, Cursor and other Agent Skills 
 - `site/public/`: favicons, icons, `og-image.png`, `site.webmanifest`, `robots.txt`, `.nojekyll` (copied to `docs/` on build).
 - `site/scripts/generate-assets.mjs`: regenerates favicons, icons, OG image, manifest, robots, README SVG art and demo GIF.
 - `docs/`: built static site committed and served by GitHub Pages.
-- `assets/`: README wordmark, banner and terminal demo GIF.
+- `assets/`: README wordmark, banner, poster PNG, terminal demo GIF and 30-second 16:9 MP4 demo (`sage-demo.mp4`).
 - `brand/`: brand foundations (context, guidelines, positioning, story, voice, rebrand brief).
 - `README.md`: full docs, prompt-first workflow, install/use/update/uninstall, FAQ.
 - `PHASE.md`: done and remaining checklist.
@@ -74,21 +74,29 @@ Hosts: Antigravity, OpenCode, Claude Code, Codex, Cursor and other Agent Skills 
 
 ## Current state
 
-- Skill v2.2.0 files updated with Sage naming and five disciplines; plugin manifests updated with repository URL `https://github.com/Chethankumar443/sage` and version 2.2.0; JSON validated after BOM strip; description 1021 characters.
-- Brand docs in `brand/` updated to Sage and the five-discipline chain; `rebrand-brief.md` keeps the v2.1.0 AI Optimization Ledger history with a v2.2.0 rename note.
-- Site builds cleanly into `docs/` with home, install, playbooks, 404, `llms.txt`, `llms-full.txt`, `sitemap.xml`, favicons, `og-image.png`, `site.webmanifest`, `robots.txt` and `.nojekyll`. Hallmark sloplint is clean (0 FAIL, 0 REFLEX, 0 WARN).
-- Browser QA passed with headless Chrome over CDP: no horizontal overflow at 375/390px, 1280, 1440 and 1920; intro shows on first visit, skips on Escape, and stays hidden under reduced motion; mobile menu opens cleanly; InstallTabs click and arrow keys work; readiness Load example gives 71/100, Solid with clear gaps, and Reset returns to 0 with Reset disabled; copy button switches to Copied on a real click; no-JS home still renders 12k+ characters including the first install panel.
-- Verified all built pages have canonical, OG URL, icon, manifest and OG image, parse JSON-LD, and use only `/sage/` internal links; no old slug in `docs/`.
-- GitHub repository renamed to Chethankumar443/sage via API on 2026-12-17; local remote updated to https://github.com/Chethankumar443/sage.git. Final commit/push and live verification are still pending.
+- Skill v2.3.0: `policy-refresh.md` covers all five disciplines (SEO, AEO, GEO, AIO, SXO) with separate volatile-facts tables, primary-source watchlists, a five-discipline refresh procedure/report template and a live 2026-12-17 refresh record (Changed / Unchanged / Could not verify). `five-disciplines.md` links each discipline to its platform facts; routing, template, `seo-geo-file.md` write-back row and site/README copy point to the five-discipline refresh.
+- Version 2.3.0 is mirrored in `skills/sage/SKILL.md` (`metadata.version`, description 1022 characters, `last_reviewed: 2026-12-17`), `.claude-plugin/plugin.json`, `.claude-plugin/marketplace.json`, `site/package.json`, `site/package-lock.json`, `site/src/data/site.ts`, `site/scripts/generate-assets.mjs`, `README.md` and `brand/brand-context.md`.
+- Site builds cleanly into `docs/`; regenerated `og-image.png` and `assets/readme-banner.svg` carry v2.3.0. Hallmark sloplint is clean (0 FAIL, 0 REFLEX, 0 WARN).
+- README embeds the new 30-second 16:9 silent HyperFrames demo (`assets/sage-demo.mp4`, poster `assets/sage-demo-poster.png`) above the terminal GIF.
+- v2.2.0 remains published at https://github.com/Chethankumar443/sage/releases/tag/v2.2.0; v2.3.0 commit, push, tag and release are the remaining publish steps.
 
 ## Open work
 
-- Rename GitHub repo `ai-optimization-ledger` to `sage`, update git remote, push.
-- Verify GitHub Pages live URLs and JSON-LD after deployment.
-- Optionally publish release/tag v2.2.0 and confirm plugin marketplace resolves from the renamed repository.
-- Optionally create an MP4 demo if a video tool becomes available.
+- Commit v2.3.0 source, built `docs/`, demo assets and project memory; push to `main`.
+- Tag and publish the v2.3.0 GitHub release; verify live GitHub Pages version 2.3.0 and five-discipline refresh copy.
+- Re-run the five-discipline policy refresh when `last_reviewed` is more than 90 days old.
+- Optionally test `npx skills add Chethankumar443/sage` and `claude plugin marketplace add Chethankumar443/sage` in a clean environment.
 
 ## Change log
+
+### 2026-12-17: v2.3.0 five-discipline policy refresh and MP4 demo
+
+- Expanded `skills/sage/references/policy-refresh.md` from GEO-only to all five disciplines: separate volatile-facts tables for SEO, AEO, GEO, AIO and SXO; per-discipline primary-source watchlists; refresh procedure, report template and write-back updated; 2.3.0 changelog row added.
+- Ran a live primary-source refresh on 2026-12-17 and recorded it in `policy-refresh.md`: Bing Webmaster Guidelines (updated 2026-02-26 with Copilot/grounding rules, IndexNow, `noarchive`/`nocache`, snippets), Google UGC Fresh Data Program update (11 Dec 2026) and Schema.org 30.1 (2026-09-16) added; GEO clarifications confirmed; one URL (`developers.google.com/search/docs/security/understanding-https`) recorded as Could not verify (404).
+- Added per-discipline platform-fact hooks to `skills/sage/references/five-disciplines.md`; updated `skills/sage/SKILL.md` routing row and description (1022 characters), `skills/sage/assets/seo-geo.template.md` §15 row, and the policy-refresh write-back row in `skills/sage/references/seo-geo-file.md`.
+- Bumped version to 2.3.0 across skill frontmatter, plugin/marketplace manifests, site package files, `site/src/data/site.ts`, `site/scripts/generate-assets.mjs`, `README.md` and `brand/brand-context.md`; updated site and README copy to the five-discipline refresh prompt. JSON manifests verified BOM-free.
+- Built the 30-second 16:9 silent HyperFrames demo (brand intro, profile creation, five-discipline audit with evidence ledger, write-back, outro) with local fonts and a paused GSAP timeline; rendered via `hyperframes render` to `assets/sage-demo.mp4`, with poster `assets/sage-demo-poster.png` and README embed. Demo project lives outside the repo in the temporary workspace (not committed).
+- Regenerated `site/public/og-image.png`, `docs/og-image.png` and `assets/readme-banner.svg` for v2.3.0; rebuilt `docs/`; sloplint clean.
 
 ### 2026-12-17: Published v2.2.0 and verified live site
 
