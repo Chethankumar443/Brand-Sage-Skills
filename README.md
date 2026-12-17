@@ -12,9 +12,6 @@
   <img alt="No scripts, no API keys" src="https://img.shields.io/badge/scripts%20%2F%20API%20keys-none-1d1c1a">
 </p>
 
-<p align="center">
-  <img src="assets/readme-banner.svg" alt="Sage: found, answered, cited, remembered, converted" width="100%">
-</p>
 
 
 **Website** [chethankumar443.github.io/sage](https://chethankumar443.github.io/sage/) · **Install** [on this page](#install) · **Use** [on this page](#use) · **Update and uninstall** [on this page](#update-and-uninstall) · **Playbooks** [on this page](#the-13-playbooks) · **FAQ** [on this page](#faq)
