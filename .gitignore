@@ -7,6 +7,12 @@ Brand-building-skills/
 # Astro build cache
 .astro/
 
+# Local scratch / session exports / planning files
+memory.md
+PHASE.md
+logo.svg
+site/aeo opencode section export
+
 # Local junk
 .DS_Store
 Thumbs.db

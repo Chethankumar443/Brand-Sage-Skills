@@ -1,6 +1,7 @@
 ---
 import BaseLayout from "@/layouts/BaseLayout.astro";
 import Command from "@/components/Command.astro";
+import BranchedToc, { type TocBranchItem } from "@/components/BranchedToc";
 import {
   site,
   hostPaths,
@@ -9,19 +10,29 @@ import {
 } from "@/data/site";
 import { href } from "@/lib/url";
 
-const toc = [
-  { id: "before-you-start", label: "Before you start" },
-  { id: "skills-cli", label: "npx skills" },
-  { id: "claude-plugin", label: "Claude Code plugin" },
-  { id: "manual", label: "Copy by hand" },
-  { id: "first-run", label: "Your first run" },
-  { id: "prompts", label: "Everyday prompts" },
-  { id: "update", label: "Update and remove" },
-  { id: "troubleshooting", label: "Troubleshooting" },
+const installBranches: TocBranchItem[] = [
+  {
+    label: "Setup routes",
+    children: [
+      { value: "before-you-start", label: "Before you start" },
+      { value: "skills-cli", label: "npx skills" },
+      { value: "claude-plugin", label: "Claude Code plugin" },
+      { value: "manual", label: "Copy by hand" },
+    ],
+  },
+  {
+    label: "Using Sage",
+    children: [
+      { value: "first-run", label: "Your first run" },
+      { value: "prompts", label: "Everyday prompts" },
+      { value: "update", label: "Update and remove" },
+      { value: "troubleshooting", label: "Troubleshooting" },
+    ],
+  },
 ];
 
 const repoSkill = "skills/sage";
-const cliPkg = "Chethankumar443/sage";
+const cliPkg = "Chethankumar443/Brand-Sage-Skills";
 const pluginId = "sage@sage";
 ---
 
@@ -44,14 +55,14 @@ const pluginId = "sage@sage";
           Three ways to install, one plain-Markdown skill. Pick the route that fits.
         </p>
         <nav class="page-hero__routes" aria-label="Install routes on this page">
-          <a href="#skills-cli"><span>01</span> npx skills</a>
-          <a href="#claude-plugin"><span>02</span> Claude Code plugin</a>
-          <a href="#manual"><span>03</span> Copy by hand</a>
+          <a class="coss-btn coss-btn--outline coss-btn--sm" href="#skills-cli"><span>01</span> npx skills</a>
+          <a class="coss-btn coss-btn--outline coss-btn--sm" href="#claude-plugin"><span>02</span> Claude Code plugin</a>
+          <a class="coss-btn coss-btn--outline coss-btn--sm" href="#manual"><span>03</span> Copy by hand</a>
         </nav>
       </div>
 
-      <div class="page-hero__sheet" data-reveal style="--reveal-delay: 130ms">
-        <article class="sheet sheet--compact" aria-label="Install facts at a glance">
+      <div class="page-hero__sheet coss-frame" data-reveal style="--reveal-delay: 130ms">
+        <article class="sheet sheet--compact coss-frame__panel" aria-label="Install facts at a glance">
           <header class="sheet__head">
             <span class="sheet__file">install.txt</span>
             <span class="sheet__status">at a glance</span>
@@ -94,20 +105,12 @@ const pluginId = "sage@sage";
     <div class="wrap docs__grid">
       <aside class="docs__toc" aria-label="On this page">
         <p class="toc-title">On this page</p>
-        <nav>
-          <ol>
-            {
-              toc.map((item, index) => (
-                <li>
-                  <a href={`#${item.id}`}>
-                    <span aria-hidden="true">{String(index + 1).padStart(2, "0")}</span>
-                    {item.label}
-                  </a>
-                </li>
-              ))
-            }
-          </ol>
-        </nav>
+        <BranchedToc
+          client:load
+          items={installBranches}
+          defaultOpen={[0, 1]}
+          defaultActive="before-you-start"
+        />
         <div class="docs__toc-foot">
           <p>Prefer the short version?</p>
           <a class="text-link" href={`${site.repo}#install`}>README on GitHub</a>

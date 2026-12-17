@@ -6,8 +6,8 @@
 </p>
 
 <p align="center">
-  <a href="https://chethankumar443.github.io/sage/"><img alt="Website" src="https://img.shields.io/badge/website-chethankumar443.github.io%2Fsage-123b2c"></a>
-  <a href="https://github.com/Chethankumar443/sage/releases"><img alt="Version" src="https://img.shields.io/badge/version-2.3.0-c19a55"></a>
+  <a href="https://chethankumar443.github.io/Brand-Sage-Skills/"><img alt="Website" src="https://img.shields.io/badge/website-chethankumar443.github.io%2FBrand-Sage-Skills-123b2c"></a>
+  <a href="https://github.com/Chethankumar443/Brand-Sage-Skills/releases"><img alt="Version" src="https://img.shields.io/badge/version-2.3.0-c19a55"></a>
   <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-123b2c"></a>
   <img alt="No scripts, no API keys" src="https://img.shields.io/badge/scripts%20%2F%20API%20keys-none-1d1c1a">
 </p>
@@ -21,11 +21,11 @@
   <strong><a href="assets/sage-demo.mp4">Watch the 30-second demo (MP4, 1920x1080, silent)</a></strong> — brand profile, one five-discipline audit, evidence ledger and write-back.
 </p>
 
-**Website** [chethankumar443.github.io/sage](https://chethankumar443.github.io/sage/) · **Install** [on this page](#install) · **Use** [on this page](#use) · **Update and uninstall** [on this page](#update-and-uninstall) · **Playbooks** [on this page](#the-13-playbooks) · **FAQ** [on this page](#faq)
+**Website** [chethankumar443.github.io/Brand-Sage-Skills](https://chethankumar443.github.io/Brand-Sage-Skills/) · **Install** [on this page](#install) · **Use** [on this page](#use) · **Update and uninstall** [on this page](#update-and-uninstall) · **Playbooks** [on this page](#the-13-playbooks) · **FAQ** [on this page](#faq)
 
-Author and owner: **Chethan Kumar Jagadish Ulavi** ([@Chethankumar443](https://github.com/Chethankumar443)). Repository: **https://github.com/Chethankumar443/sage**. License: MIT. Version: **2.3.0** (reviewed 2026-12-17).
+Author and owner: **Chethan Kumar Jagadish Ulavi** ([@Chethankumar443](https://github.com/Chethankumar443)). Repository: **https://github.com/Chethankumar443/Brand-Sage-Skills**. License: MIT. Version: **2.3.0** (reviewed 2026-12-17).
 
-> **Repository URL:** every install, plugin and marketplace command in this README uses the repository URL `https://github.com/Chethankumar443/sage`, not the profile URL. The profile link is only the author's contact and attribution.
+> **Repository URL:** every install, plugin and marketplace command in this README uses the repository URL `https://github.com/Chethankumar443/Brand-Sage-Skills`, not the profile URL. The profile link is only the author's contact and attribution.
 
 ---
 
@@ -174,19 +174,19 @@ Sage has one source repository and three installation routes. Pick one route per
 Run from the root of the project whose brand documents your agent should read.
 
 ```bash
-npx skills add Chethankumar443/sage
+npx skills add Chethankumar443/Brand-Sage-Skills
 ```
 
 Install for every project instead:
 
 ```bash
-npx skills add Chethankumar443/sage --global
+npx skills add Chethankumar443/Brand-Sage-Skills --global
 ```
 
 Skip the prompts and choose hosts explicitly:
 
 ```bash
-npx skills add Chethankumar443/sage --agent claude-code opencode --yes
+npx skills add Chethankumar443/Brand-Sage-Skills --agent claude-code opencode --yes
 ```
 
 Swap in `codex`, `cursor`, `antigravity` or the names your CLI lists. Add `--copy` for copies instead of symlinks, or `--list` to preview the repository without installing. Confirm with:
@@ -204,13 +204,13 @@ If Node.js is not available, use Route B or Route C.
 Add the marketplace once:
 
 ```bash
-claude plugin marketplace add Chethankumar443/sage
+claude plugin marketplace add Chethankumar443/Brand-Sage-Skills
 ```
 
 Or inside a Claude Code session:
 
 ```text
-/plugin marketplace add Chethankumar443/sage
+/plugin marketplace add Chethankumar443/Brand-Sage-Skills
 ```
 
 Install the plugin:
@@ -228,7 +228,7 @@ Or inside a session:
 **One-step shortcut** (Claude Code v2.1.292 or later):
 
 ```bash
-claude plugin install sage --marketplace Chethankumar443/sage
+claude plugin install sage --marketplace Chethankumar443/Brand-Sage-Skills
 ```
 
 Check it:
@@ -246,7 +246,7 @@ Third-party marketplaces do not auto-update unless you enable it under `/plugin`
 Clone the repository:
 
 ```bash
-git clone https://github.com/Chethankumar443/sage.git
+git clone https://github.com/Chethankumar443/Brand-Sage-Skills.git
 ```
 
 From your project root, copy the skill folder (macOS, Linux, Git Bash):
@@ -373,7 +373,7 @@ Check the version in the installed `skills/sage/SKILL.md` under `metadata.versio
 | A page returns 403 or a bot challenge | Sage reports it as not publicly fetchable and notes the limit. It will not guess page content. |
 | Checked something is missing in the report | Look under **What was not measured**. Sage should say what it could not verify and why. |
 
-Still stuck? [Open an issue](https://github.com/Chethankumar443/sage/issues) with your host, installed version and the command or prompt you ran.
+Still stuck? [Open an issue](https://github.com/Chethankumar443/Brand-Sage-Skills/issues) with your host, installed version and the command or prompt you ran.
 
 ---
 
@@ -399,7 +399,7 @@ Sage's hub (`skills/sage/SKILL.md`) carries the rules, routing table, evidence l
 | 12 | Policy refresh (`policy-refresh.md`) | Platform rules for SEO, AEO, GEO, AIO or SXO may have changed, or review date is over 90 days old | Dated volatile-facts tables, primary-source watchlist, change report by discipline |
 | 13 | Worked example (`worked-example.md`) | You want to see the shape of a finished audit | Format reference only; its facts are never reused |
 
-Visit the [playbook index on the website](https://chethankumar443.github.io/sage/playbooks/) to browse them by family.
+Visit the [playbook index on the website](https://chethankumar443.github.io/Brand-Sage-Skills/playbooks/) to browse them by family.
 
 ### Repository layout
 
@@ -425,7 +425,7 @@ sage/
 └── LICENSE                          MIT, copyright 2026 Chethan Kumar Jagadish Ulavi
 ```
 
-The website source is in `site/`. Build it with `cd site && npm install && npm run build`; it writes straight into `docs/`, which is what GitHub Pages serves. The site has no custom domain and lives at `https://chethankumar443.github.io/sage/`; every internal link goes through `import.meta.env.BASE_URL`.
+The website source is in `site/`. Build it with `cd site && npm install && npm run build`; it writes straight into `docs/`, which is what GitHub Pages serves. The site has no custom domain and lives at `https://chethankumar443.github.io/Brand-Sage-Skills/`; every internal link goes through `import.meta.env.BASE_URL`.
 
 ### Project memory
 
@@ -451,10 +451,10 @@ Yes. Run it in each client's project folder with its own `seo-geo.md`. The MIT l
 No. It says so plainly. It explains what is controllable (access, clarity, structure, consistency, page experience) and what is not (the model's answer).
 
 **Why do my plugins use the repository URL and not my profile URL?**
-Plugin manifests, marketplace commands and install commands need the repository: `https://github.com/Chethankumar443/sage`. The profile URL `https://github.com/Chethankumar443` is attribution only. Both are set correctly in `.claude-plugin/marketplace.json`, `.claude-plugin/plugin.json`, the site and this README.
+Plugin manifests, marketplace commands and install commands need the repository: `https://github.com/Chethankumar443/Brand-Sage-Skills`. The profile URL `https://github.com/Chethankumar443` is attribution only. Both are set correctly in `.claude-plugin/marketplace.json`, `.claude-plugin/plugin.json`, the site and this README.
 
 **How do I know which version I have?**
-Open the installed `skills/sage/SKILL.md` and read `metadata.version` in the frontmatter. The current release is 2.3.0; releases are listed at [github.com/Chethankumar443/sage/releases](https://github.com/Chethankumar443/sage/releases).
+Open the installed `skills/sage/SKILL.md` and read `metadata.version` in the frontmatter. The current release is 2.3.0; releases are listed at [github.com/Chethankumar443/Brand-Sage-Skills/releases](https://github.com/Chethankumar443/Brand-Sage-Skills/releases).
 
 ---
 

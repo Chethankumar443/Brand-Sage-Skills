@@ -1,11 +1,10 @@
 ---
-import "@fontsource-variable/newsreader/opsz.css";
-import "@fontsource-variable/newsreader/opsz-italic.css";
-import "@fontsource-variable/hanken-grotesk/wght.css";
-import "@fontsource/dm-mono/latin-400.css";
+import "@fontsource-variable/bricolage-grotesque/standard.css";
+import "@fontsource-variable/geist/wght.css";
+import "@fontsource-variable/geist-mono/wght.css";
 import "../styles/global.css";
-import newsreaderLatin from "@fontsource-variable/newsreader/files/newsreader-latin-opsz-normal.woff2?url";
-import hankenLatin from "@fontsource-variable/hanken-grotesk/files/hanken-grotesk-latin-wght-normal.woff2?url";
+import bricolageLatin from "@fontsource-variable/bricolage-grotesque/files/bricolage-grotesque-latin-standard-normal.woff2?url";
+import geistLatin from "@fontsource-variable/geist/files/geist-latin-wght-normal.woff2?url";
 import { ClientRouter } from "astro:transitions";
 import Intro from "@/components/Intro.astro";
 import Header from "@/components/Header.astro";
@@ -39,7 +38,7 @@ const {
 const canonical = abs(path);
 const ogImage = abs("og-image.png");
 const ogImageAlt =
-  "Sage: Be the answer. Keep the record. A free, MIT-licensed Agent Skill for SEO, AEO, GEO, AIO and SXO.";
+  "Sage: Get your product found, trusted, and ranked. A free, MIT-licensed Agent Skill for SEO, AEO, GEO, AIO and SXO.";
 const jsonLd = buildGraph({ page, title, description, path, noindex });
 
 const fullTitle = title; // titles in site.ts already carry the brand or page name
@@ -78,14 +77,14 @@ const fullTitle = title; // titles in site.ts already carry the brand or page na
       rel="preload"
       as="font"
       type="font/woff2"
-      href={newsreaderLatin}
+      href={bricolageLatin}
       crossorigin
     />
     <link
       rel="preload"
       as="font"
       type="font/woff2"
-      href={hankenLatin}
+      href={geistLatin}
       crossorigin
     />
 
@@ -117,6 +116,8 @@ const fullTitle = title; // titles in site.ts already carry the brand or page na
   </head>
 
   <body>
+    <div class="page-spotlights" aria-hidden="true"></div>
+    <div class="scroll-progress" aria-hidden="true"></div>
     <a class="skip-link" href="#main">Skip to content</a>
     <Intro />
     <Header current={current} />

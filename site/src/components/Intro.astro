@@ -3,7 +3,6 @@ import { LOGO_PATH, LOGO_VIEWBOX } from "@/data/logo";
 ---
 
 <div id="intro" class="intro" hidden>
-  <div class="intro__rules" aria-hidden="true"></div>
   <div class="intro__inner" aria-hidden="true">
     <svg class="intro__mark" xmlns="http://www.w3.org/2000/svg" viewBox={LOGO_VIEWBOX} fill="none">
       <path
@@ -17,13 +16,10 @@ import { LOGO_PATH, LOGO_VIEWBOX } from "@/data/logo";
       />
     </svg>
     <p class="intro__name">
-      <span class="intro__word"><span style="--d: 260ms">Sage</span></span>
+      <span class="intro__word"><span style="--d: 220ms">Sage</span></span>
     </p>
-    <p class="intro__tagline">Be the answer. <em>Keep the record.</em></p>
+    <p class="intro__tagline">Get your product <em>found, trusted, and ranked.</em></p>
   </div>
-  <button type="button" class="intro__skip" data-intro-skip aria-label="Skip intro">
-    Skip
-  </button>
 </div>
 
 <script is:inline>
@@ -50,11 +46,11 @@ import { LOGO_PATH, LOGO_VIEWBOX } from "@/data/logo";
       document.documentElement.classList.remove("intro-active");
       window.dispatchEvent(new Event("aol:intro-done"));
     };
-    // Safety net: if the site module never runs, never leave the cover up.
+    // Safety net: if the site module never runs, close after 3s.
     setTimeout(function () {
       if (intro && !intro.hidden && !intro.classList.contains("is-leaving")) {
         window.__aolIntroDone && window.__aolIntroDone();
       }
-    }, 7000);
+    }, 3200);
   })();
 </script>

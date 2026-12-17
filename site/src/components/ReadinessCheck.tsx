@@ -88,10 +88,20 @@ export default function ReadinessCheck() {
       </div>
 
       <div className="readiness-card__result">
-        <p className="readiness-card__score">
-          <span className="readiness-card__total num">{total}</span>
-          <span className="readiness-card__max">/ 100</span>
-        </p>
+        <div className="progress-ring-wrapper">
+          <progress
+            value={total}
+            max={100}
+            aria-label="Answer Readiness Score"
+            aria-valuetext={`${total} out of 100`}
+            className="progress-ring"
+            style={{ "--value": total } as CSSProperties}
+          />
+          <div className="progress-ring-content" aria-hidden="true">
+            <span className="readiness-card__total num">{total}</span>
+            <span className="readiness-card__max">/ 100</span>
+          </div>
+        </div>
         <div className="readiness-card__verdict" role="status" aria-live="polite">
           <p className="readiness-card__band" data-tone={band.tone}>
             {band.name}

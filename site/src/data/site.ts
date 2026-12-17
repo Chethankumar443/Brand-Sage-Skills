@@ -5,14 +5,14 @@
 export const site = {
   name: "Sage",
   skillId: "sage",
-  tagline: "Be the answer. Keep the record.",
+  tagline: "Get your product found, trusted, and ranked.",
   origin: "https://chethankumar443.github.io",
   base: "/sage/",
-  home: "https://chethankumar443.github.io/sage/",
-  repo: "https://github.com/Chethankumar443/sage",
-  repoSlug: "Chethankumar443/sage",
-  releases: "https://github.com/Chethankumar443/sage/releases",
-  licenseUrl: "https://github.com/Chethankumar443/sage/blob/main/LICENSE",
+  home: "https://chethankumar443.github.io/Brand-Sage-Skills/",
+  repo: "https://github.com/Chethankumar443/Brand-Sage-Skills",
+  repoSlug: "Chethankumar443/Brand-Sage-Skills",
+  releases: "https://github.com/Chethankumar443/Brand-Sage-Skills/releases",
+  licenseUrl: "https://github.com/Chethankumar443/Brand-Sage-Skills/blob/main/LICENSE",
   version: "2.3.0",
   lastReviewed: "2026-12-17",
   lastReviewedLabel: "17 Dec 2026",
@@ -26,14 +26,14 @@ export const site = {
     email: "chethan.ulavi.00075@gmail.com",
   },
   shortDescription:
-    "Free, open-source Agent Skill for SEO, AEO, GEO, AIO and SXO with a persistent brand profile in seo-geo.md.",
+    "Free, open-source Agent Skill that helps your product get found, trusted, and ranked across search and AI, backed by a living brand profile in seo-geo.md.",
   longDescription:
     "Sage is a free, MIT-licensed Agent Skill for SEO (Search Engine Optimization), AEO (Answer Engine Optimization), GEO (Generative Engine Optimization), AIO (AI Optimization) and SXO (Search Experience Optimization). It turns a brand's own documents into one living Markdown profile, seo-geo.md, then audits visibility, AI crawler access, schema and content, checks entity consistency and page experience, builds keyword maps and frozen buyer question sets, guards migrations, runs honest experiments and writes back what changed using the host agent's own tools.",
   meta: {
     home: {
-      title: "Sage: Free SEO, AEO, GEO, AIO & SXO Skill",
+      title: "Sage: Get your product found, trusted, and ranked",
       description:
-        "A free, open-source Agent Skill for SEO, AEO, GEO, AIO and SXO. It learns your brand into seo-geo.md, then audits access, schema, content and entity facts with evidence.",
+        "A free, open-source Agent Skill for SEO, AEO, GEO, AIO and SXO. Teach your AI assistant your brand once in seo-geo.md, then fix what keeps your product from ranking.",
     },
     install: {
       title: "Install and update: Sage",
@@ -456,8 +456,8 @@ export const quickInstall = [
     label: "npx skills",
     kicker: "Any Agent Skills host",
     lines: [
-      { label: "Install in this project", command: "npx skills add Chethankumar443/sage" },
-      { label: "Or install for every project", command: "npx skills add Chethankumar443/sage --global" },
+      { label: "Install in this project", command: "npx skills add Chethankumar443/Brand-Sage-Skills" },
+      { label: "Or install for every project", command: "npx skills add Chethankumar443/Brand-Sage-Skills --global" },
     ],
     note: "Works with Claude Code, Codex, Cursor, OpenCode, Antigravity and other hosts. Needs Node.js 22.20 or newer for the skills CLI.",
   },
@@ -466,7 +466,7 @@ export const quickInstall = [
     label: "Claude Code plugin",
     kicker: "Managed installs and updates",
     lines: [
-      { label: "Add the marketplace once", command: "claude plugin marketplace add Chethankumar443/sage" },
+      { label: "Add the marketplace once", command: "claude plugin marketplace add Chethankumar443/Brand-Sage-Skills" },
       { label: "Then install the plugin", command: "claude plugin install sage@sage" },
     ],
     note: "Inside a Claude Code session you can run the same steps as /plugin marketplace add and /plugin install. The plugin wraps the same skill folder.",

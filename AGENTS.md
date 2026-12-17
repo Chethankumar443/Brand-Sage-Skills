@@ -20,13 +20,13 @@ Also update the **Current state** and **Open work** sections when they shift, an
 
 ## Project in one paragraph
 
-Sage (formerly AI Optimization Ledger) is a plain-Markdown Agent Skill for SEO, AEO, GEO, AIO and SXO with a persistent brand profile in `seo-geo.md`. The skill lives in `skills/sage/` (no scripts, no API keys). The website is an Astro 7 + React islands static build in `site/` that outputs to `docs/` for GitHub Pages at `https://chethankumar443.github.io/sage/`. Author: Chethan Kumar Jagadish Ulavi. License: MIT.
+Sage (formerly AI Optimization Ledger) is a plain-Markdown Agent Skill for SEO, AEO, GEO, AIO and SXO with a persistent brand profile in `seo-geo.md`. The skill lives in `skills/sage/` (no scripts, no API keys). The website is an Astro 7 + React islands static build in `site/` that outputs to `docs/` for GitHub Pages at `https://chethankumar443.github.io/Brand-Sage-Skills/`. Author: Chethan Kumar Jagadish Ulavi. License: MIT.
 
 ## Rules that must not be broken
 
 - Skill version is in `skills/sage/SKILL.md` frontmatter (`metadata.version`) and mirrored in `.claude-plugin/plugin.json`, `.claude-plugin/marketplace.json`, `site/src/data/site.ts` and `README.md`.
 - `SKILL.md` description must stay within 1024 characters and keep every trigger, including AIO, SXO and AI optimization.
-- Plugin and install commands always use the repository URL `https://github.com/Chethankumar443/sage`, never the profile URL. Profile URL is attribution only.
+- Plugin and install commands always use the repository URL `https://github.com/Chethankumar443/Brand-Sage-Skills`, never the profile URL. Profile URL is attribution only.
 - Site base path is `/sage` (configured in `site/astro.config.mjs`). Every internal link uses `href()`/`abs()` from `site/src/lib/url.ts` or `import.meta.env.BASE_URL`.
 - The site follows the Hallmark design system. After CSS or page changes run `node "C:/Users/cheth/.agents/skills/hallmark/scripts/sloplint.mjs" src --scope app --stage page` inside `site/` and keep it clean (0 FAIL, 0 REFLEX, 0 WARN).
 - Do not edit files with PowerShell `Get-Content`/`Set-Content` on non-ASCII Markdown or CSS; it double-encodes UTF-8. Use the edit tools or Node scripts reading and writing `utf8`.

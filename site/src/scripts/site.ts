@@ -2,7 +2,7 @@
 // on navigation and fires astro:page-load; everything here is idempotent and
 // tears itself down on astro:before-swap.
 
-const INTRO_LEAVE_MS = 680;
+const INTRO_LEAVE_MS = 520;
 
 let cleanupPage: (() => void) | null = null;
 let introStarted = false;
@@ -38,47 +38,20 @@ function playIntro(onDone: () => void) {
   introStarted = true;
 
   let leaving = false;
-  const skipButton = intro.querySelector<HTMLButtonElement>("[data-intro-skip]");
-
-  const removeListeners = () => {
-    window.removeEventListener("keydown", onKeyDown, true);
-  };
 
   const finish = () => {
     if (leaving) return;
     leaving = true;
-    removeListeners();
     finishIntro(intro, onDone);
   };
-
-  const onKeyDown = (event: KeyboardEvent) => {
-    if (event.key === "Escape") {
-      finish();
-      return;
-    }
-    if (
-      (event.key === "Enter" || event.key === " ") &&
-      event.target !== skipButton
-    ) {
-      event.preventDefault();
-      finish();
-    }
-  };
-
-  window.addEventListener("keydown", onKeyDown, true);
-  skipButton?.addEventListener("click", (event) => {
-    event.stopPropagation();
-    finish();
-  });
-  intro.addEventListener("click", finish);
 
   // Let the browser paint the cover before the animation begins.
   requestAnimationFrame(() => {
     requestAnimationFrame(() => intro.classList.add("is-playing"));
   });
 
-  // If a stylesheet or animation event never lands, close the cover anyway.
-  const maxWait = prefersReducedMotion() ? 60 : 3400;
+  // Auto-dismiss after ~3 seconds total (2.5s hold + 0.5s transition).
+  const maxWait = prefersReducedMotion() ? 60 : 2500;
   window.setTimeout(finish, maxWait);
 }
 
@@ -90,11 +63,20 @@ function initPage() {
 
   const cleanups: Array<() => void> = [];
 
-  // Sticky header hairline once the page scrolls.
+  // Sticky header hairline + scroll-progress fallback when scroll() is unsupported.
   const header = document.getElementById("site-header");
-  if (header) {
+  const scrollBar = document.querySelector<HTMLElement>(".scroll-progress");
+  const needsScrollFallback =
+    scrollBar && !CSS.supports("animation-timeline", "scroll()");
+  if (header || needsScrollFallback) {
     const onScroll = () => {
-      header.classList.toggle("is-scrolled", window.scrollY > 8);
+      if (header) header.classList.toggle("is-scrolled", window.scrollY > 8);
+      if (needsScrollFallback && scrollBar) {
+        const scrollable =
+          document.documentElement.scrollHeight - window.innerHeight;
+        const pct = scrollable > 0 ? Math.min(1, Math.max(0, window.scrollY / scrollable)) : 0;
+        scrollBar.style.transform = `scaleX(${pct})`;
+      }
     };
     onScroll();
     window.addEventListener("scroll", onScroll, { passive: true });

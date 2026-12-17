@@ -1,5 +1,7 @@
 import { useRef, useState, type KeyboardEvent } from "react";
 import CopyButton from "@/components/CopyButton";
+import { Button } from "@/components/ui/button";
+import { Frame, FramePanel } from "@/components/ui/frame";
 import { quickInstall } from "@/data/site";
 
 export default function InstallTabs() {
@@ -29,63 +31,69 @@ export default function InstallTabs() {
   };
 
   return (
-    <div className="install-tabs">
+    <Frame className="install-tabs">
       <div className="install-tabs__list" role="tablist" aria-label="Install routes">
         {quickInstall.map((route, index) => (
-          <button
+          <Button
             key={route.id}
-            ref={(el) => {
+            ref={(el: HTMLButtonElement | null) => {
               tabsRef.current[index] = el;
             }}
             type="button"
             role="tab"
+            variant="pill"
+            size="sm"
+            active={active === index}
             id={`install-tab-${route.id}`}
             aria-selected={active === index}
             aria-controls={`install-panel-${route.id}`}
             tabIndex={active === index ? 0 : -1}
-            className="install-tabs__tab"
             onClick={() => setActive(index)}
             onKeyDown={(event) => onKeyDown(event, index)}
           >
             {route.label}
-          </button>
+          </Button>
         ))}
       </div>
 
       {quickInstall.map((route, index) => (
-        <div
+        <FramePanel
           key={route.id}
-          role="tabpanel"
-          id={`install-panel-${route.id}`}
-          aria-labelledby={`install-tab-${route.id}`}
-          hidden={active !== index}
-          className="install-tabs__panel"
+          className="install-tabs__panel-wrap"
         >
-          <p className="install-tabs__route">{route.kicker}</p>
-          <div className="install-tabs__lines">
-            {route.lines.map((line, lineIndex) => (
-              <div className="cmd" key={lineIndex}>
-                {line.label && <p className="cmd__label">{line.label}</p>}
-                <div className="cmd__row">
-                  <pre className="cmd__code">
-                    <code>{line.command}</code>
-                  </pre>
-                  {!line.command.includes("→") && (
-                    <CopyButton
-                      text={line.command}
-                      label="Copy"
-                      copiedLabel="Copied"
-                      variant="dark"
-                      className="cmd__copy"
-                    />
-                  )}
+          <div
+            role="tabpanel"
+            id={`install-panel-${route.id}`}
+            aria-labelledby={`install-tab-${route.id}`}
+            hidden={active !== index}
+            className="install-tabs__panel"
+          >
+            <p className="install-tabs__route">{route.kicker}</p>
+            <div className="install-tabs__lines">
+              {route.lines.map((line, lineIndex) => (
+                <div className="cmd" key={lineIndex}>
+                  {line.label && <p className="cmd__label">{line.label}</p>}
+                  <div className="cmd__row">
+                    <pre className="cmd__code">
+                      <code>{line.command}</code>
+                    </pre>
+                    {!line.command.includes("→") && (
+                      <CopyButton
+                        text={line.command}
+                        label="Copy"
+                        copiedLabel="Copied"
+                        variant="dark"
+                        className="cmd__copy"
+                      />
+                    )}
+                  </div>
                 </div>
-              </div>
-            ))}
+              ))}
+            </div>
+            <p className="install-tabs__note">{route.note}</p>
           </div>
-          <p className="install-tabs__note">{route.note}</p>
-        </div>
+        </FramePanel>
       ))}
-    </div>
+    </Frame>
   );
 }

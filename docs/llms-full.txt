@@ -2,7 +2,7 @@
 Be the answer. Keep the record.
 
 URL: https://chethankumar443.github.io/sage/
-Repository: https://github.com/Chethankumar443/sage
+Repository: https://github.com/Chethankumar443/Brand-Sage-Skills
 Author: Chethan Kumar Jagadish Ulavi (https://github.com/Chethankumar443, chethan.ulavi.00075@gmail.com)
 License: MIT, copyright 2026 Chethan Kumar Jagadish Ulavi
 Version: 2.3.0, last reviewed 17 Dec 2026
@@ -11,7 +11,7 @@ Version: 2.3.0, last reviewed 17 Dec 2026
 
 Sage is a free, MIT-licensed Agent Skill for SEO (Search Engine Optimization), AEO (Answer Engine Optimization), GEO (Generative Engine Optimization), AIO (AI Optimization) and SXO (Search Experience Optimization). It turns a brand's own documents into one living Markdown profile, seo-geo.md, then audits visibility, AI crawler access, schema and content, checks entity consistency and page experience, builds keyword maps and frozen buyer question sets, guards migrations, runs honest experiments and writes back what changed using the host agent's own tools.
 
-Free, open-source Agent Skill for SEO, AEO, GEO, AIO and SXO with a persistent brand profile in seo-geo.md.
+Free, open-source Agent Skill that helps your product get found, trusted, and ranked across search and AI, backed by a living brand profile in seo-geo.md.
 
 ## At a glance
 
@@ -193,9 +193,9 @@ There are three routes. Use one route per agent.
 Requires Node.js 22.20 or newer for the skills CLI.
 
 ```
-npx skills add Chethankumar443/sage
-npx skills add Chethankumar443/sage --global
-Chethankumar443/sage --agent claude-code opencode --yes
+npx skills add Chethankumar443/Brand-Sage-Skills
+npx skills add Chethankumar443/Brand-Sage-Skills --global
+Chethankumar443/Brand-Sage-Skills --agent claude-code opencode --yes
 npx skills list
 npx skills update
 npx skills remove sage --yes
@@ -204,8 +204,8 @@ npx skills remove sage --yes
 ### Route B: Claude Code plugin
 
 ```
-claude plugin marketplace add Chethankumar443/sage
-/plugin marketplace add Chethankumar443/sage
+claude plugin marketplace add Chethankumar443/Brand-Sage-Skills
+/plugin marketplace add Chethankumar443/Brand-Sage-Skills
 claude plugin install sage@sage
 /plugin install sage@sage
 claude plugin list
@@ -214,11 +214,11 @@ claude plugin uninstall sage@sage
 claude plugin marketplace update sage
 ```
 
-The plugin skill is namespaced as /sage:sage. One-step install (Claude Code v2.1.292 or later): claude plugin install sage --marketplace Chethankumar443/sage. Third-party marketplaces do not auto-update unless enabled under /plugin.
+The plugin skill is namespaced as /sage:sage. One-step install (Claude Code v2.1.292 or later): claude plugin install sage --marketplace Chethankumar443/Brand-Sage-Skills. Third-party marketplaces do not auto-update unless enabled under /plugin.
 
 ### Route C: manual copy
 
-Clone https://github.com/Chethankumar443/sage.git, then copy skills/sage/ into your agent's skills directory. A copy in .agents/skills/sage/ works for Antigravity, OpenCode, Codex, Cursor and most Agent Skills hosts; Claude Code reads .claude/skills/sage/. Update by replacing the folder; remove by deleting it.
+Clone https://github.com/Chethankumar443/Brand-Sage-Skills.git, then copy skills/sage/ into your agent's skills directory. A copy in .agents/skills/sage/ works for Antigravity, OpenCode, Codex, Cursor and most Agent Skills hosts; Claude Code reads .claude/skills/sage/. Update by replacing the folder; remove by deleting it.
 
 ### Host paths
 

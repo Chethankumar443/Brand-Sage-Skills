@@ -1,5 +1,6 @@
 ---
 import BaseLayout from "@/layouts/BaseLayout.astro";
+import BranchedToc, { type TocBranchItem } from "@/components/BranchedToc";
 import { site, playbooks, playbookFamilies } from "@/data/site";
 import { href } from "@/lib/url";
 
@@ -7,6 +8,13 @@ const numbered = playbooks.map((p, index) => ({
   ...p,
   number: String(index + 1).padStart(2, "0"),
   anchor: `#${p.slug}`,
+}));
+
+const playbookBranches: TocBranchItem[] = playbookFamilies.map((family) => ({
+  label: family.name,
+  children: numbered
+    .filter((p) => p.family === family.name)
+    .map((p) => ({ value: p.slug, label: `${p.number} ${p.title}` })),
 }));
 ---
 
@@ -31,7 +39,7 @@ const numbered = playbooks.map((p, index) => ({
         <nav class="page-hero__routes" aria-label="Playbook families on this page">
           {
             playbookFamilies.map((family, index) => (
-              <a href={`#family-${index + 1}`}>
+              <a class="coss-btn coss-btn--outline coss-btn--sm" style="white-space: nowrap" href={`#family-${index + 1}`}>
                 <span>{String(index + 1).padStart(2, "0")}</span> {family.name}
               </a>
             ))
@@ -39,8 +47,8 @@ const numbered = playbooks.map((p, index) => ({
         </nav>
       </div>
 
-      <div class="page-hero__sheet" data-reveal style="--reveal-delay: 130ms">
-        <article class="sheet sheet--compact" aria-label="How a task moves through the skill">
+      <div class="page-hero__sheet coss-frame" data-reveal style="--reveal-delay: 130ms">
+        <article class="sheet sheet--compact coss-frame__panel" aria-label="How a task moves through the skill">
           <header class="sheet__head">
             <span class="sheet__file">how-a-task-runs.md</span>
             <span class="sheet__status">from request to record</span>
@@ -83,29 +91,12 @@ const numbered = playbooks.map((p, index) => ({
     <div class="wrap playbooks__grid">
       <aside class="playbooks__rail" aria-label="Playbook contents">
         <p class="toc-title">Contents</p>
-        <nav>
-          {
-            playbookFamilies.map((family, index) => (
-              <div class="rail__group">
-                <a class="rail__family" href={`#family-${index + 1}`}>
-                  {family.name}
-                </a>
-                <ul>
-                  {numbered
-                    .filter((p) => p.family === family.name)
-                    .map((p) => (
-                      <li>
-                        <a href={p.anchor}>
-                          <span aria-hidden="true">{p.number}</span>
-                          {p.title}
-                        </a>
-                      </li>
-                    ))}
-                </ul>
-              </div>
-            ))
-          }
-        </nav>
+        <BranchedToc
+          client:load
+          items={playbookBranches}
+          defaultOpen={[0, 1]}
+          defaultActive="onboarding"
+        />
         <div class="docs__toc-foot">
           <p>Ready to try them?</p>
           <a class="text-link" href={href("install/")}>Install the skill</a>

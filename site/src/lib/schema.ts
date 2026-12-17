@@ -206,7 +206,7 @@ export function buildGraph(options: {
             "@type": "HowToStep",
             position: 2,
             name: "Install the skill",
-            text: "Run npx skills add Chethankumar443/sage for any Agent Skills host, or add and install the Claude Code plugin from the marketplace. You can also copy the skill folder by hand.",
+            text: "Run npx skills add Chethankumar443/Brand-Sage-Skills for any Agent Skills host, or add and install the Claude Code plugin from the marketplace. You can also copy the skill folder by hand.",
             url: `${pageUrl}#skills-cli`,
           },
           {

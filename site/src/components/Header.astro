@@ -1,62 +1,19 @@
 ---
-import LogoMark from "@/components/LogoMark.astro";
+import HeaderNav from "@/components/HeaderNav";
 import { site } from "@/data/site";
 import { href } from "@/lib/url";
 
 interface Props {
   current?: "home" | "install" | "playbooks" | "notFound";
 }
-
-const { current } = Astro.props;
-const links = [
-  { key: "install", label: "Install", path: "install/" },
-  { key: "playbooks", label: "Playbooks", path: "playbooks/" },
-] as const;
 ---
 
-<header class="site-header" id="site-header">
-  <div class="wrap site-header__inner">
-    <a class="brand" href={href("")} aria-label={`${site.name}, back to overview`}>
-      <LogoMark class="brand__mark" size={34} />
-      <span class="brand__name">{site.name}</span>
-    </a>
-
-    <nav class="nav-desktop" aria-label="Primary">
-      {links.map((link) => (
-        <a
-          class="nav-link"
-          href={href(link.path)}
-          aria-current={current === link.key ? "page" : undefined}
-        >
-          {link.label}
-        </a>
-      ))}
-      <a class="nav-link nav-link--source" href={site.repo}>
-        GitHub
-      </a>
-    </nav>
-
-    <details class="nav-mobile">
-      <summary aria-label="Open menu">
-        <span class="nav-mobile__label">Menu</span>
-        <span class="nav-mobile__icon" aria-hidden="true">
-          <span></span>
-          <span></span>
-        </span>
-      </summary>
-      <nav class="nav-mobile__panel" aria-label="Mobile">
-        <a href={href("")} aria-current={current === "home" ? "page" : undefined}>Overview</a>
-        {links.map((link) => (
-          <a
-            href={href(link.path)}
-            aria-current={current === link.key ? "page" : undefined}
-          >
-            {link.label}
-          </a>
-        ))}
-        <a href={site.repo}>GitHub repository</a>
-        <a href={href("install/#update")}>Update the skill</a>
-      </nav>
-    </details>
-  </div>
+<header class="site-header-shell" id="site-header">
+  <HeaderNav
+    client:load
+    homeHref={href("")}
+    installHref={href("install/")}
+    playbooksHref={href("playbooks/")}
+    repoHref={site.repo}
+  />
 </header>

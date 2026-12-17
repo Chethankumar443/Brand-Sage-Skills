@@ -1,0 +1,24 @@
+---
+import LogoMark from "@/components/LogoMark.astro";
+import { factsStrip } from "@/data/site";
+
+const repeated = [...factsStrip, ...factsStrip, ...factsStrip];
+---
+
+<aside class="marquee" aria-label="Sage at a glance">
+  <div class="marquee__viewport">
+    <div class="marquee__track">
+      {[0, 1].map((dup) => (
+        <ul class="marquee__group" role="list" aria-hidden={dup === 1 ? "true" : undefined}>
+          {repeated.map((fact) => (
+            <li class="marquee__item">
+              <LogoMark class="marquee__logo" size={18} />
+              <span class="marquee__value num">{fact.value}</span>
+              <span class="marquee__label">{fact.label}</span>
+            </li>
+          ))}
+        </ul>
+      ))}
+    </div>
+  </div>
+</aside>

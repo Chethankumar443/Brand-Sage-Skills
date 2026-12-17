@@ -79,7 +79,7 @@ const ogSvg = `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630"
     <text x="510" y="568" fill="${BRASS}">/</text>
     <text x="532" y="568">Converted</text>
   </g>
-  <text x="1128" y="568" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="${INK_SOFT}">chethankumar443.github.io/sage</text>
+  <text x="1128" y="568" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="${INK_SOFT}">chethankumar443.github.io/Brand-Sage-Skills</text>
   <circle cx="1116" cy="116" r="78" fill="none" stroke="${BRASS}" stroke-width="2"/>
   <circle cx="1116" cy="116" r="66" fill="none" stroke="${BRASS}" stroke-width="1"/>
   <text x="1116" y="112" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="25" fill="${GREEN}">v2.3.0</text>
@@ -108,12 +108,12 @@ fs.writeFileSync(path.join(publicDir, "site.webmanifest"), JSON.stringify(manife
 /* ---------- robots.txt ---------- */
 fs.writeFileSync(
   path.join(publicDir, "robots.txt"),
-  `# Sage: https://chethankumar443.github.io/sage/
+  `# Sage: https://chethankumar443.github.io/Brand-Sage-Skills/
 User-agent: *
 Allow: /
 
-Sitemap: https://chethankumar443.github.io/sage/sitemap.xml
-# Plain text for assistants: https://chethankumar443.github.io/sage/llms.txt
+Sitemap: https://chethankumar443.github.io/Brand-Sage-Skills/sitemap.xml
+# Plain text for assistants: https://chethankumar443.github.io/Brand-Sage-Skills/llms.txt
 `,
   "utf8"
 );

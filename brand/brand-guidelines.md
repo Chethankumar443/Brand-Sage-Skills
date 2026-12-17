@@ -7,8 +7,8 @@ The one-page standard for anyone writing Sage content or extending the skill.
 - **Name**: Sage (one word, capital S). The skill id, folder and repo name are always `sage`. Formerly AI Optimization Ledger (v2.1.x). Never shorten the name in prose or headings; the tagline carries the "answer" idea: Be the answer. Keep the record.
 - **Skill id**: `sage` (lowercase, used in folder names and frontmatter `name`).
 - **Owner / author**: Chethan Kumar Jagadish Ulavi, GitHub [@Chethankumar443](https://github.com/Chethankumar443).
-- **Home**: `https://github.com/Chethankumar443/sage`.
-- **Website**: `https://chethankumar443.github.io/sage/`.
+- **Home**: `https://github.com/Chethankumar443/Brand-Sage-Skills`.
+- **Website**: `https://chethankumar443.github.io/Brand-Sage-Skills/`.
 - **License**: MIT (c) 2026 Chethan Kumar Jagadish Ulavi.
 - **Mission**: Help every brand become the answer its customers are looking for - honestly, measurably, and with a record of what changed.
 - **Essence**: Be the answer. Keep the record.

@@ -2,7 +2,7 @@
 
 > Sage is a free, MIT-licensed Agent Skill for SEO (Search Engine Optimization), AEO (Answer Engine Optimization), GEO (Generative Engine Optimization), AIO (AI Optimization) and SXO (Search Experience Optimization). It turns a brand's own documents into one living Markdown profile, seo-geo.md, then audits visibility, AI crawler access, schema and content, checks entity consistency and page experience, builds keyword maps and frozen buyer question sets, guards migrations, runs honest experiments and writes back what changed using the host agent's own tools.
 
-Version 2.3.0, reviewed 17 Dec 2026. License: MIT. Author: Chethan Kumar Jagadish Ulavi (https://github.com/Chethankumar443/sage).
+Version 2.3.0, reviewed 17 Dec 2026. License: MIT. Author: Chethan Kumar Jagadish Ulavi (https://github.com/Chethankumar443/Brand-Sage-Skills).
 
 ## Pages
 
@@ -17,8 +17,8 @@ Sage works across SEO (found), AEO (answered), GEO (cited), AIO (AI Optimization
 ## Quick install
 
 ```
-npx skills add Chethankumar443/sage
-claude plugin marketplace add Chethankumar443/sage
+npx skills add Chethankumar443/Brand-Sage-Skills
+claude plugin marketplace add Chethankumar443/Brand-Sage-Skills
 claude plugin install sage@sage
 ```
 
@@ -109,4 +109,4 @@ Yes. Run it in each client's project folder with its own seo-geo.md. The MIT lic
 
 - [Full text for assistants](https://chethankumar443.github.io/sage/llms-full.txt)
 - [Sitemap](https://chethankumar443.github.io/sage/sitemap.xml)
-- [Source repository](https://github.com/Chethankumar443/sage)
+- [Source repository](https://github.com/Chethankumar443/Brand-Sage-Skills)

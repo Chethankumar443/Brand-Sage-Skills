@@ -1,4 +1,12 @@
 ---
+import {
+  Compass,
+  Download,
+  BookOpen,
+  GitBranch,
+  CircleAlert,
+  GitPullRequest,
+} from "lucide-react";
 import LogoMark from "@/components/LogoMark.astro";
 import { site } from "@/data/site";
 import { href } from "@/lib/url";
@@ -6,62 +14,73 @@ import { href } from "@/lib/url";
 const year = 2026;
 ---
 
-<footer class="site-footer surface-dark">
-  <div class="site-footer__watermark" aria-hidden="true">
-    <LogoMark size="100%" />
-  </div>
-
+<footer class="site-footer">
   <div class="wrap">
-    <div class="site-footer__top">
+    <nav class="site-footer__topbar" aria-label="Footer navigation">
+      <a href={href("")}>
+        <Compass size={16} strokeWidth={1.75} aria-hidden="true" />
+        <span>Overview</span>
+      </a>
+      <a href={href("install/")}>
+        <Download size={16} strokeWidth={1.75} aria-hidden="true" />
+        <span>Install</span>
+      </a>
+      <a href={href("playbooks/")}>
+        <BookOpen size={16} strokeWidth={1.75} aria-hidden="true" />
+        <span>Playbooks</span>
+      </a>
+      <a href={site.repo}>
+        <GitBranch size={16} strokeWidth={1.75} aria-hidden="true" />
+        <span>GitHub</span>
+      </a>
+      <a href={`${site.repo}/issues`}>
+        <CircleAlert size={16} strokeWidth={1.75} aria-hidden="true" />
+        <span>Raise an issue</span>
+      </a>
+      <a href={`${site.repo}/pulls`}>
+        <GitPullRequest size={16} strokeWidth={1.75} aria-hidden="true" />
+        <span>Open a PR</span>
+      </a>
+    </nav>
+
+    <div class="site-footer__grid">
       <div class="site-footer__brand">
         <a class="site-footer__brandlink" href={href("")} aria-label={`${site.name}, back to overview`}>
-          <LogoMark class="site-footer__mark" size={46} />
+          <LogoMark class="site-footer__mark" size={34} />
           <span class="site-footer__name">{site.name}</span>
         </a>
-        <p class="site-footer__tagline">Be the answer. <em>Keep the record.</em></p>
         <p class="site-footer__note">
-          A free, MIT-licensed Agent Skill for SEO, AEO, GEO, AIO and SXO. Plain
-          Markdown, one living brand profile, and an honest record of what was
-          checked.
+          A free, plain-Markdown skill that helps your product get found,
+          trusted, and ranked across search and AI.
         </p>
       </div>
 
-      <nav class="site-footer__col" aria-label="Site">
-        <h2>Site</h2>
-        <a href={href("")}>Overview</a>
-        <a href={href("install/")}>Install and update</a>
-        <a href={href("playbooks/")}>Playbooks</a>
-        <a href={href("") + "#faq"}>Questions</a>
-      </nav>
+      <div class="site-footer__contact">
+        <h2>Contribute &amp; contact</h2>
+        <div class="site-footer__pills">
+          <a class="site-footer__pill" href={`${site.repo}/issues`}>Report an issue</a>
+          <a class="site-footer__pill" href={`${site.repo}/pulls`}>Open a pull request</a>
+          <a class="site-footer__pill" href={`mailto:${site.author.email}`}>{site.author.email}</a>
+        </div>
+      </div>
 
-      <nav class="site-footer__col" aria-label="Project">
-        <h2>Project</h2>
-        <a href={site.repo}>GitHub repository</a>
-        <a href={`${site.repo}/blob/main/README.md`}>README</a>
-        <a href={site.releases}>Releases</a>
-        <a href={`${site.repo}/blob/main/skills/sage/SKILL.md`}>SKILL.md</a>
-        <a href={site.licenseUrl}>MIT license</a>
-      </nav>
-
-      <nav class="site-footer__col" aria-label="For machines and readers">
-        <h2>Plain files</h2>
-        <a href={href("llms.txt")}>llms.txt</a>
-        <a href={href("llms-full.txt")}>llms-full.txt</a>
-        <a href={href("sitemap.xml")}>sitemap.xml</a>
-        <a href={href("robots.txt")}>robots.txt</a>
+      <nav class="site-footer__files" aria-label="Project files">
+        <h2>Project &amp; plain files</h2>
+        <div class="site-footer__filelinks">
+          <a href={href("llms.txt")}>llms.txt</a>
+          <a href={href("llms-full.txt")}>llms-full.txt</a>
+          <a href={href("sitemap.xml")}>sitemap.xml</a>
+          <a href={site.licenseUrl}>MIT license</a>
+        </div>
       </nav>
     </div>
 
+    <p class="site-footer__giant" aria-hidden="true">{site.name}</p>
+
     <div class="site-footer__colophon">
-      <p>
-        <span>&copy; {year} {site.author.name}.</span>
-        <span>{site.license} licensed.</span>
-        <span>Version {site.version}, reviewed {site.lastReviewedLabel}.</span>
-      </p>
-      <p class="site-footer__type">
-        Set in Newsreader, Hanken Grotesk and DM Mono. Built with Astro. No
-        trackers, no cookies, no analytics.
-      </p>
+      <p>&copy; {year} {site.author.name}. {site.license} licensed.</p>
+      <p>Version {site.version}, reviewed {site.lastReviewedLabel}.</p>
+      <p>Get your product found, trusted, and ranked.</p>
     </div>
   </div>
 </footer>
