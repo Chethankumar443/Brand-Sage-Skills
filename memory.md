@@ -90,6 +90,13 @@ Hosts: Antigravity, OpenCode, Claude Code, Codex, Cursor and other Agent Skills 
 
 ## Change log
 
+### 2026-12-17: Published v2.2.0 and verified live site
+
+- Committed the full rebrand and site rebuild as `b051217` ("Release v2.2.0: rebrand to Sage, five disciplines, rebuilt site and docs") and pushed to `main`.
+- Tagged `v2.2.0` and published the GitHub release at https://github.com/Chethankumar443/sage/releases/tag/v2.2.0.
+- Verified all live GitHub Pages routes and assets under https://chethankumar443.github.io/sage/ return 200, canonical/JSON-LD URLs use `/sage/`, and no old base slug appears in live output.
+- Stopped the local preview server after QA.
+
 ### 2026-12-17: Renamed GitHub repository to sage
 
 - Renamed Chethankumar443/ai-optimization-ledger to Chethankumar443/sage with the GitHub API (PATCH 200, public repo) and pointed origin at https://github.com/Chethankumar443/sage.git.

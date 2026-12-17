@@ -38,12 +38,12 @@ Last updated: 2026-12-17. Read `memory.md` first for context and decisions.
 - [x] Fix mobile overflow on the install page: long inline commands now wrap below 40rem and the host table sits in a focusable scroll region.
 - [x] Confirm no horizontal overflow on home, install or playbooks at 375/390px, 1280, 1440 and 1920.
 
-## Phase 3: Repository rename (pending, ready)
+## Phase 3: Repository rename (done)
 
-- [ ] Rename GitHub repository `Chethankumar443/ai-optimization-ledger` to `sage` through GitHub API with stored credentials.
-- [ ] Update local git remote to `https://github.com/Chethankumar443/sage.git`.
-- [ ] Verify GitHub Pages URL `https://chethankumar443.github.io/sage/` serves the new build after push.
-- [ ] Verify old links/sitemap/canonical point to `/sage/` and no `/ai-optimization-ledger/` remains in built output except unavoidable historical text.
+- [x] Rename GitHub repository `Chethankumar443/ai-optimization-ledger` to `sage` through GitHub API with stored credentials.
+- [x] Update local git remote to `https://github.com/Chethankumar443/sage.git`.
+- [x] Verify GitHub Pages URL `https://chethankumar443.github.io/sage/` serves the new build after push.
+- [x] Verify old links/sitemap/canonical point to `/sage/` and no `/ai-optimization-ledger/` remains in built output except unavoidable historical text.
 
 ## Phase 4: README and repo assets (mostly done)
 
@@ -62,18 +62,18 @@ Last updated: 2026-12-17. Read `memory.md` first for context and decisions.
 - [x] Create this `PHASE.md` tracking done and remaining work.
 - [x] Add `.hallmark/` to `.gitignore`.
 
-## Phase 6: Publish and verify (pending)
+## Phase 6: Publish and verify (done)
 
-- [ ] Review `git status`, ensure `.hallmark/` and `Brand-building-skills/` are not staged.
-- [ ] Commit all source, docs, assets, memory and phase files.
-- [ ] Push to `main` after repo rename.
-- [ ] Wait for Pages deployment, then verify live URLs: `/`, `/install/`, `/playbooks/`, `/404.html`, `_astro/*`, `robots.txt`, `sitemap.xml`, `llms.txt`, `llms-full.txt`, favicon files, `og-image.png`, `site.webmanifest`.
-- [ ] Check live HTML has JSON-LD with `/sage/` URLs and no mixed old base paths.
-- [ ] Tag and publish release v2.2.0 (if release workflow is used) and confirm plugin marketplace resolves from repository root.
+- [x] Review `git status`, ensure `.hallmark/` and `Brand-building-skills/` are not staged.
+- [x] Commit all source, docs, assets, memory and phase files (commit `b051217`).
+- [x] Push to `main` after repo rename.
+- [x] Wait for Pages deployment, then verify live URLs: `/`, `/install/`, `/playbooks/`, `/404.html`, `_astro/*`, `robots.txt`, `sitemap.xml`, `llms.txt`, `llms-full.txt`, favicon files, `og-image.png`, `site.webmanifest`.
+- [x] Check live HTML has JSON-LD with `/sage/` URLs and no mixed old base paths.
+- [x] Tag and publish release v2.2.0 (tag pushed, release published) and confirm plugin marketplace manifests point to the repository root.
 
-## Phase 7: Post-launch follow-up (optional)
+## Phase 7: Post-launch follow-up (optional, remaining)
 
-- [ ] Run a real visual QA screenshot pass and fix any spacing or typography issues.
+- [x] Run a real visual QA screenshot pass and fix any spacing or typography issues (headless Chrome CDP pass, mobile overflow fixed).
 - [ ] Test `npx skills add Chethankumar443/sage` and `claude plugin marketplace add Chethankumar443/sage` when a clean environment is available.
 - [ ] Consider adding an MP4 demo and uploading it as a GitHub attachment if desired.
 - [ ] Re-run a GEO policy refresh when `last_reviewed` is more than 90 days old.
