@@ -5,7 +5,7 @@ URL: https://chethankumar443.github.io/sage/
 Repository: https://github.com/Chethankumar443/sage
 Author: Chethan Kumar Jagadish Ulavi (https://github.com/Chethankumar443, chethan.ulavi.00075@gmail.com)
 License: MIT, copyright 2026 Chethan Kumar Jagadish Ulavi
-Version: 2.2.0, last reviewed 17 Dec 2026
+Version: 2.3.0, last reviewed 17 Dec 2026
 
 ## Summary
 
@@ -46,7 +46,7 @@ SEO, AEO, GEO, AIO and SXO sound alike and are sold as one thing. They are five 
 - Answer content (answer-content.md, answer-brief.md): Scores pages, rewrites them answer-first, runs a content-shape check and plans new pages with answer-first briefs.
 - Keywords and questions (keyword-research.md, question-set.md): Builds topic clusters from free sources without inventing search volume, and freezes a buyer question set with stable IDs for k/n tracking.
 - Change and experiments (change-guard.md, experiments-and-attribution.md): Guards redirects, parity and robots through a migration or relaunch, and pre-registers one change with test and control pages so the result can be read honestly.
-- Policy refresh (policy-refresh.md): Keeps crawler, schema and Search Console facts dated and tied to operator documentation, so advice does not outlive the rules it came from.
+- Policy refresh (policy-refresh.md): Keeps crawler, schema, Search Console, structured-data and page-experience facts dated across all five disciplines and tied to operator documentation, so advice does not outlive the rules it came from.
 
 ## Answer Readiness Score
 
@@ -172,9 +172,9 @@ Refresh dated platform facts and see the shape of a finished audit.
 
 Reference: skills/sage/references/policy-refresh.md
 
-Use it when: Platform rules may have changed, or the skill's last review date is more than 90 days old.
-What you get: A dated volatile-facts table, a primary-source watchlist and a change report with sources.
-Example prompt: Refresh the GEO rules. Is this still current?
+Use it when: Platform rules for SEO, AEO, GEO, AIO or SXO may have changed, or the skill's last review date is more than 90 days old.
+What you get: Dated volatile-facts tables for all five disciplines, a primary-source watchlist and a change report with sources.
+Example prompt: Refresh the rules for SEO, AEO, GEO, AIO and SXO. Is this still current?
 
 #### Worked example
 
@@ -242,7 +242,7 @@ Clone https://github.com/Chethankumar443/sage.git, then copy skills/sage/ into y
 - Track buyer questions: "Build the buyer questions we should track in AI assistants."
 - Guard a migration: "We are moving to a new domain next month. What must not break?"
 - Test a change: "Did that rewrite actually work? Set up a test."
-- Refresh the rules: "Refresh the GEO rules. Is this still current?"
+- Refresh the rules: "Refresh the rules for SEO, AEO, GEO, AIO and SXO. Is this still current?"
 
 ## Honest limits
 
@@ -319,7 +319,7 @@ No. seo-geo.md lives in your project root, and reports live in seo-geo-reports/.
 
 ### How do I know which version I have?
 
-Open the installed SKILL.md and read metadata.version in its frontmatter, or run npx skills list to see the installed skill. The latest release is listed on GitHub. This site documents version 2.2.0, reviewed 17 Dec 2026.
+Open the installed SKILL.md and read metadata.version in its frontmatter, or run npx skills list to see the installed skill. The latest release is listed on GitHub. This site documents version 2.3.0, reviewed 17 Dec 2026.
 
 ### Can I install it in more than one agent on the same machine?
 

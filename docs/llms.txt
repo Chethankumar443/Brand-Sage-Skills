@@ -2,7 +2,7 @@
 
 > Sage is a free, MIT-licensed Agent Skill for SEO (Search Engine Optimization), AEO (Answer Engine Optimization), GEO (Generative Engine Optimization), AIO (AI Optimization) and SXO (Search Experience Optimization). It turns a brand's own documents into one living Markdown profile, seo-geo.md, then audits visibility, AI crawler access, schema and content, checks entity consistency and page experience, builds keyword maps and frozen buyer question sets, guards migrations, runs honest experiments and writes back what changed using the host agent's own tools.
 
-Version 2.2.0, reviewed 17 Dec 2026. License: MIT. Author: Chethan Kumar Jagadish Ulavi (https://github.com/Chethankumar443/sage).
+Version 2.3.0, reviewed 17 Dec 2026. License: MIT. Author: Chethan Kumar Jagadish Ulavi (https://github.com/Chethankumar443/sage).
 
 ## Pages
 
@@ -51,7 +51,7 @@ Requires an agent that can read and write files and fetch web pages. No scripts,
 
 ### Keep it current
 
-- [Policy refresh](https://chethankumar443.github.io/sage/playbooks/#policy-refresh): Platform rules may have changed, or the skill's last review date is more than 90 days old. Output: A dated volatile-facts table, a primary-source watchlist and a change report with sources.
+- [Policy refresh](https://chethankumar443.github.io/sage/playbooks/#policy-refresh): Platform rules for SEO, AEO, GEO, AIO or SXO may have changed, or the skill's last review date is more than 90 days old. Output: Dated volatile-facts tables for all five disciplines, a primary-source watchlist and a change report with sources.
 - [Worked example](https://chethankumar443.github.io/sage/playbooks/#worked-example): You want to see the shape of a finished audit before running your own. Output: A format reference only. Its facts are never reused for another brand.
 
 ## Honest limits

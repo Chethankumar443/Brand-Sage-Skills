@@ -13,7 +13,7 @@ export const site = {
   repoSlug: "Chethankumar443/sage",
   releases: "https://github.com/Chethankumar443/sage/releases",
   licenseUrl: "https://github.com/Chethankumar443/sage/blob/main/LICENSE",
-  version: "2.2.0",
+  version: "2.3.0",
   lastReviewed: "2026-12-17",
   lastReviewedLabel: "17 Dec 2026",
   license: "MIT",
@@ -181,9 +181,9 @@ export const playbooks: Playbook[] = [
     file: "policy-refresh.md",
     title: "Policy refresh",
     family: "Keep it current",
-    when: "Platform rules may have changed, or the skill's last review date is more than 90 days old.",
-    output: "A dated volatile-facts table, a primary-source watchlist and a change report with sources.",
-    prompt: "Refresh the GEO rules. Is this still current?",
+    when: "Platform rules for SEO, AEO, GEO, AIO or SXO may have changed, or the skill's last review date is more than 90 days old.",
+    output: "Dated volatile-facts tables for all five disciplines, a primary-source watchlist and a change report with sources.",
+    prompt: "Refresh the rules for SEO, AEO, GEO, AIO and SXO. Is this still current?",
   },
   {
     slug: "worked-example",
@@ -253,7 +253,7 @@ export const capabilities: Capability[] = [
   },
   {
     title: "Policy refresh",
-    body: "Keeps crawler, schema and Search Console facts dated and tied to operator documentation, so advice does not outlive the rules it came from.",
+    body: "Keeps crawler, schema, Search Console, structured-data and page-experience facts dated across all five disciplines and tied to operator documentation, so advice does not outlive the rules it came from.",
     files: "policy-refresh.md",
   },
 ];
@@ -520,7 +520,7 @@ export const usagePrompts = [
   { job: "Track buyer questions", prompt: "Build the buyer questions we should track in AI assistants." },
   { job: "Guard a migration", prompt: "We are moving to a new domain next month. What must not break?" },
   { job: "Test a change", prompt: "Did that rewrite actually work? Set up a test." },
-  { job: "Refresh the rules", prompt: "Refresh the GEO rules. Is this still current?" },
+  { job: "Refresh the rules", prompt: "Refresh the rules for SEO, AEO, GEO, AIO and SXO. Is this still current?" },
 ];
 
 export const installFaqs: Faq[] = [
@@ -552,7 +552,7 @@ export const installFaqs: Faq[] = [
   {
     question: "How do I know which version I have?",
     answer:
-      "Open the installed SKILL.md and read metadata.version in its frontmatter, or run npx skills list to see the installed skill. The latest release is listed on GitHub. This site documents version 2.2.0, reviewed 17 Dec 2026.",
+      "Open the installed SKILL.md and read metadata.version in its frontmatter, or run npx skills list to see the installed skill. The latest release is listed on GitHub. This site documents version 2.3.0, reviewed 17 Dec 2026.",
   },
   {
     question: "Can I install it in more than one agent on the same machine?",

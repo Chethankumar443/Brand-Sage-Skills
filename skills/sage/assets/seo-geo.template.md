@@ -192,7 +192,7 @@ Things the documents didn't answer and the user hasn't confirmed yet.
 | Answer Presence Probe | [date] | [date + 30 days] | Re-run the same question set (`references/visibility-audit.md`) |
 | Full visibility audit | [date] | [date + 90 days] | `references/visibility-audit.md` |
 | Access check (robots, rendering, Search Console controls, crawler logs) | [date] | [date + 30 days] | `references/ai-access.md` |
-| GEO rules review (crawlers, schema, Search Console) | [date] | [date + 90 days] | `references/policy-refresh.md` |
+| Policy refresh review (SEO, AEO, GEO, AIO, SXO: crawlers, schema, Search Console, page experience) | [date] | [date + 90 days] | `references/policy-refresh.md` |
 | Experiment readout (if one is running) | [date] | [registered readout date] | `references/experiments-and-attribution.md` |
 
 ## 16. Experiments & attribution log

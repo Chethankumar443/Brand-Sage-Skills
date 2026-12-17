@@ -9,7 +9,7 @@
 
 <p align="center">
   <a href="https://chethankumar443.github.io/sage/"><img alt="Website" src="https://img.shields.io/badge/website-chethankumar443.github.io%2Fsage-123b2c"></a>
-  <a href="https://github.com/Chethankumar443/sage/releases"><img alt="Version" src="https://img.shields.io/badge/version-2.2.0-c19a55"></a>
+  <a href="https://github.com/Chethankumar443/sage/releases"><img alt="Version" src="https://img.shields.io/badge/version-2.3.0-c19a55"></a>
   <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-123b2c"></a>
   <img alt="No scripts, no API keys" src="https://img.shields.io/badge/scripts%20%2F%20API%20keys-none-1d1c1a">
 </p>
@@ -19,12 +19,20 @@
 </p>
 
 <p align="center">
+  <a href="assets/sage-demo.mp4"><img src="assets/sage-demo-poster.png" alt="Play the 30-second Sage demo (MP4): brand profile, one five-discipline audit, evidence ledger and write-back." width="100%"></a>
+</p>
+
+<p align="center">
+  <strong><a href="assets/sage-demo.mp4">Watch the 30-second demo (MP4, 1920x1080, silent)</a></strong> — brand profile, one five-discipline audit, evidence ledger and write-back. A quick terminal replay follows below.
+</p>
+
+<p align="center">
   <img src="assets/readme-demo.gif" alt="Animated terminal replay: Sage sets up seo-geo.md from brand documents, then audits a site across SEO, AEO, GEO, AIO and SXO and writes the findings back to the profile." width="100%">
 </p>
 
 **Website** [chethankumar443.github.io/sage](https://chethankumar443.github.io/sage/) · **Install** [on this page](#install) · **Use** [on this page](#use) · **Update and uninstall** [on this page](#update-and-uninstall) · **Playbooks** [on this page](#the-13-playbooks) · **FAQ** [on this page](#faq)
 
-Author and owner: **Chethan Kumar Jagadish Ulavi** ([@Chethankumar443](https://github.com/Chethankumar443)). Repository: **https://github.com/Chethankumar443/sage**. License: MIT. Version: **2.2.0** (reviewed 2026-12-17).
+Author and owner: **Chethan Kumar Jagadish Ulavi** ([@Chethankumar443](https://github.com/Chethankumar443)). Repository: **https://github.com/Chethankumar443/sage**. License: MIT. Version: **2.3.0** (reviewed 2026-12-17).
 
 > **Repository URL:** every install, plugin and marketplace command in this README uses the repository URL `https://github.com/Chethankumar443/sage`, not the profile URL. The profile link is only the author's contact and attribution.
 
@@ -100,7 +108,7 @@ If two documents disagree (for example two founding years), Sage does not pick o
 | 12. Findings and open items | finding, dimension, severity, page or file, status, date found |
 | 13. Actions taken | append-only record: date, action, target, done by, verification, result |
 | 14. Open questions | everything still marked `TO CONFIRM` |
-| 15. Recheck schedule | Answer Presence Probe +30 days, full audit +90 days, access check +30 days, GEO rules review +90 days, experiment readout date |
+| 15. Recheck schedule | Answer Presence Probe +30 days, full audit +90 days, access check +30 days, policy refresh review across all five disciplines +90 days, experiment readout date |
 | 16. Experiments and attribution log | hypothesis, test pages, control pages, metric, baseline, change date, readout date, outcome |
 
 Sage re-reads the file after writing. It checks that the frontmatter is valid, all 16 headings exist, no `[bracket]` placeholders remain, and dates are ISO. It then shows a short summary and closes with:
@@ -299,7 +307,7 @@ Ask in plain language or invoke the skill directly. The profile is read first an
 | Migration guard | `We are moving to a new domain next month. What must not break?` |
 | Test a change | `Did that rewrite actually work? Set up a test.` |
 | Fix page experience | `Why does my landing page not convert? Check it for SXO.` |
-| Refresh the rules | `Refresh the GEO rules. Is this still current?` |
+| Refresh the rules | `Refresh the rules for SEO, AEO, GEO, AIO and SXO. Is this still current?` |
 
 Reports are saved as `seo-geo-reports/YYYY-MM-DD-<task>.md` and key results are also shown in chat. A finished audit gives you the Answer Readiness Score with the working shown, findings with evidence IDs, a blind-answer test, exact fixes and a recheck date. It also lists what was **not measured** and why.
 
@@ -357,7 +365,7 @@ cd sage && git pull
 rm -rf .agents/skills/sage
 ```
 
-Check the version in the installed `skills/sage/SKILL.md` under `metadata.version`. The current release is **2.2.0**.
+Check the version in the installed `skills/sage/SKILL.md` under `metadata.version`. The current release is **2.3.0**.
 
 ### Troubleshooting
 
@@ -397,7 +405,7 @@ Sage's hub (`skills/sage/SKILL.md`) carries the rules, routing table, evidence l
 | 9 | Buyer question set (`question-set.md`) | Building a fixed way to track AI answers | Frozen table, stable IDs, intent types, CSV, `k/n` protocol |
 | 10 | Migration guard (`change-guard.md`) | Moving domains, URLs, templates or platforms, or just relaunched | No-JS baseline, redirect and parity checks, robots diff, launch blockers |
 | 11 | Experiments and attribution (`experiments-and-attribution.md`) | Asking whether a change worked or what return AI gives | Pre-registered test, test and control pages, honest readout, attribution ladder |
-| 12 | Policy refresh (`policy-refresh.md`) | Platform rules may have changed, or review date is over 90 days old | Dated volatile-facts table, primary-source watchlist, change report |
+| 12 | Policy refresh (`policy-refresh.md`) | Platform rules for SEO, AEO, GEO, AIO or SXO may have changed, or review date is over 90 days old | Dated volatile-facts tables, primary-source watchlist, change report by discipline |
 | 13 | Worked example (`worked-example.md`) | You want to see the shape of a finished audit | Format reference only; its facts are never reused |
 
 Visit the [playbook index on the website](https://chethankumar443.github.io/sage/playbooks/) to browse them by family.
@@ -417,7 +425,7 @@ sage/
 │   ├── scripts/generate-assets.mjs  favicons, og image, manifest, README art
 │   └── public/                      static files copied into docs/
 ├── docs/                            built static site served by GitHub Pages
-├── assets/                          README wordmark, banner and demo GIF
+├── assets/                          README wordmark, banner, MP4 demo, poster and terminal GIF
 ├── brand/                           brand foundations: voice, story, positioning
 ├── AGENTS.md, CLAUDE.md             contributor instructions (read memory.md first)
 ├── memory.md                        living project memory and change log
@@ -455,7 +463,7 @@ No. It says so plainly. It explains what is controllable (access, clarity, struc
 Plugin manifests, marketplace commands and install commands need the repository: `https://github.com/Chethankumar443/sage`. The profile URL `https://github.com/Chethankumar443` is attribution only. Both are set correctly in `.claude-plugin/marketplace.json`, `.claude-plugin/plugin.json`, the site and this README.
 
 **How do I know which version I have?**
-Open the installed `skills/sage/SKILL.md` and read `metadata.version` in the frontmatter. The current release is 2.2.0; releases are listed at [github.com/Chethankumar443/sage/releases](https://github.com/Chethankumar443/sage/releases).
+Open the installed `skills/sage/SKILL.md` and read `metadata.version` in the frontmatter. The current release is 2.3.0; releases are listed at [github.com/Chethankumar443/sage/releases](https://github.com/Chethankumar443/sage/releases).
 
 ---
 

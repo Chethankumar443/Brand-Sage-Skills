@@ -96,7 +96,7 @@ If a write fails or you have no file-write tool, show the exact patch in chat
 | Keyword research | Keyword clusters table (7); actions for High-priority pages (13); new questions with IDs if any (7); gaps (14) |
 | Migration / redesign guard | Key pages (1) if URLs changed; access policy (9); visibility history (10); findings (12); actions (13); recheck dates (15) |
 | Experiment / attribution | Experiment log row (16); actions (13) if rolled out; next measurement date (15) |
-| Policy refresh | Access policy (9) if crawler/control facts changed; recheck schedule (15); note in history (10) |
+| Policy refresh | Access policy (9) if crawler/control facts changed; canonical facts (4) if entity or schema facts changed; recheck schedule (15); note in history (10) |
 | User shares new info | The relevant section + header; remove the answered item from 14 |
 
 ---
