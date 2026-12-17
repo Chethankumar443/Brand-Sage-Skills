@@ -1,6 +1,4 @@
-<p align="center">
-  <img src="assets/readme-logo.svg" alt="Sage. Be the answer. Keep the record. SEO, AEO, GEO, AIO and SXO." width="560">
-</p>
+
 
 <p align="center">
   <strong>Be the answer. Keep the record.</strong><br>
@@ -18,9 +16,6 @@
   <img src="assets/readme-banner.svg" alt="Sage: found, answered, cited, remembered, converted" width="100%">
 </p>
 
-<p align="center">
-  <img src="assets/readme-demo.gif" alt="Animated terminal replay: Sage sets up seo-geo.md from brand documents, then audits a site across SEO, AEO, GEO, AIO and SXO and writes the findings back to the profile." width="100%">
-</p>
 
 **Website** [chethankumar443.github.io/sage](https://chethankumar443.github.io/sage/) · **Install** [on this page](#install) · **Use** [on this page](#use) · **Update and uninstall** [on this page](#update-and-uninstall) · **Playbooks** [on this page](#the-13-playbooks) · **FAQ** [on this page](#faq)
 
