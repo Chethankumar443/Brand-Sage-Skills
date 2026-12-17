@@ -1,0 +1,123 @@
+# Project memory: Sage
+
+Read this file first. It is the working memory of the repository: what the project is, how it is built, what was decided, what changed, and what is still open. Update it after every change.
+
+## Identity
+
+- **Name:** Sage (short for Search, Answer, GEO Engine; also described as the SEO, AEO, GEO, AIO and SXO Agent Skill).
+- **Former name:** AI Optimization Ledger (renamed 2026-12-17 everywhere in the project; historical references in brand notes may describe the rename).
+- **Tagline:** Be the answer. Keep the record.
+- **Author and owner:** Chethan Kumar Jagadish Ulavi (GitHub Chethankumar443, email chethan.ulavi.00075@gmail.com).
+- **License:** MIT, copyright 2026 Chethan Kumar Jagadish Ulavi.
+- **Skill version:** 2.2.0, last reviewed 2026-12-17.
+- **Skill id and folder:** `sage`, `skills/sage/`.
+- **Repository:** https://github.com/Chethankumar443/sage (renamed from `ai-optimization-ledger`).
+- **Website:** https://chethankumar443.github.io/sage/ (GitHub Pages project site, base `/sage`, served from `docs/`).
+- **Profile URL:** https://github.com/Chethankumar443 (attribution only; never used in install or plugin commands).
+
+## What the product is
+
+Sage is a plain-Markdown Agent Skill for five disciplines that work as one chain:
+
+- **SEO** (Search Engine Optimization): found.
+- **AEO** (Answer Engine Optimization): answered.
+- **GEO** (Generative Engine Optimization): cited.
+- **AIO** (AI Optimization): remembered right.
+- **SXO** (Search Experience Optimization): converted.
+
+It keeps persistent brand memory in `seo-geo.md` at the user's project root, works from documents, asks only for real gaps, uses the host agent's own tools, labels evidence (Verified, Directional, Not measured), ties every finding and score point to an evidence ID, uses one Answer Readiness Score (readiness heuristic, never predicted citations), refuses manipulation, and writes changes back. No runtime scripts, no API keys, no accounts.
+
+Hosts: Antigravity, OpenCode, Claude Code, Codex, Cursor and other Agent Skills hosts. Three install routes: `npx skills` (Node 22.20+), Claude Code plugin marketplace, manual copy.
+
+## Repository map
+
+- `skills/sage/SKILL.md`: hub, rules, routing, evidence ledger, quality gate.
+- `skills/sage/references/`: 13 playbooks plus `five-disciplines.md`.
+- `skills/sage/assets/seo-geo.template.md`: profile template, schema_version 3, 16 sections.
+- `.claude-plugin/plugin.json`, `.claude-plugin/marketplace.json`: Claude Code plugin and marketplace manifests, plugin name `sage`, version 2.2.0.
+- `.agents/plugins/marketplace.json`: local plugin listing.
+- `site/`: Astro 7.5.2 + React 19.3.1 + Tailwind 4.3.5 source. `npm run build` outputs `../docs`.
+- `site/src/data/site.ts`: single source for facts, playbooks, disciplines, host paths, FAQ, install commands, version.
+- `site/src/lib/url.ts`: `href()` and `abs()` helpers using `import.meta.env.BASE_URL` (`/sage/`).
+- `site/src/lib/schema.ts`: JSON-LD graph (Person, WebSite, SoftwareApplication, WebPage, FAQPage, HowTo, ItemList, BreadcrumbList).
+- `site/src/styles/global.css`: Hallmark stamp header plus full token system and component CSS.
+- `site/src/pages/`: `index.astro`, `install.astro`, `playbooks.astro`, `404.astro`, `llms.txt.ts`, `llms-full.txt.ts`, `sitemap.xml.ts`.
+- `site/public/`: favicons, icons, `og-image.png`, `site.webmanifest`, `robots.txt`, `.nojekyll` (copied to `docs/` on build).
+- `site/scripts/generate-assets.mjs`: regenerates favicons, icons, OG image, manifest, robots, README SVG art and demo GIF.
+- `docs/`: built static site committed and served by GitHub Pages.
+- `assets/`: README wordmark, banner and terminal demo GIF.
+- `brand/`: brand foundations (context, guidelines, positioning, story, voice, rebrand brief).
+- `README.md`: full docs, prompt-first workflow, install/use/update/uninstall, FAQ.
+- `PHASE.md`: done and remaining checklist.
+- `AGENTS.md`, `CLAUDE.md`: agent instructions; read `memory.md` first and update it after every change.
+
+## Design decisions (website)
+
+- Direction: "The Ledger", custom Hallmark theme, posture light / roman-serif / chromatic-green.
+- Palette tokens in `global.css` `:root`: paper `#f2f4ec`, paper-raised, paper-deep, ink `#1d1c1a`, ink-soft, ink-faint, green `#123b2c`, green-deep, green-mid, green-soft, mint, brass `#c19a55`, brass-soft, red `#b03a2a`, line tokens. No colour literals outside `:root`.
+- Type: Newsreader Variable (display), Hanken Grotesk Variable (body), DM Mono (code and figures only).
+- No tracked-caps eyebrows, no middle-dot meta strings, no arrow-suffixed links. Margin notes are italic display in red (brass-soft on dark).
+- All prose `max-width` between 45ch and 75ch. Controls min-height 44 to 48px, nowrap, with `:active` and `:disabled`; focus-visible outline 2px var(--focus). Top-level `html, body { overflow-x: clip }`; `html.intro-active { overflow: hidden }`.
+- Intro cover: first visit per session, respects reduced motion and hashes; `.intro:not(.is-playing)` selectors for hidden states; keyframes animate stroke-dashoffset, opacity, transform only; skip button; 7s fallback.
+- Sticky header; docs TOC and playbooks rail sticky at 5.5rem with `align-items: start`.
+- Five disciplines section on home uses `.chain` grid (5 columns, 2 at <=68rem, 1 at <=40rem).
+- Plates used: hero ledger sheet with stamp, facts strip, loop, capability ledger (9 items now), readiness worksheet with React slider, playbook preview, FAQ details, limits dark band, install CTA with tabs, author note, dark footer colophon.
+
+## Build and hardening facts
+
+- Astro config: `site: 'https://chethankumar443.github.io'`, `base: '/sage'`, `trailingSlash: 'always'`, `outDir: '../docs'`.
+- Fonts are self-hosted via Fontsource; Newsreader and Hanken Latin woff2 preloaded.
+- `sloplint` command (run in `site/`): `node "C:/Users/cheth/.agents/skills/hallmark/scripts/sloplint.mjs" src --scope app --stage page`. Last result: clean (0 FAIL, 0 REFLEX, 0 WARN).
+- `sloplint` render mode needs puppeteer-core (not installed); use headless Chrome for screenshots.
+- PowerShell `Get-Content`/`Set-Content` corrupts UTF-8 non-ASCII in this environment (double-encoding and BOM). Use edit tools or Node `fs` with `utf8`. Keep JSON files BOM-free.
+- Clean-room: no third-party author names, old project names, plugin environment variables or prior product names anywhere in the skill, site, docs or public repository files. `Brand-building-skills/` is excluded from git and publishing; `.hallmark/` and `site/.astro/` are ignored too.
+
+## Current state
+
+- Skill v2.2.0 files updated with Sage naming and five disciplines; plugin manifests updated with repository URL `https://github.com/Chethankumar443/sage` and version 2.2.0; JSON validated after BOM strip; description 1021 characters.
+- Brand docs in `brand/` updated to Sage and the five-discipline chain; `rebrand-brief.md` keeps the v2.1.0 AI Optimization Ledger history with a v2.2.0 rename note.
+- Site builds cleanly into `docs/` with home, install, playbooks, 404, `llms.txt`, `llms-full.txt`, `sitemap.xml`, favicons, `og-image.png`, `site.webmanifest`, `robots.txt` and `.nojekyll`. Hallmark sloplint is clean (0 FAIL, 0 REFLEX, 0 WARN).
+- Browser QA passed with headless Chrome over CDP: no horizontal overflow at 375/390px, 1280, 1440 and 1920; intro shows on first visit, skips on Escape, and stays hidden under reduced motion; mobile menu opens cleanly; InstallTabs click and arrow keys work; readiness Load example gives 71/100, Solid with clear gaps, and Reset returns to 0 with Reset disabled; copy button switches to Copied on a real click; no-JS home still renders 12k+ characters including the first install panel.
+- Verified all built pages have canonical, OG URL, icon, manifest and OG image, parse JSON-LD, and use only `/sage/` internal links; no old slug in `docs/`.
+- GitHub repository renamed to Chethankumar443/sage via API on 2026-12-17; local remote updated to https://github.com/Chethankumar443/sage.git. Final commit/push and live verification are still pending.
+
+## Open work
+
+- Rename GitHub repo `ai-optimization-ledger` to `sage`, update git remote, push.
+- Verify GitHub Pages live URLs and JSON-LD after deployment.
+- Optionally publish release/tag v2.2.0 and confirm plugin marketplace resolves from the renamed repository.
+- Optionally create an MP4 demo if a video tool becomes available.
+
+## Change log
+
+### 2026-12-17: Renamed GitHub repository to sage
+
+- Renamed Chethankumar443/ai-optimization-ledger to Chethankumar443/sage with the GitHub API (PATCH 200, public repo) and pointed origin at https://github.com/Chethankumar443/sage.git.
+
+### 2026-12-17: Brand docs, browser QA and mobile overflow fix
+
+- Updated `brand/brand-context.md`, `brand/brand-guidelines.md`, `brand/brand-positioning.md`, `brand/brand-story.md` and `brand/brand-voice.md` from AI Optimization Ledger and three disciplines to Sage and the five-discipline chain (SEO, AEO, GEO, AIO, SXO); `brand/rebrand-brief.md` keeps the v2.1.0 history with a v2.2.0 rename note.
+- Corrected the historical 2.1.0 row in `skills/sage/references/policy-refresh.md` and added the five-disciplines note to `skills/sage/assets/seo-geo.template.md`.
+- Added `.hallmark/` and `.astro/` to `.gitignore`; removed explicit clean-room third-party names from `AGENTS.md` and `memory.md`.
+- Browser QA via Chrome DevTools Protocol found horizontal overflow on the install page at 375/390px from a long `.code-inline` command. Fixed by wrapping inline code below 40rem (`overflow-wrap: anywhere`) and made the host table scroll region focusable (`role="region"`, `tabindex="0"`); added a matching narrow-screen CSS block in `site/src/styles/global.css`. Re-verified zero overflow on all pages at 375/390px, 1280, 1440 and 1920.
+- Verified interactions: intro Escape skip and reduced-motion skip, mobile menu, InstallTabs click and arrow keys, readiness example (71/100) and reset, copy button real click, no-JS rendering, JSON-LD parsing and internal links, and built `docs/` asset inventory.
+
+### 2026-12-17: Renamed project to Sage and added five disciplines
+
+- Renamed `skills/ai-optimization-ledger/` to `skills/sage/`; skill `name: sage`, `metadata.version: 2.2.0`.
+- Rewrote `SKILL.md` description (1021 characters) to include AIO, SXO and AI optimization while keeping existing triggers.
+- Added `skills/sage/references/five-disciplines.md` and linked it from `SKILL.md` intro and routing table.
+- Updated `references/policy-refresh.md` with a 2.2.0 changelog row.
+- Renamed plugin and marketplace manifests to `sage`, version 2.2.0, repository URL `https://github.com/Chethankumar443/sage`, added AIO/SXO keywords.
+- Restored UTF-8 in skill files corrupted by PowerShell edits and stripped BOMs from JSON manifests.
+- Updated the whole Astro site to Sage and the new base `/sage/`, version 2.2.0, new repository URLs, and five-discipline copy.
+- Added a five-disciplines section on the home page, new data export and CSS; removed two soft shadows flagged by sloplint; repaired CSS mojibake.
+- Added 404 page, `llms.txt`, `llms-full.txt`, `sitemap.xml` updates, generated favicons, icons, `og-image.png`, `site.webmanifest`, `robots.txt`, `.nojekyll`.
+- Generated README assets (`assets/readme-logo.svg`, `assets/readme-banner.svg`, `assets/readme-demo.gif`) and rewrote README with prompt-first workflow and full route docs.
+- Added `AGENTS.md`, `CLAUDE.md`, `PHASE.md`, `memory.md`.
+
+### Earlier: Site rebuild started
+
+- Scaffolded Astro 7 site with "The Ledger" Hallmark direction, token system, pages and islands.
+- Added SEO/AEO/GEO basics: canonical, meta, OG/Twitter tags, JSON-LD graph, sitemap, llms files.
+- Removed unused broken shadcn files; kept Radix slider primitive for readiness check.

@@ -1,0 +1,56 @@
+---
+import { LOGO_PATH } from "@/data/logo";
+
+interface Props {
+  class?: string;
+  size?: number;
+  id?: string;
+}
+
+const { class: className = "", size = 132, id = "stamp" } = Astro.props;
+const uid = id.replace(/[^a-zA-Z0-9_-]/g, "");
+---
+
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 160 160"
+  width={size}
+  height={size}
+  class={`stamp ${className}`.trim()}
+  aria-hidden="true"
+  focusable="false"
+>
+  <defs>
+    <path id={`${uid}-top`} d="M 25 81 A 55 55 0 0 1 135 81" fill="none" />
+    <path id={`${uid}-bottom`} d="M 27 81 A 53 53 0 0 0 133 81" fill="none" />
+  </defs>
+  <circle cx="80" cy="80" r="75" fill="none" stroke="currentColor" stroke-width="2.2" />
+  <circle cx="80" cy="80" r="69" fill="none" stroke="currentColor" stroke-width="0.9" />
+  <text
+    fill="currentColor"
+    font-family="'Hanken Grotesk Variable', 'Avenir Next', sans-serif"
+    font-size="13"
+    font-weight="640"
+    letter-spacing="5"
+  >
+    <textPath href={`#${uid}-top`} startOffset="50%" text-anchor="middle">
+      SAGE
+    </textPath>
+  </text>
+  <text
+    fill="currentColor"
+    font-family="'Hanken Grotesk Variable', 'Avenir Next', sans-serif"
+    font-size="8.4"
+    font-weight="600"
+    letter-spacing="1.2"
+  >
+    <textPath href={`#${uid}-bottom`} startOffset="50%" text-anchor="middle" textLength="144" lengthAdjust="spacing">
+      BE THE ANSWER  KEEP THE RECORD
+    </textPath>
+  </text>
+  <circle cx="13.5" cy="80" r="1.8" fill="currentColor" />
+  <circle cx="146.5" cy="80" r="1.8" fill="currentColor" />
+  <g transform="translate(20.75 20.75) scale(0.079)">
+    <path d={LOGO_PATH} fill="currentColor" />
+  </g>
+</svg>

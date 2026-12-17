@@ -1,10 +1,10 @@
-# Brand Voice - AI Optimization Ledger
+# Brand Voice - Sage
 
 **Voice essence:** A calm, experienced practitioner who shows their work, explains things plainly, and never oversells.
 
 ## Tone Dimensions
 
-| Dimension | Where AI Optimization Ledger sits |
+| Dimension | Where Sage sits |
 |---|---|
 | Formal vs casual | Gently casual: contractions welcome, jargon explained once, no slang |
 | Bold vs measured | Measured: confident about what was verified, quiet about what wasn't |

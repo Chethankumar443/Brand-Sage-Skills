@@ -1,5 +1,7 @@
 # Rebrand Brief - from a loose SEO skill pack to AI Optimization Ledger
 
+> **v2.2.0 rename note (2026-12-17):** This brief is the historical record of the v2.1.0 rebrand from the loose SEO skill pack to AI Optimization Ledger. In v2.2.0 the brand was renamed **Sage** (skill id, folder, repo, plugin and plugin marketplace: `sage`; website base: `/sage/`), the former name and slug remain only as history, and the skill now covers five disciplines as one chain: SEO, AEO, GEO, AIO and SXO. Read `memory.md` for the current state.
+
 Owner and author: **Chethan Kumar Jagadish Ulavi** ([github.com/Chethankumar443](https://github.com/Chethankumar443)). Produced with the rebranding framework: diagnose, audit equity, set scope, define the new direction, plan the transition.
 
 ## 01 - Diagnosis

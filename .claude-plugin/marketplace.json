@@ -1,27 +1,30 @@
 {
-  "name": "ai-optimization-ledger",
-  "description": "AI Optimization Ledger: brand-aware SEO, AEO and GEO skill for any Agent Skills host. Plain Markdown, no scripts, no API keys.",
+  "name": "sage",
+  "description": "Sage: brand-aware SEO, AEO, GEO, AIO and SXO skill for any Agent Skills host. Plain Markdown, no scripts, no API keys.",
   "owner": {
     "name": "Chethan Kumar Jagadish Ulavi",
     "url": "https://github.com/Chethankumar443"
   },
   "plugins": [
     {
-      "name": "ai-optimization-ledger",
+      "name": "sage",
       "source": "./",
-      "description": "Brand-aware SEO, AEO and GEO skill with persistent brand memory in seo-geo.md. Learns the brand once from its own documents, then audits visibility, AI crawler access (robots.txt, rendering, llms.txt, Search Console AI controls), schema and content, finds ranking keywords, builds buyer question sets, guards migrations, tests changes honestly and writes back what changed.",
-      "version": "2.1.1",
+      "description": "Sage: brand-aware SEO, AEO, GEO, AIO and SXO skill with persistent brand memory in seo-geo.md. Learns the brand once from its own documents, then audits visibility, AI crawler access (robots.txt, rendering, llms.txt, Search Console AI controls), schema, entity facts, page experience and content, finds ranking keywords, builds buyer question sets, guards migrations, tests changes honestly and writes back what changed.",
+      "version": "2.2.0",
       "author": {
         "name": "Chethan Kumar Jagadish Ulavi",
         "url": "https://github.com/Chethankumar443"
       },
-      "homepage": "https://github.com/Chethankumar443/ai-optimization-ledger",
-      "repository": "https://github.com/Chethankumar443/ai-optimization-ledger",
+      "homepage": "https://github.com/Chethankumar443/sage",
+      "repository": "https://github.com/Chethankumar443/sage",
       "license": "MIT",
       "keywords": [
         "seo",
         "aeo",
         "geo",
+        "aio",
+        "sxo",
+        "ai-optimization",
         "answer-engine-optimization",
         "generative-engine-optimization",
         "ai-search",

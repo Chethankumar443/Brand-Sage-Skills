@@ -1,17 +1,19 @@
-# Brand Context - AI Optimization Ledger
+# Brand Context - Sage
 
 Foundation file. Every other brand document and the skill itself are written from this.
 
 ## Brand
 
-- **Name**: AI Optimization Ledger
-- **Skill id**: `ai-optimization-ledger`
+- **Name**: Sage
+- **Skill id**: `sage`
 - **Owner / author**: Chethan Kumar Jagadish Ulavi ([github.com/Chethankumar443](https://github.com/Chethankumar443))
-- **Home**: `https://github.com/Chethankumar443/ai-optimization-ledger` (planned repo)
-- **Category**: Answer-engine and AI-search visibility for brands (SEO + AEO + GEO)
-- **Description**: A brand-aware skill that turns a company's own documents into a living profile (`seo-geo.md`), then audits and improves how the brand shows up in classic search and in AI answers — and keeps a dated record of every check.
+- **Home**: `https://github.com/Chethankumar443/sage`
+- **Website**: `https://chethankumar443.github.io/sage/`
+- **Former name**: AI Optimization Ledger (renamed to Sage in v2.2.0 on 2026-12-17)
+- **Category**: Search and answer visibility for brands (SEO + AEO + GEO + AIO + SXO, one chain)
+- **Description**: A brand-aware skill that turns a company's own documents into a living profile (`seo-geo.md`), then audits and improves how the brand shows up in classic search and in AI answers across five disciplines: found (SEO), answered (AEO), cited (GEO), remembered right (AIO) and converted (SXO). It keeps a dated record of every check.
 - **Form**: One portable Agent Skill. Plain Markdown. No scripts, no API keys, no vendor lock-in.
-- **Stage**: v2.1.1 (December 2026)
+- **Stage**: v2.2.0 (December 2026)
 - **License**: MIT (c) 2026 Chethan Kumar Jagadish Ulavi
 
 ## Audience
@@ -46,5 +48,5 @@ Foundation file. Every other brand document and the skill itself are written fro
 
 ## Goals
 
-- **Primary goal**: Make AI Optimization Ledger the default skill a brand installs to run its SEO + AEO + GEO program.
+- **Primary goal**: Make Sage the default skill a brand installs to run its SEO + AEO + GEO + AIO + SXO program.
 - **Key metrics**: installs, brands onboarded (`seo-geo.md` created), audits run, fixes shipped, recheck improvements.

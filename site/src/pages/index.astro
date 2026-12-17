@@ -1,0 +1,443 @@
+---
+import BaseLayout from "@/layouts/BaseLayout.astro";
+import Stamp from "@/components/Stamp.astro";
+import InstallTabs from "@/components/InstallTabs";
+import ReadinessCheck from "@/components/ReadinessCheck";
+import {
+  site,
+  factsStrip,
+  capabilities,
+  playbooks,
+  faqs,
+  limits,
+  readinessDimensions,
+  fiveDisciplines,
+} from "@/data/site";
+import { href } from "@/lib/url";
+
+const featured = playbooks.filter((p) => p.featured);
+---
+
+<BaseLayout
+  page="home"
+  current="home"
+  title={site.meta.home.title}
+  description={site.meta.home.description}
+>
+  <!-- ── Hero ─────────────────────────────────────────────────────── -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero__grid">
+      <h1 id="hero-title" class="hero__title" data-reveal>
+        <span class="hero__line">Be the answer.</span>
+        <span class="hero__line">Keep the record.</span>
+      </h1>
+
+      <div class="hero__leadcol" data-reveal style="--reveal-delay: 140ms">
+        <p class="hero__lead">
+          A free Agent Skill for SEO, AEO, GEO, AIO and SXO.
+        </p>
+        <div class="hero__actions">
+          <a class="btn btn--primary" href={href("install/")}>Install the skill</a>
+          <a class="btn btn--line" href={href("playbooks/")}>See the 13 playbooks</a>
+        </div>
+        <p class="hero__fine">Free forever under MIT. Plain Markdown. No API keys, no account.</p>
+      </div>
+
+      <div class="hero__sheetwrap" data-reveal style="--reveal-delay: 220ms">
+        <article class="sheet" aria-label="A specimen of seo-geo.md, the living brand profile">
+          <header class="sheet__head">
+            <span class="sheet__file">seo-geo.md</span>
+            <span class="sheet__status">living profile</span>
+          </header>
+          <div class="sheet__body">
+            <dl class="sheet__fields">
+              <div>
+                <dt>brand</dt>
+                <dd>{site.name}</dd>
+              </div>
+              <div>
+                <dt>audience</dt>
+                <dd>Founders, marketers and content leads</dd>
+              </div>
+              <div>
+                <dt>canonical</dt>
+                <dd>Free, MIT, plain Markdown, zero scripts</dd>
+              </div>
+              <div>
+                <dt>voice</dt>
+                <dd>Clear, grounded, candid, unhyped</dd>
+              </div>
+              <div>
+                <dt>rule zero</dt>
+                <dd>Read this file first. Write it back last.</dd>
+              </div>
+            </dl>
+
+            <div class="sheet__entry">
+              <p class="sheet__entry-head">
+                <span class="sheet__eid">E1</span>
+                <span class="sheet__verified">Verified</span>
+                <span class="sheet__date">17 Dec 2026</span>
+              </p>
+              <p class="sheet__entry-text">
+                “The skill loads as plain Markdown, with no scripts and no API keys.”
+                <span class="sheet__source">skills/sage/SKILL.md</span>
+              </p>
+            </div>
+
+            <p class="sheet__margin">No evidence, no finding.</p>
+          </div>
+          <div class="sheet__stamp" aria-hidden="true">
+            <Stamp size={118} id="hero-stamp" />
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Facts strip ──────────────────────────────────────────────── -->
+  <aside class="facts" aria-label="The skill at a glance">
+    <div class="wrap">
+      <dl class="facts__row">
+        {
+          factsStrip.map((fact, index) => (
+            <div class="fact" data-reveal style={`--reveal-delay: ${index * 70}ms`}>
+              <dt class="fact__label">{fact.label}</dt>
+              <dd class="fact__value">{fact.value}</dd>
+              <dd class="fact__note">{fact.note}</dd>
+            </div>
+          ))
+        }
+      </dl>
+    </div>
+  </aside>
+
+  <!-- ── Five disciplines ─────────────────────────────────────────── -->
+  <section class="disciplines section-pad" id="disciplines" aria-labelledby="disciplines-title">
+    <div class="wrap">
+      <div class="disciplines__head" data-reveal>
+        <div>
+          <p class="margin-note">Five disciplines, one chain</p>
+          <h2 id="disciplines-title" class="t-section">
+            Found, answered, cited, remembered, converted.
+          </h2>
+        </div>
+        <div class="disciplines__aside">
+          <p class="t-body">
+            SEO, AEO, GEO, AIO and SXO sound alike and are sold as one thing.
+            They are five different jobs. They work as a team: skip one and the
+            chain breaks.
+          </p>
+        </div>
+      </div>
+
+      <ol class="chain" role="list">
+        {
+          fiveDisciplines.map((d, index) => (
+            <li class="chain__item" data-reveal style={`--reveal-delay: ${index * 60}ms`}>
+              <div class="chain__top">
+                <span class="chain__num" aria-hidden="true">0{index + 1}</span>
+                <span class="chain__verb">{d.verb}</span>
+              </div>
+              <h3 class="chain__name">{d.name}</h3>
+              <p class="chain__full">{d.full}</p>
+              <p class="chain__job">{d.job}</p>
+              <p class="chain__meta"><span>Signal</span> {d.signal}</p>
+              <p class="chain__meta"><span>Timeline</span> {d.timeline}</p>
+            </li>
+          ))
+        }
+      </ol>
+    </div>
+  </section>
+
+  <!-- ── The loop ─────────────────────────────────────────────────── -->
+  <section class="loop section-pad" id="how-it-works" aria-labelledby="loop-title">
+    <div class="wrap split">
+      <div class="split__intro" data-reveal>
+        <p class="margin-note">The loop</p>
+        <h2 id="loop-title" class="t-section">It reads before it writes.</h2>
+        <p class="t-body">
+          Most tools start every session from zero. Sage
+          starts from your file, and leaves it a little truer each time.
+        </p>
+      </div>
+
+      <ol class="loop__list" role="list">
+        <li class="loop__step" data-reveal>
+          <span class="loop__num" aria-hidden="true">01</span>
+          <div class="loop__content">
+            <h3 class="t-title">Learn your brand once.</h3>
+            <p>
+              Drop your site copy, notes and product pages in a project folder.
+              The agent reads what is there, asks only for real gaps, and writes
+              <code class="code-inline">seo-geo.md</code>: audience, positioning,
+              canonical facts, voice, competitors, buyer questions and history.
+              Unknowns stay marked <code class="code-inline">TO CONFIRM</code>.
+            </p>
+          </div>
+        </li>
+        <li class="loop__step" data-reveal style="--reveal-delay: 90ms">
+          <span class="loop__num" aria-hidden="true">02</span>
+          <div class="loop__content">
+            <h3 class="t-title">Act from what it knows.</h3>
+            <p>
+              Every later request reads the profile first and follows a matching
+              playbook. The agent fetches live pages with its own tools, checks
+              access, schema, content and presence, and ties every finding to an
+              evidence ID. If something could not be checked, it says so.
+            </p>
+          </div>
+        </li>
+        <li class="loop__step" data-reveal style="--reveal-delay: 180ms">
+          <span class="loop__num" aria-hidden="true">03</span>
+          <div class="loop__content">
+            <h3 class="t-title">Write back what changed.</h3>
+            <p>
+              Audits, rewrites, schema fixes, keyword maps, migrations and
+              experiments end the same way: history, findings, actions and a
+              recheck date are added to the profile. The next session starts
+              smarter than the last.
+            </p>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ── Capability ledger ────────────────────────────────────────── -->
+  <section class="capabilities section-pad" aria-labelledby="cap-title">
+    <div class="wrap split">
+      <div class="split__intro" data-reveal>
+        <p class="margin-note">What it does</p>
+        <h2 id="cap-title" class="t-section">One skill, a full program.</h2>
+        <p class="t-body">
+          Nine kinds of work a visibility consultant would charge for, each
+          with its own playbook and the same rule: show the evidence, or say it
+          was not measured.
+        </p>
+        <a class="text-link" href={href("playbooks/")}>Read the playbooks</a>
+      </div>
+
+      <div class="cap-list">
+        {
+          capabilities.map((cap, index) => (
+            <article class="cap" data-reveal style={`--reveal-delay: ${(index % 4) * 60}ms`}>
+              <div class="cap__head">
+                <h3 class="cap__title">{cap.title}</h3>
+                <p class="cap__file">{cap.files}</p>
+              </div>
+              <p class="cap__body">{cap.body}</p>
+            </article>
+          ))
+        }
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Answer Readiness Score worksheet ─────────────────────────── -->
+  <section class="readiness surface-dark section-pad" id="readiness" aria-labelledby="readiness-title">
+    <div class="wrap split">
+      <div class="split__intro" data-reveal>
+        <p class="margin-note">A score you can audit</p>
+        <h2 id="readiness-title" class="t-section">
+          The Answer Readiness Score.
+        </h2>
+        <p class="t-body t-body--dark">
+          Five dimensions, 100 points, one honest number for how ready a page is
+          to be found, understood and cited. It is a readiness heuristic, never
+          a predicted citation rate.
+        </p>
+
+        <dl class="readiness__dims">
+          {
+            readinessDimensions.map((dim) => (
+              <div>
+                <dt>{dim.name}</dt>
+                <dd>{dim.max}</dd>
+              </div>
+            ))
+          }
+        </dl>
+
+        <p class="readiness__note">
+          Only measured dimensions earn points. If Presence was not probed, the
+          score is reported out of the points that remain.
+        </p>
+      </div>
+
+      <div class="readiness__widget" data-reveal style="--reveal-delay: 140ms">
+        <ReadinessCheck client:idle />
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Playbooks preview ────────────────────────────────────────── -->
+  <section class="preview section-pad" aria-labelledby="preview-title">
+    <div class="wrap">
+      <div class="preview__head" data-reveal>
+        <div>
+          <p class="margin-note">Inside the skill</p>
+          <h2 id="preview-title" class="t-section">
+            Thirteen playbooks, loaded on demand.
+          </h2>
+        </div>
+        <div class="preview__aside">
+          <p>
+            The hub carries the hard rules. Each reference file is read in full
+            only when a task needs it, so the skill stays sharp without carrying
+            every checklist into every conversation.
+          </p>
+          <a class="text-link" href={href("playbooks/")}>See all 13 playbooks</a>
+        </div>
+      </div>
+
+      <ul class="preview__grid" role="list">
+        {
+          featured.map((p, index) => (
+            <li class="pv" data-reveal style={`--reveal-delay: ${(index % 2) * 80}ms`}>
+              <p class="pv__file">references/{p.file}</p>
+              <h3 class="pv__title">
+                <a href={`${href("playbooks/")}#${p.slug}`}>{p.title}</a>
+              </h3>
+              <p class="pv__when">{p.when}</p>
+              <p class="pv__out">
+                <span>You get</span> {p.output}
+              </p>
+            </li>
+          ))
+        }
+      </ul>
+    </div>
+  </section>
+
+  <!-- ── FAQ ──────────────────────────────────────────────────────── -->
+  <section class="faq section-pad" id="faq" aria-labelledby="faq-title">
+    <div class="wrap split">
+      <div class="split__intro" data-reveal>
+        <p class="margin-note">Straight answers</p>
+        <h2 id="faq-title" class="t-section">Questions, answered plainly.</h2>
+        <p class="t-body">
+          If something here reads like a promise, read it again. The skill is
+          careful about what it can and cannot know.
+        </p>
+        <a class="text-link" href={`${site.repo}/blob/main/README.md#faq`}>
+          More in the README
+        </a>
+      </div>
+
+      <div class="faq__list">
+        {
+          faqs.map((faq, index) => (
+            <details
+              class="qa"
+              name="faq"
+              open={index === 0}
+              data-reveal
+              style={`--reveal-delay: ${Math.min(index, 4) * 50}ms`}
+            >
+              <summary>
+                <span>{faq.question}</span>
+                <span class="qa__icon" aria-hidden="true" />
+              </summary>
+              <div class="qa__body">
+                <p>{faq.answer}</p>
+              </div>
+            </details>
+          ))
+        }
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Honest limits ────────────────────────────────────────────── -->
+  <section class="limits" aria-labelledby="limits-title">
+    <div class="wrap limits__grid">
+      <div data-reveal>
+        <p class="margin-note">Honest limits</p>
+        <h2 id="limits-title" class="t-section">What it will not do.</h2>
+        <p class="limits__aside">
+          Trust comes from the edges, not the promises. These are the edges.
+        </p>
+      </div>
+      <ul class="limits__list" role="list">
+        {
+          limits.map((limit, index) => (
+            <li data-reveal style={`--reveal-delay: ${index * 50}ms`}>
+              {limit}
+            </li>
+          ))
+        }
+      </ul>
+    </div>
+  </section>
+
+  <!-- ── Install ──────────────────────────────────────────────────── -->
+  <section class="install-cta surface-dark section-pad" id="install" aria-labelledby="install-title">
+    <div class="wrap install-cta__grid">
+      <div class="install-cta__intro" data-reveal>
+        <p class="margin-note">Install</p>
+        <h2 id="install-title" class="t-section">Start in one command.</h2>
+        <p class="t-body t-body--dark">
+          Install it for any Agent Skills host with <code class="code-inline">npx skills</code>,
+          add the managed plugin in Claude Code, or copy the folder by hand. No
+          account, no key, no configuration file.
+        </p>
+        <ul class="install-cta__points" role="list">
+          <li>Works with Claude Code, Codex, Cursor, OpenCode and Antigravity.</li>
+          <li>Keeps the brand profile in your project, not in the skill folder.</li>
+          <li>Plain Markdown you can read, edit and commit with your site.</li>
+        </ul>
+        <a class="text-link text-link--dark" href={href("install/")}>
+          Read the full install and update guide
+        </a>
+      </div>
+
+      <div class="install-cta__panel" data-reveal style="--reveal-delay: 140ms">
+        <InstallTabs client:idle />
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Author's note ────────────────────────────────────────────── -->
+  <article class="author section-pad" aria-labelledby="author-title">
+    <div class="wrap author__grid">
+      <div class="author__mark" data-reveal aria-hidden="true">
+        <Stamp size={148} id="author-stamp" />
+      </div>
+
+      <div class="author__letter" data-reveal style="--reveal-delay: 100ms">
+        <p class="margin-note">A note from the author</p>
+        <h2 id="author-title" class="t-section">
+          Search used to hand people ten links. Now it hands them one answer.
+        </h2>
+        <div class="author__prose">
+          <p>
+            Most advice about AI search is folklore: drop a magic file here,
+            break every paragraph there, repeat a phrase until a model supposedly
+            quotes you. The truth is quieter. Answer engines can only cite what
+            they can reach, understand and believe.
+          </p>
+          <p>
+            So this skill does the unglamorous work. It learns your brand from
+            your own documents, checks what is actually blocking answers, fixes
+            what you control, and keeps a dated record of what changed. When
+            something cannot be measured, it says so.
+          </p>
+          <p>
+            It is free, open source and plain Markdown because that is what a
+            record should be: yours to read, yours to edit, yours to keep.
+          </p>
+        </div>
+        <div class="author__sign">
+          <p class="author__sig">Chethan Kumar Jagadish Ulavi</p>
+          <p class="author__role">Author and maintainer, Sage</p>
+          <p class="author__links">
+            <a href={site.author.github}>GitHub</a>
+            <a href={`mailto:${site.author.email}`}>{site.author.email}</a>
+          </p>
+        </div>
+      </div>
+    </div>
+  </article>
+</BaseLayout>

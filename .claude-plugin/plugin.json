@@ -1,14 +1,14 @@
 {
-  "name": "ai-optimization-ledger",
-  "displayName": "AI Optimization Ledger",
-  "version": "2.1.1",
-  "description": "Brand-aware SEO, AEO and GEO skill with persistent brand memory in seo-geo.md. Turns brand documents into a living profile, then audits visibility, checks AI crawler access (robots.txt, rendering, llms.txt, Search Console AI controls), validates schema, rewrites content, finds ranking keywords, builds buyer question sets, guards migrations, designs honest experiments and writes answer-first briefs from it using the host agent's own tools.",
+  "name": "sage",
+  "displayName": "Sage",
+  "version": "2.2.0",
+  "description": "Sage: brand-aware SEO, AEO, GEO, AIO and SXO skill with persistent brand memory in seo-geo.md. Turns brand documents into a living profile, then audits visibility, checks AI crawler access (robots.txt, rendering, llms.txt, Search Console AI controls), validates schema, checks entity facts and page experience, rewrites content, finds ranking keywords, builds buyer question sets, guards migrations, designs honest experiments and writes answer-first briefs from it using the host agent's own tools.",
   "author": {
     "name": "Chethan Kumar Jagadish Ulavi",
     "url": "https://github.com/Chethankumar443"
   },
-  "homepage": "https://github.com/Chethankumar443/ai-optimization-ledger",
-  "repository": "https://github.com/Chethankumar443/ai-optimization-ledger",
+  "homepage": "https://github.com/Chethankumar443/sage",
+  "repository": "https://github.com/Chethankumar443/sage",
   "license": "MIT",
   "keywords": [
     "seo",
@@ -17,6 +17,10 @@
     "answer-engine-optimization",
     "generative-engine-optimization",
     "ai-search",
+    "aio",
+    "sxo",
+    "ai-optimization",
+    "search-experience-optimization",
     "ai-overviews",
     "structured-data",
     "json-ld",

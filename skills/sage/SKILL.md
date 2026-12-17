@@ -1,34 +1,37 @@
 ---
-name: ai-optimization-ledger
+name: sage
 description: >-
-  SEO, AEO (Answer Engine Optimization) and GEO (Generative Engine
-  Optimization) skill with persistent brand memory in seo-geo.md. Brand profile
-  setup/refresh from documents; visibility audit: found, understood and cited
-  in AI Overviews, AI Mode, ChatGPT, Perplexity, Claude, Copilot, Gemini,
-  search; AI crawler access (robots.txt, llms.txt, rendering, Search Console AI
-  controls); validate/generate Schema.org JSON-LD; answer-ready citable
-  rewrites; ranking keywords and topic clusters; fixed buyer question sets;
-  migration, redesign, replatform guard; change tests; answer-first content
-  briefs; GEO rule refresh when policies change. Triggers: AEO, GEO, SEO, AI
-  search visibility, AI citations, AI Overviews, ChatGPT visibility,
-  seo-geo.md, brand profile, schema, structured data, JSON-LD, E-E-A-T,
-  content brief, AI crawlers, robots.txt, llms.txt, answer engine, keyword
-  research, what keywords should we target, keyword map, topic clusters, AI
-  visibility tracking, prompt set, site migration, did it work, AI
-  attribution.
+  SEO, AEO (Answer Engine Optimization), GEO (Generative Engine Optimization),
+  AIO (AI Optimization) and SXO (Search Experience Optimization) skill with
+  persistent brand memory in seo-geo.md. Brand profile from documents;
+  visibility audit: found, answered, cited, remembered, converted in Google,
+  AI Overviews, ChatGPT, Perplexity, Claude, Copilot, Gemini; AI crawler access
+  (robots.txt, llms.txt, rendering, Search Console controls);
+  validate/generate Schema.org JSON-LD; answer-ready rewrites; ranking keywords
+  and topic clusters; buyer questions; migration/replatform guard; change
+  tests; answer-first content briefs; GEO rule refresh. Triggers: AIO, SXO,
+  AEO, GEO, SEO, AI optimization, AI search visibility, AI citations, AI
+  Overviews, ChatGPT visibility, seo-geo.md, brand profile, schema, structured
+  data, JSON-LD, E-E-A-T, content brief, AI crawlers, robots.txt, llms.txt,
+  answer engine, keyword research, keyword map, topic clusters, AI visibility
+  tracking, prompt set, site migration, did it work, AI attribution.
 license: MIT
 metadata:
-  version: "2.1.1"
+  version: "2.2.0"
   author: "Chethan Kumar Jagadish Ulavi"
   author_url: "https://github.com/Chethankumar443"
   last_reviewed: "2026-12-17"
 ---
 
-# AI Optimization Ledger
+# Sage
 
-AI Optimization Ledger helps a brand become the answer its customers are looking for, and
+Sage helps a brand become the answer its customers are looking for, and
 keeps an honest record of what was checked. It runs one loop: learn the brand
 once, act from that knowledge every time, write back what changed.
+
+Sage works across five disciplines that act as one chain: SEO (found), AEO
+(answered), GEO (cited), AIO (remembered right) and SXO (converted). Read
+`references/five-disciplines.md` for how each one is checked and scored.
 
 - **The memory** is `seo-geo.md` at the project root.
 - **The playbooks** are the files in `references/`, loaded only when a task needs them.
@@ -81,6 +84,7 @@ Never invent profile facts when the file does not exist.
 | The user wants to… | Read | Deliver |
 |---|---|---|
 | Set up, rebuild or refresh the brand profile from documents | `references/onboarding.md` + `references/seo-geo-file.md` | `seo-geo.md` written or updated, plus a short summary |
+| Work across SEO, AEO, GEO, AIO and SXO, or answer "which one do I need?" | `references/five-disciplines.md` (it calls the matching playbooks) | Five-discipline status table with evidence IDs, earliest broken link first |
 | Audit visibility (one page or the whole site) across search and AI answers | `references/visibility-audit.md` (it calls the next three as needed) | Audit report with the Answer Readiness Score, findings and prioritized fixes |
 | Check or fix AI crawler access, robots.txt, rendering, indexability, llms.txt, Search Console AI controls | `references/ai-access.md` | Access findings, exact directives or fixes, verification steps |
 | Validate, fix or generate Schema.org JSON-LD | `references/structured-data.md` | Schema report + ready JSON-LD (verified facts only) |
@@ -100,10 +104,10 @@ in this order: profile → access → content → schema → question set / pres
 probe → update profile. A migration uses `change-guard.md` on its own; an
 experiment runs after the change is live.
 
-If the request is outside AI Optimization Ledger's scope (paid ads, link buying, local
+If the request is outside Sage's scope (paid ads, link buying, local
 listing management, e-commerce feeds, hreflang, pure technical SEO unrelated
 to being found or cited), say so in one line, name the closest thing
-AI Optimization Ledger *can* do, and stop if the user does not want that. Do not pad.
+Sage *can* do, and stop if the user does not want that. Do not pad.
 
 ---
 
@@ -231,7 +235,7 @@ summary: the score table, top three moves, and one line on what was updated.
 
 ---
 
-## What AI Optimization Ledger does not do
+## What Sage does not do
 
 - It does not run scheduled checks by itself; the agent runs it when asked.
 - It does not query ChatGPT, Perplexity or Gemini's live answers without a real

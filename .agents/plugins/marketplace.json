@@ -1,8 +1,8 @@
 {
-  "name": "ai-optimization-ledger",
+  "name": "sage",
   "plugins": [
     {
-      "name": "ai-optimization-ledger",
+      "name": "sage",
       "source": {
         "source": "local",
         "path": "./"

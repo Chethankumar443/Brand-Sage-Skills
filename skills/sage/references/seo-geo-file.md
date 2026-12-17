@@ -1,6 +1,6 @@
 # The `seo-geo.md` file — structure and upkeep
 
-`seo-geo.md` is the brand's memory. Every AI Optimization Ledger task reads it first and
+`seo-geo.md` is the brand's memory. Every Sage task reads it first and
 writes back to it at the end. This file explains what goes in it, how to change
 it safely, and how to keep it sharp.
 

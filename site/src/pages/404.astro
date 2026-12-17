@@ -1,0 +1,60 @@
+---
+import BaseLayout from "@/layouts/BaseLayout.astro";
+import { site } from "@/data/site";
+import { href } from "@/lib/url";
+---
+
+<BaseLayout
+  page="notFound"
+  current="notFound"
+  path="404.html"
+  title={site.meta.notFound.title}
+  description={site.meta.notFound.description}
+  noindex
+>
+  <header class="page-hero" aria-labelledby="page-title">
+    <div class="wrap page-hero__grid">
+      <div class="page-hero__copy" data-reveal>
+        <p class="margin-note">404</p>
+        <h1 id="page-title" class="page-hero__title">
+          This page is not in the ledger.
+        </h1>
+        <p class="page-hero__lead">
+          The address may have moved, or it was never written down. Three
+          places worth opening instead.
+        </p>
+        <nav class="page-hero__routes" aria-label="Useful pages">
+          <a href={href("")}><span>01</span> Overview</a>
+          <a href={href("install/")}><span>02</span> Install and update</a>
+          <a href={href("playbooks/")}><span>03</span> The 13 playbooks</a>
+        </nav>
+      </div>
+
+      <div class="page-hero__sheet" data-reveal style="--reveal-delay: 130ms">
+        <article class="sheet sheet--compact" aria-label="Not found">
+          <header class="sheet__head">
+            <span class="sheet__file">404.md</span>
+            <span class="sheet__status">no entry found</span>
+          </header>
+          <div class="sheet__body">
+            <dl class="sheet__fields">
+              <div>
+                <dt>requested</dt>
+                <dd>An address that does not exist on this site</dd>
+              </div>
+              <div>
+                <dt>record</dt>
+                <dd>Nothing was written down for it</dd>
+              </div>
+              <div>
+                <dt>next</dt>
+                <dd>Use one of the three links beside this sheet</dd>
+              </div>
+            </dl>
+            <p class="sheet__margin">No evidence, no finding.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </header>
+</BaseLayout>

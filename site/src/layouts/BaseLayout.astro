@@ -1,0 +1,131 @@
+---
+import "@fontsource-variable/newsreader/opsz.css";
+import "@fontsource-variable/newsreader/opsz-italic.css";
+import "@fontsource-variable/hanken-grotesk/wght.css";
+import "@fontsource/dm-mono/latin-400.css";
+import "../styles/global.css";
+import newsreaderLatin from "@fontsource-variable/newsreader/files/newsreader-latin-opsz-normal.woff2?url";
+import hankenLatin from "@fontsource-variable/hanken-grotesk/files/hanken-grotesk-latin-wght-normal.woff2?url";
+import { ClientRouter } from "astro:transitions";
+import Intro from "@/components/Intro.astro";
+import Header from "@/components/Header.astro";
+import Footer from "@/components/Footer.astro";
+import { site } from "@/data/site";
+import { abs } from "@/lib/url";
+import {
+  buildGraph,
+  serializeJsonLd,
+  type PageKey,
+} from "@/lib/schema";
+
+interface Props {
+  page: PageKey;
+  title: string;
+  description: string;
+  path?: string;
+  current?: "home" | "install" | "playbooks" | "notFound";
+  noindex?: boolean;
+}
+
+const {
+  page,
+  title,
+  description,
+  path = "",
+  current,
+  noindex = false,
+} = Astro.props;
+
+const canonical = abs(path);
+const ogImage = abs("og-image.png");
+const ogImageAlt =
+  "Sage: Be the answer. Keep the record. A free, MIT-licensed Agent Skill for SEO, AEO, GEO, AIO and SXO.";
+const jsonLd = buildGraph({ page, title, description, path, noindex });
+
+const fullTitle = title; // titles in site.ts already carry the brand or page name
+---
+
+<!doctype html>
+<html lang="en" style="overflow-x: clip">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <script is:inline>
+      document.documentElement.classList.add("js");
+    </script>
+
+    <title>{fullTitle}</title>
+    <meta name="description" content={description} />
+    <meta name="author" content={site.author.name} />
+    <meta
+      name="robots"
+      content={noindex
+        ? "noindex, follow"
+        : "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"}
+    />
+    <link rel="canonical" href={canonical} />
+    <meta name="color-scheme" content="light" />
+    <meta name="theme-color" content="#123b2c" />
+    <meta name="application-name" content={site.name} />
+    <meta name="generator" content={Astro.generator} />
+
+    <link rel="icon" href={abs("favicon.ico")} sizes="48x48" />
+    <link rel="icon" href={abs("favicon.svg")} type="image/svg+xml" />
+    <link rel="apple-touch-icon" href={abs("apple-touch-icon.png")} />
+    <link rel="manifest" href={abs("site.webmanifest")} />
+
+    <link
+      rel="preload"
+      as="font"
+      type="font/woff2"
+      href={newsreaderLatin}
+      crossorigin
+    />
+    <link
+      rel="preload"
+      as="font"
+      type="font/woff2"
+      href={hankenLatin}
+      crossorigin
+    />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content={site.name} />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:title" content={fullTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:image" content={ogImage} />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content={ogImageAlt} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={fullTitle} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={ogImage} />
+    <meta name="twitter:image:alt" content={ogImageAlt} />
+
+    <script is:inline type="application/ld+json" set:html={serializeJsonLd(jsonLd)} />
+    <ClientRouter />
+    <style is:global>
+      html,
+      body {
+        overflow-x: clip;
+      }
+    </style>
+  </head>
+
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <Intro />
+    <Header current={current} />
+    <main id="main" tabindex="-1">
+      <slot />
+    </main>
+    <Footer />
+    <script>
+      import "../scripts/site";
+    </script>
+  </body>
+</html>

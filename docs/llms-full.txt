@@ -1,0 +1,337 @@
+# Sage
+Be the answer. Keep the record.
+
+URL: https://chethankumar443.github.io/sage/
+Repository: https://github.com/Chethankumar443/sage
+Author: Chethan Kumar Jagadish Ulavi (https://github.com/Chethankumar443, chethan.ulavi.00075@gmail.com)
+License: MIT, copyright 2026 Chethan Kumar Jagadish Ulavi
+Version: 2.2.0, last reviewed 17 Dec 2026
+
+## Summary
+
+Sage is a free, MIT-licensed Agent Skill for SEO (Search Engine Optimization), AEO (Answer Engine Optimization), GEO (Generative Engine Optimization), AIO (AI Optimization) and SXO (Search Experience Optimization). It turns a brand's own documents into one living Markdown profile, seo-geo.md, then audits visibility, AI crawler access, schema and content, checks entity consistency and page experience, builds keyword maps and frozen buyer question sets, guards migrations, runs honest experiments and writes back what changed using the host agent's own tools.
+
+Free, open-source Agent Skill for SEO, AEO, GEO, AIO and SXO with a persistent brand profile in seo-geo.md.
+
+## At a glance
+
+- field playbooks: 13. Loaded only when a task needs them.
+- memory file: 1. seo-geo.md, in your project root.
+- scripts or keys: 0. Plain Markdown, run by your agent.
+- free and open: MIT. Use it, modify it, share it.
+
+## How the loop works
+
+1. Learn your brand once. The agent reads your site copy, notes and product pages, asks only for real gaps, and writes seo-geo.md in the project root. Unknowns stay marked TO CONFIRM.
+2. Act from what it knows. Every later request reads the profile first, follows a matching playbook, fetches live pages with the host agent's own tools, and ties every finding to an evidence ID.
+3. Write back what changed. History, findings, actions and a recheck date are added to seo-geo.md at the end of each task.
+
+## Five disciplines
+
+SEO, AEO, GEO, AIO and SXO sound alike and are sold as one thing. They are five different jobs, and they work as one chain: found, answered, cited, remembered, converted. Skip one and the chain breaks.
+
+- SEO (Search Engine Optimization), found: Gets the page found and ranked on Google and Bing: keyword fit, crawlability and a fast, healthy site. Signal: A ranked result on Google and Bing. Timeline: Slow: months, not days. It is the foundation.
+- AEO (Answer Engine Optimization), answered: Makes the brand the answer: the answer box, People Also Ask and voice assistants. Answer each question in a short, direct paragraph. Signal: A short, direct answer lifted into the answer box. Timeline: Days to weeks once the page is indexed.
+- GEO (Generative Engine Optimization), cited: Gets the brand cited when ChatGPT, Perplexity, Gemini, Copilot, Claude or AI Overviews write the answer. Real facts, sources, clear headings, mentions on trusted sites. Signal: A citation or mention inside a generated answer. Timeline: Weeks, tracked with a fixed question set and k/n runs.
+- AIO (AI Optimization), remembered: Makes sure AI systems remember the brand right: same name, same facts, same entity everywhere, on the site, in schema and on every profile. Signal: Consistent entity facts across site, schema, profiles and third-party sources. Timeline: Ongoing: fact drift is continuous, so recheck on a schedule.
+- SXO (Search Experience Optimization), converted: Turns the click into a customer: a fast, mobile-friendly page with one clear next action, legible type and trust at the point of action. Signal: A completed task, signup, enquiry or purchase. Timeline: Fast to move, measurable from the first week.
+
+## Capabilities
+
+- Five disciplines (five-disciplines.md): Works across SEO (found), AEO (answered), GEO (cited), AIO (remembered right) and SXO (converted). Checks the chain in order and fixes the earliest broken link first.
+- Brand onboarding (onboarding.md): Reads your site copy, notes and product pages, asks only for real gaps, and writes seo-geo.md. Unknowns stay marked TO CONFIRM rather than guessed.
+- Visibility audit (visibility-audit.md): Checks raw HTML, indexability, rendering, answer fit, evidence, entity markup and presence. Every finding and every score point cites an evidence ID; unmeasured dimensions say so.
+- AI access (ai-access.md): Reads robots.txt for search, answer and training crawlers separately, then checks rendering, Search Console AI controls, llms.txt and server-log hits where they are available.
+- Structured data (structured-data.md): Validates JSON-LD field by field against the visible page, and writes schema only from facts the brand can stand behind.
+- Answer content (answer-content.md, answer-brief.md): Scores pages, rewrites them answer-first, runs a content-shape check and plans new pages with answer-first briefs.
+- Keywords and questions (keyword-research.md, question-set.md): Builds topic clusters from free sources without inventing search volume, and freezes a buyer question set with stable IDs for k/n tracking.
+- Change and experiments (change-guard.md, experiments-and-attribution.md): Guards redirects, parity and robots through a migration or relaunch, and pre-registers one change with test and control pages so the result can be read honestly.
+- Policy refresh (policy-refresh.md): Keeps crawler, schema and Search Console facts dated and tied to operator documentation, so advice does not outlive the rules it came from.
+
+## Answer Readiness Score
+
+Five dimensions, 100 points, a readiness heuristic and never a predicted citation rate. Only measured dimensions earn points; if Presence was not probed, the score is reported out of the points that remain.
+
+- Access (20 points): Indexable and canonical-clean, search and answer-engine crawlers allowed, content and JSON-LD in server HTML, healthy 200s and a valid sitemap.
+- Answer fit (25 points): Direct answer in the opening lines, question-shaped headings, self-contained passages, useful lists and tables, intent match, scannable paragraphs.
+- Evidence (20 points): First-hand proof, visible author identity and expertise, claims tied to credible sources, honest dates and trust surfaces.
+- Entity (20 points): Valid core schema, complete and live sameAs links, names that agree across profiles, canonical facts that match, a clear description on site.
+- Presence (15 points): Brand-validation and buyer questions surface or recommend the brand, the domain is cited, and third-party sources carry it. Marked not measured unless a probe actually ran.
+
+## The 13 playbooks
+
+### Set the foundation
+
+The brand profile and the rules for keeping it true.
+
+#### Brand onboarding
+
+Reference: skills/sage/references/onboarding.md
+
+Use it when: You are starting fresh, rebuilding, or refreshing seo-geo.md from the documents you already have.
+What you get: A filled seo-geo.md built from real sources, with any real gaps listed as questions.
+Example prompt: Set up my brand profile from the documents in this folder.
+
+#### The profile file
+
+Reference: skills/sage/references/seo-geo-file.md
+
+Use it when: You need to update the profile, check its schema, or know exactly what gets written back after a task.
+What you get: Updated profile sections, history, findings, actions and recheck dates.
+Example prompt: Update seo-geo.md: we changed our pricing.
+
+### Audit and fix
+
+Find what is blocking answers, then fix access, schema and content.
+
+#### Visibility audit
+
+Reference: skills/sage/references/visibility-audit.md
+
+Use it when: You want to know whether a page or a whole site is ready to be found, understood and cited in search and AI answers.
+What you get: The Answer Readiness Score, findings with evidence IDs, a blind-answer test and an answer probe.
+Example prompt: Audit example.com for AI search visibility.
+
+#### AI crawler access
+
+Reference: skills/sage/references/ai-access.md
+
+Use it when: You need to know whether search and answer-engine crawlers can fetch and read your pages, and what your Search Console controls say.
+What you get: Exact robots.txt directives, rendering checks, verification steps and an honest list of what could not be checked.
+Example prompt: Are ChatGPT and Perplexity allowed in my robots.txt?
+
+#### Structured data
+
+Reference: skills/sage/references/structured-data.md
+
+Use it when: You want your JSON-LD validated, fixed or written from verified brand facts, with no placeholders.
+What you get: A schema inventory, a field-by-field parity check against the visible page, and ready-to-ship JSON-LD.
+Example prompt: Validate the schema on my pricing page and fix it.
+
+#### Answer-ready content
+
+Reference: skills/sage/references/answer-content.md
+
+Use it when: A page needs to answer real buyer questions clearly, in a shape an answer engine can quote.
+What you get: A content scorecard, rewritten before-and-after passages and an editorial content-shape check.
+Example prompt: Rewrite this page so AI answers can quote it.
+
+#### Answer-first brief
+
+Reference: skills/sage/references/answer-brief.md
+
+Use it when: You are planning a new page, or rebuilding an existing one, and want the answer and proof settled before drafting.
+What you get: A content brief with the question, direct answer, proof needed, structure and claims to avoid.
+Example prompt: Write a content brief for 'best payroll software for restaurants'.
+
+### Find and track demand
+
+Map the topics worth owning and freeze the questions worth watching.
+
+#### Keyword research
+
+Reference: skills/sage/references/keyword-research.md
+
+Use it when: You need to decide what to target, which topics matter, and which page should own each cluster.
+What you get: A prioritized keyword map scored with a published 0 to 125 heuristic and mapped to pages. No invented search volume.
+Example prompt: Find the keywords we should target and map them to pages.
+
+#### Buyer question set
+
+Reference: skills/sage/references/question-set.md
+
+Use it when: You want a fixed, repeatable way to track whether assistants name, cite or recommend your brand.
+What you get: A frozen question table with stable IDs, intent types, a CSV export and a protocol for k/n repeats.
+Example prompt: Build the buyer questions we should track in AI assistants.
+
+### Change and measure
+
+Protect what already works, and test changes so results mean something.
+
+#### Migration guard
+
+Reference: skills/sage/references/change-guard.md
+
+Use it when: You are changing domains, URLs, templates or platforms, or you have just relaunched and need to know nothing broke.
+What you get: A no-JS baseline, redirect and parity checks, a robots diff and one prioritized list of launch blockers.
+Example prompt: We are moving to a new domain next month. What must not break?
+
+#### Experiments and attribution
+
+Reference: skills/sage/references/experiments-and-attribution.md
+
+Use it when: You changed something and want to know whether it actually worked, or what return you are getting from AI.
+What you get: A pre-registered test with test and control pages, an honest readout and an attribution ladder.
+Example prompt: Did that rewrite actually work? Set up a test.
+
+### Keep it current
+
+Refresh dated platform facts and see the shape of a finished audit.
+
+#### Policy refresh
+
+Reference: skills/sage/references/policy-refresh.md
+
+Use it when: Platform rules may have changed, or the skill's last review date is more than 90 days old.
+What you get: A dated volatile-facts table, a primary-source watchlist and a change report with sources.
+Example prompt: Refresh the GEO rules. Is this still current?
+
+#### Worked example
+
+Reference: skills/sage/references/worked-example.md
+
+Use it when: You want to see the shape of a finished audit before running your own.
+What you get: A format reference only. Its facts are never reused for another brand.
+Example prompt: Show me what a finished audit looks like.
+
+## Install, use, update and uninstall
+
+There are three routes. Use one route per agent.
+
+### Route A: npx skills (any Agent Skills host)
+
+Requires Node.js 22.20 or newer for the skills CLI.
+
+```
+npx skills add Chethankumar443/sage
+npx skills add Chethankumar443/sage --global
+Chethankumar443/sage --agent claude-code opencode --yes
+npx skills list
+npx skills update
+npx skills remove sage --yes
+```
+
+### Route B: Claude Code plugin
+
+```
+claude plugin marketplace add Chethankumar443/sage
+/plugin marketplace add Chethankumar443/sage
+claude plugin install sage@sage
+/plugin install sage@sage
+claude plugin list
+claude plugin update sage@sage
+claude plugin uninstall sage@sage
+claude plugin marketplace update sage
+```
+
+The plugin skill is namespaced as /sage:sage. One-step install (Claude Code v2.1.292 or later): claude plugin install sage --marketplace Chethankumar443/sage. Third-party marketplaces do not auto-update unless enabled under /plugin.
+
+### Route C: manual copy
+
+Clone https://github.com/Chethankumar443/sage.git, then copy skills/sage/ into your agent's skills directory. A copy in .agents/skills/sage/ works for Antigravity, OpenCode, Codex, Cursor and most Agent Skills hosts; Claude Code reads .claude/skills/sage/. Update by replacing the folder; remove by deleting it.
+
+### Host paths
+
+- Antigravity (IDE, App, CLI): project .agents/skills/sage/; global ~/.gemini/config/skills/sage/ or ~/.agents/skills/sage/
+- OpenCode: project .opencode/skills/sage/ (also reads .agents/skills/); global ~/.config/opencode/skills/sage/ or ~/.agents/skills/sage/
+- Claude Code: project .claude/skills/sage/; global ~/.claude/skills/sage/
+- Codex, Cursor and other Agent Skills hosts: project .agents/skills/sage/; global ~/.agents/skills/sage/
+
+### Everyday prompts
+
+- Set up or refresh the profile: "Set up my brand profile from the documents in this folder."
+- Review the five disciplines: "Check my site for SEO, AEO, GEO, AIO and SXO. Which link is weakest?"
+- Keep AI facts straight: "Make sure AI systems remember my brand facts correctly."
+- Fix the page experience: "Why does my landing page not convert? Check it for SXO."
+- Audit visibility: "Audit example.com for AI search visibility."
+- Check crawler access: "Are ChatGPT and Perplexity allowed in my robots.txt?"
+- Fix structured data: "Validate the schema on my pricing page and fix it."
+- Rewrite for answers: "Rewrite this page so AI answers can quote it."
+- Plan a page: "Write a content brief for 'best payroll software for restaurants'."
+- Map keywords: "Find the keywords we should target and map them to pages."
+- Track buyer questions: "Build the buyer questions we should track in AI assistants."
+- Guard a migration: "We are moving to a new domain next month. What must not break?"
+- Test a change: "Did that rewrite actually work? Set up a test."
+- Refresh the rules: "Refresh the GEO rules. Is this still current?"
+
+## Honest limits
+
+- It is a skill: instructions the agent follows, not enforced software.
+- It reports what it actually checked. Proxies are labelled as proxies, and anything unmeasurable is listed under not measured.
+- It does not execute JavaScript or collect AI answers by itself; it says what was checked and from which source.
+- It does not estimate how often buyers ask an AI a question; no assistant publishes that volume. Keyword priority uses a published heuristic, not invented search volume.
+- It cannot force any AI system to recommend you, and it will not pretend to.
+- It refuses manipulation: cloaking, hidden text, fake reviews and prompt injection aimed at models.
+
+## Frequently asked questions
+
+### Is Sage free?
+
+Yes. It is free and open source under the MIT license. There is no paid tier, no account and no API key. Your agent's own model and web-search usage is billed by whoever provides your agent.
+
+### What is the difference between SEO, AEO and GEO?
+
+SEO (Search Engine Optimization) is about being found and ranked in classic search results. AEO (Answer Engine Optimization) is about being the direct answer to a question, in featured snippets, local results and AI assistants. GEO (Generative Engine Optimization) is about being included, cited and recommended in AI-generated answers such as Google AI Overviews, AI Mode, ChatGPT, Perplexity, Claude and Copilot. They share most of their foundation, so this skill treats them as one discipline.
+
+### Which AI agents does it work with?
+
+Any host that follows the open Agent Skills format, including Claude Code, Codex, Cursor, OpenCode and Antigravity. It is plain Markdown with no runtime dependency, so it needs nothing beyond an agent that can read and write files and fetch web pages.
+
+### Does it need API keys or paid SEO tools?
+
+No. The core workflow uses only the host agent's tools: reading and writing files, fetching pages, web search and running code. If your host already has Search Console access, a browser tool or paid keyword data, the skill may use it as a sharper evidence source and says so. Third-party numbers are recorded with the tool name and date.
+
+### Can it guarantee AI citations or rankings?
+
+No, and it will not pretend to. It fixes what is controllable (crawler access, clear answer structure, evidence, entity consistency, tracking) and says plainly what is not (what any model answers). It refuses cloaking, hidden text, fake reviews and prompt injection aimed at models.
+
+### How does it measure AI visibility?
+
+It builds a frozen set of buyer questions with stable IDs and intent types (vendor selection, comparison, specific need, educational, plus separate brand-validation questions). Questions run on each engine at least three times per check date and are logged as counts (k/n) for three separate things: whether the brand is named, whether its own domain is cited, and whether it is recommended. Without a real assistant tool it uses a clearly labelled web-search proxy and never fabricates a platform score.
+
+### Does adding llms.txt help AI search visibility?
+
+Google's documentation says Google Search ignores llms.txt and similar AI text files: they neither help nor hurt Google visibility. No major AI search system has confirmed using it. The skill reports llms.txt as optional and never scores it. It can still generate a short valid one if you want the optionality for non-Google tools.
+
+### How is it different from paid AI-visibility trackers or other GEO skills?
+
+Trackers show a dashboard of mentions; they tell you the score, not what to change. Sage keeps a persistent brand file, explains the evidence behind each finding, gives exact fixes and measures changes honestly. If you use a tracker, its export can be added as a data source.
+
+### What is seo-geo.md?
+
+A plain Markdown file at your project root that acts as the brand's memory: brand snapshot, audience, positioning, canonical facts, voice, profiles, frozen buyer question set, keyword clusters, competitors, access policy, visibility history, probe log, findings, actions, open questions, recheck schedule and experiments log. You can open and edit it at any time.
+
+### Can I use it for my clients or my own website?
+
+Yes. Run it in each client's project folder with its own seo-geo.md. The MIT license lets you use, modify and share it, provided the copyright notice is kept.
+
+## Install and update questions
+
+### The skill is installed, but my agent doesn't seem to use it. What now?
+
+Start a new session in the project where you installed it, then ask a task in plain language, for example: Set up my brand profile from the documents in this folder. In Claude Code you can also check the skill appears in the slash menu, or run /reload-plugins after installing the plugin. Run npx skills list (or npx skills list --global) to confirm the CLI can see it.
+
+### npx: command not found, or the skills CLI refuses to run.
+
+The skills CLI needs Node.js 22.20 or newer, which ships with npm and npx. Install a current Node.js release, reopen your terminal, and retry. If you cannot install Node.js, use the manual copy route or the Claude Code plugin instead.
+
+### I installed it twice: as a skill and as the Claude Code plugin. Is that a problem?
+
+They load under different names, so nothing breaks, but you only need one. A standalone skill is invoked as /sage; the plugin skill is namespaced as /sage:sage. Keep whichever update path you prefer and remove the other.
+
+### What is the slash command for the Claude Code plugin?
+
+Plugin skills are namespaced by plugin name, so the command is /sage:sage. You rarely need to type it: describe the task in plain language and Claude loads the skill when it matches. With a standalone skill installed through npx skills or a manual copy, the command is /sage.
+
+### Will updating or reinstalling erase my brand profile?
+
+No. seo-geo.md lives in your project root, and reports live in seo-geo-reports/. Updates replace only the skill files. Back up the profile like any other project file; it is plain Markdown.
+
+### How do I know which version I have?
+
+Open the installed SKILL.md and read metadata.version in its frontmatter, or run npx skills list to see the installed skill. The latest release is listed on GitHub. This site documents version 2.2.0, reviewed 17 Dec 2026.
+
+### Can I install it in more than one agent on the same machine?
+
+Yes. npx skills add links the same copy into each agent you select, and one manual copy in .agents/skills/sage/ is read by Antigravity, OpenCode, Codex and most Agent Skills hosts. For Claude Code, the CLI can link its own .claude/skills/ entry to the same files.
+
+## Source repository layout
+
+- skills/sage/SKILL.md: hub with rules, routing and quality gate
+- skills/sage/references/: 13 playbooks
+- skills/sage/assets/seo-geo.template.md: starter template
+- site/: Astro source for the website
+- docs/: built static site served by GitHub Pages
+- .claude-plugin/: Claude Code plugin and marketplace manifests
+- README.md: full documentation and FAQ
+- LICENSE: MIT

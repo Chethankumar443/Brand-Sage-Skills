@@ -1,0 +1,6 @@
+# Sage: https://chethankumar443.github.io/sage/
+User-agent: *
+Allow: /
+
+Sitemap: https://chethankumar443.github.io/sage/sitemap.xml
+# Plain text for assistants: https://chethankumar443.github.io/sage/llms.txt

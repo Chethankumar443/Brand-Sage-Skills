@@ -1,20 +1,20 @@
-# Brand Positioning & Messaging - AI Optimization Ledger
+# Brand Positioning & Messaging - Sage
 
 ## Naming
 
-**Chosen name:** AI Optimization Ledger (`ai-optimization-ledger` as skill id and repo name). Tagline: **Be the answer. Keep the record.**
+**Chosen name:** Sage (`sage` as skill id and repo name). Tagline: **Be the answer. Keep the record.**
 
 Why it fits:
 - It states the category in the buyer's own words: AI optimization for search and answer engines (SEO + AEO + GEO), so it is self-explanatory in a skill listing, a search result or a repo directory.
 - "Ledger" names the differentiator: a dated, append-only record. `seo-geo.md` is the brand's ledger, every report cites an evidence ID, and every run writes back what it found and when to recheck.
 - The tagline carries the outcome ("Be the answer") while the name carries the work and the record.
-- `ai-optimization-ledger` had zero GitHub repository collisions when checked on 2026-12-17, and it works as a folder name, skill id, plugin id and Pages project name.
+- `sage` had zero GitHub repository collisions when checked on 2026-12-17, and it works as a folder name, skill id, plugin id and Pages project name.
 
 Trade-offs we accept: the name is long, and "AI optimization" is a crowded category phrase ("AIO" is also read as AI Overviews). The distinctiveness sits in "Ledger", so always pair the name with the tagline and the words buyers search for (AEO, GEO, SEO, AI search visibility) in listings and descriptions.
 
 ## 01 - Category Definition
 
-**Category:** Brand visibility in answer-driven search (SEO + AEO + GEO, one discipline).
+**Category:** Brand visibility in answer-driven search across five disciplines that work as one chain: SEO (found), AEO (answered), GEO (cited), AIO (AI Optimization, remembered right) and SXO (Search Experience Optimization, converted). Skip one and the chain breaks.
 
 We do not sell "AI SEO hacks". We define the category as *managing how a brand is found, understood and cited across search engines and AI answer engines*, starting from a durable understanding of the brand itself.
 
@@ -31,11 +31,11 @@ We do not sell "AI SEO hacks". We define the category as *managing how a brand i
 
 **Owned territory:** *the brand-memory skill for answer visibility - with a ledger.*
 
-The thing that makes AI Optimization Ledger different is not a longer checklist - it is the loop: documents → `seo-geo.md` → every action reads it, every action updates it. And the discipline behind every playbook: primary sources, evidence IDs, honest limits, no manipulation, and a dated refresh protocol for the rules themselves.
+The thing that makes Sage different is not a longer checklist - it is the loop: documents → `seo-geo.md` → every action reads it, every action updates it. And the discipline behind every playbook: primary sources, evidence IDs, honest limits, no manipulation, and a dated refresh protocol for the rules themselves.
 
 ## 04 - Positioning Statement
 
-For brands that want to be found and quoted when customers ask AI, AI Optimization Ledger is the installable skill that reads your brand once and makes every audit, rewrite, schema fix and content brief start from knowing who you are - grounded in primary sources, honest about what cannot be measured, and portable to any agent.
+For brands that want to be found and quoted when customers ask AI, Sage is the installable skill that reads your brand once and makes every audit, rewrite, schema fix and content brief start from knowing who you are - grounded in primary sources, honest about what cannot be measured, and portable to any agent.
 
 ## 05 - Proof Points
 
@@ -48,7 +48,7 @@ For brands that want to be found and quoted when customers ask AI, AI Optimizati
 - **Zero dependencies:** Markdown only; works wherever an agent can read files and fetch pages.
 - **No tricks:** refuses cloaking, hidden text, fake reviews and prompt-injection aimed at AI models.
 
-## 06 - What AI Optimization Ledger Refuses To Be
+## 06 - What Sage Refuses To Be
 
 - A ranking-guarantee machine or an "AI citation hack" pack.
 - A dashboard that shows a number it did not measure.
@@ -58,7 +58,7 @@ For brands that want to be found and quoted when customers ask AI, AI Optimizati
 
 ## 07 - One-Sentence Positioning
 
-**AI Optimization Ledger is the brand-memory skill that turns your own documents into an honest, ongoing program for being found and cited in search and AI answers - with a dated record of every check.**
+**Sage is the brand-memory skill that turns your own documents into an honest, ongoing program for being found and cited in search and AI answers - with a dated record of every check.**
 
 ---
 
@@ -70,7 +70,7 @@ For brands that want to be found and quoted when customers ask AI, AI Optimizati
 
 ## Value Proposition
 
-Give AI Optimization Ledger your brand documents once. It writes a living profile, then uses it to audit and improve how you show up in Google AI Overviews, AI Mode, ChatGPT, Perplexity, Copilot and classic search. Every recommendation is traced to an evidence ID or labelled a heuristic - and everything it changes is recorded, so progress is visible.
+Give Sage your brand documents once. It writes a living profile, then uses it to audit and improve how you show up in Google AI Overviews, AI Mode, ChatGPT, Perplexity, Copilot and classic search. Every recommendation is traced to an evidence ID or labelled a heuristic - and everything it changes is recorded, so progress is visible.
 
 ## Tagline Options
 
@@ -84,14 +84,14 @@ Give AI Optimization Ledger your brand documents once. It writes a living profil
 |---|---|---|
 | Core | Be the answer. Keep the record. | The whole product idea |
 | Value 1 | It knows your brand before you ask. | Onboarding writes `seo-geo.md` from your documents |
-| Value 2 | It fixes what stops you being quoted. | Access, answer structure, evidence, entity clarity |
+| Value 2 | It fixes what stops you being quoted. | Access, answer structure, evidence, entity clarity and page experience |
 | Value 3 | It tells the truth about what it found. | Evidence ledger, labelled proxies, no fabricated scores |
 | Value 4 | It compounds. | Write-back: history, actions, recheck dates |
 
 ## Audience-Specific Messaging
 
-- **Founder / small brand:** "Drop your brand docs in a folder. AI Optimization Ledger learns your brand and tells you exactly what to fix so AI answers can find and quote you."
-- **Marketer / content lead:** "Stop guessing which GEO tips are real. Every AI Optimization Ledger playbook comes from primary sources and ends with a concrete fix."
+- **Founder / small brand:** "Drop your brand docs in a folder. Sage learns your brand and tells you exactly what to fix so you are found, answered, cited, remembered right and converted."
+- **Marketer / content lead:** "Stop guessing which GEO tips are real. Every Sage playbook comes from primary sources and ends with a concrete fix."
 - **SEO / agency:** "A portable, repeatable workflow for AEO and GEO that runs in whatever agent you already use - with a client profile that survives every session."
 
 ## What We Never Say

@@ -10,8 +10,10 @@ updated_by: "[task that last changed this file]"
 # seo-geo.md — [Brand name] brand profile
 
 <!--
-AI Optimization Ledger template. Copy to the project root as seo-geo.md and fill from the
-brand's documents. Keep section headings exactly as written — the skill reads
+Sage template. Sage works across five disciplines as one chain: SEO
+(found), AEO (answered), GEO (cited), AIO (remembered right) and SXO
+(converted). Copy this file to the project root as seo-geo.md and fill from
+the brand's documents. Keep section headings exactly as written — the skill reads
 them by name. Never invent a fact: leave unknown values as TO CONFIRM and list
 them under "Open questions". Dates are ISO 8601 (YYYY-MM-DD).
 -->
@@ -170,7 +172,7 @@ repeats as `k/n` (e.g. 3/3). They are three different things — do not merge th
 
 ## 13. Actions taken
 
-Append-only record of what AI Optimization Ledger changed or recommended.
+Append-only record of what Sage changed or recommended.
 
 | Date | Action | Target | Done by | Verification | Result |
 |---|---|---|---|---|---|

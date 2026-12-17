@@ -1,0 +1,67 @@
+---
+import LogoMark from "@/components/LogoMark.astro";
+import { site } from "@/data/site";
+import { href } from "@/lib/url";
+
+const year = 2026;
+---
+
+<footer class="site-footer surface-dark">
+  <div class="site-footer__watermark" aria-hidden="true">
+    <LogoMark size="100%" />
+  </div>
+
+  <div class="wrap">
+    <div class="site-footer__top">
+      <div class="site-footer__brand">
+        <a class="site-footer__brandlink" href={href("")} aria-label={`${site.name}, back to overview`}>
+          <LogoMark class="site-footer__mark" size={46} />
+          <span class="site-footer__name">{site.name}</span>
+        </a>
+        <p class="site-footer__tagline">Be the answer. <em>Keep the record.</em></p>
+        <p class="site-footer__note">
+          A free, MIT-licensed Agent Skill for SEO, AEO, GEO, AIO and SXO. Plain
+          Markdown, one living brand profile, and an honest record of what was
+          checked.
+        </p>
+      </div>
+
+      <nav class="site-footer__col" aria-label="Site">
+        <h2>Site</h2>
+        <a href={href("")}>Overview</a>
+        <a href={href("install/")}>Install and update</a>
+        <a href={href("playbooks/")}>Playbooks</a>
+        <a href={href("") + "#faq"}>Questions</a>
+      </nav>
+
+      <nav class="site-footer__col" aria-label="Project">
+        <h2>Project</h2>
+        <a href={site.repo}>GitHub repository</a>
+        <a href={`${site.repo}/blob/main/README.md`}>README</a>
+        <a href={site.releases}>Releases</a>
+        <a href={`${site.repo}/blob/main/skills/sage/SKILL.md`}>SKILL.md</a>
+        <a href={site.licenseUrl}>MIT license</a>
+      </nav>
+
+      <nav class="site-footer__col" aria-label="For machines and readers">
+        <h2>Plain files</h2>
+        <a href={href("llms.txt")}>llms.txt</a>
+        <a href={href("llms-full.txt")}>llms-full.txt</a>
+        <a href={href("sitemap.xml")}>sitemap.xml</a>
+        <a href={href("robots.txt")}>robots.txt</a>
+      </nav>
+    </div>
+
+    <div class="site-footer__colophon">
+      <p>
+        <span>&copy; {year} {site.author.name}.</span>
+        <span>{site.license} licensed.</span>
+        <span>Version {site.version}, reviewed {site.lastReviewedLabel}.</span>
+      </p>
+      <p class="site-footer__type">
+        Set in Newsreader, Hanken Grotesk and DM Mono. Built with Astro. No
+        trackers, no cookies, no analytics.
+      </p>
+    </div>
+  </div>
+</footer>

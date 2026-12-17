@@ -1,19 +1,112 @@
-# AI Optimization Ledger
+# Sage
 
-> Free, open-source (MIT) Agent Skill for AEO (Answer Engine Optimization), GEO (Generative Engine Optimization) and SEO. It turns a brand's documents into one persistent Markdown profile, seo-geo.md, then audits visibility, AI crawler access, schema and content, builds keyword maps and frozen buyer question sets, guards site migrations, runs honest experiments, and writes back what changed using the host agent's own tools. No scripts, no API keys, no subscriptions.
+> Sage is a free, MIT-licensed Agent Skill for SEO (Search Engine Optimization), AEO (Answer Engine Optimization), GEO (Generative Engine Optimization), AIO (AI Optimization) and SXO (Search Experience Optimization). It turns a brand's own documents into one living Markdown profile, seo-geo.md, then audits visibility, AI crawler access, schema and content, checks entity consistency and page experience, builds keyword maps and frozen buyer question sets, guards migrations, runs honest experiments and writes back what changed using the host agent's own tools.
 
-## Core pages
+Version 2.2.0, reviewed 17 Dec 2026. License: MIT. Author: Chethan Kumar Jagadish Ulavi (https://github.com/Chethankumar443/sage).
 
-- [Overview](https://chethankumar443.github.io/ai-optimization-ledger/): what the skill does, install options, playbooks, FAQ and honest limits.
-- [GitHub repository](https://github.com/Chethankumar443/ai-optimization-ledger): source, README, skill files, releases and license.
-- [README](https://github.com/Chethankumar443/ai-optimization-ledger/blob/main/README.md): install for every host, usage examples and repository layout.
-- [Skill file](https://github.com/Chethankumar443/ai-optimization-ledger/blob/main/skills/ai-optimization-ledger/SKILL.md): the hub rules, routing table and quality gate.
-- [License](https://github.com/Chethankumar443/ai-optimization-ledger/blob/main/LICENSE): MIT (c) 2026 Chethan Kumar Jagadish Ulavi.
+## Pages
 
-## Key facts
+- [Overview](https://chethankumar443.github.io/sage/): what the skill is, how the loop works, the Answer Readiness Score and honest limits.
+- [Install and update](https://chethankumar443.github.io/sage/install/): install, use, update, uninstall and troubleshoot with npx skills, the Claude Code plugin or a manual copy.
+- [Playbooks](https://chethankumar443.github.io/sage/playbooks/): the 13 reference files, when to use each and what it returns.
 
-- Author: Chethan Kumar Jagadish Ulavi (@Chethankumar443)
-- Version: 2.1.1 (last reviewed 2026-12-17)
-- Price: free, MIT license
-- Works with: Claude Code, Codex, Cursor, OpenCode, Antigravity and other Agent Skills hosts
-- Install: `npx skills add Chethankumar443/ai-optimization-ledger`
+## Five disciplines
+
+Sage works across SEO (found), AEO (answered), GEO (cited), AIO (AI Optimization, remembered right) and SXO (Search Experience Optimization, converted). They work as one chain: skip one and the chain breaks.
+
+## Quick install
+
+```
+npx skills add Chethankumar443/sage
+claude plugin marketplace add Chethankumar443/sage
+claude plugin install sage@sage
+```
+
+Requires an agent that can read and write files and fetch web pages. No scripts, API keys, accounts or configuration files.
+
+## The 13 playbooks
+
+### Set the foundation
+
+- [Brand onboarding](https://chethankumar443.github.io/sage/playbooks/#onboarding): You are starting fresh, rebuilding, or refreshing seo-geo.md from the documents you already have. Output: A filled seo-geo.md built from real sources, with any real gaps listed as questions.
+- [The profile file](https://chethankumar443.github.io/sage/playbooks/#seo-geo-file): You need to update the profile, check its schema, or know exactly what gets written back after a task. Output: Updated profile sections, history, findings, actions and recheck dates.
+
+### Audit and fix
+
+- [Visibility audit](https://chethankumar443.github.io/sage/playbooks/#visibility-audit): You want to know whether a page or a whole site is ready to be found, understood and cited in search and AI answers. Output: The Answer Readiness Score, findings with evidence IDs, a blind-answer test and an answer probe.
+- [AI crawler access](https://chethankumar443.github.io/sage/playbooks/#ai-access): You need to know whether search and answer-engine crawlers can fetch and read your pages, and what your Search Console controls say. Output: Exact robots.txt directives, rendering checks, verification steps and an honest list of what could not be checked.
+- [Structured data](https://chethankumar443.github.io/sage/playbooks/#structured-data): You want your JSON-LD validated, fixed or written from verified brand facts, with no placeholders. Output: A schema inventory, a field-by-field parity check against the visible page, and ready-to-ship JSON-LD.
+- [Answer-ready content](https://chethankumar443.github.io/sage/playbooks/#answer-content): A page needs to answer real buyer questions clearly, in a shape an answer engine can quote. Output: A content scorecard, rewritten before-and-after passages and an editorial content-shape check.
+- [Answer-first brief](https://chethankumar443.github.io/sage/playbooks/#answer-brief): You are planning a new page, or rebuilding an existing one, and want the answer and proof settled before drafting. Output: A content brief with the question, direct answer, proof needed, structure and claims to avoid.
+
+### Find and track demand
+
+- [Keyword research](https://chethankumar443.github.io/sage/playbooks/#keyword-research): You need to decide what to target, which topics matter, and which page should own each cluster. Output: A prioritized keyword map scored with a published 0 to 125 heuristic and mapped to pages. No invented search volume.
+- [Buyer question set](https://chethankumar443.github.io/sage/playbooks/#question-set): You want a fixed, repeatable way to track whether assistants name, cite or recommend your brand. Output: A frozen question table with stable IDs, intent types, a CSV export and a protocol for k/n repeats.
+
+### Change and measure
+
+- [Migration guard](https://chethankumar443.github.io/sage/playbooks/#change-guard): You are changing domains, URLs, templates or platforms, or you have just relaunched and need to know nothing broke. Output: A no-JS baseline, redirect and parity checks, a robots diff and one prioritized list of launch blockers.
+- [Experiments and attribution](https://chethankumar443.github.io/sage/playbooks/#experiments-and-attribution): You changed something and want to know whether it actually worked, or what return you are getting from AI. Output: A pre-registered test with test and control pages, an honest readout and an attribution ladder.
+
+### Keep it current
+
+- [Policy refresh](https://chethankumar443.github.io/sage/playbooks/#policy-refresh): Platform rules may have changed, or the skill's last review date is more than 90 days old. Output: A dated volatile-facts table, a primary-source watchlist and a change report with sources.
+- [Worked example](https://chethankumar443.github.io/sage/playbooks/#worked-example): You want to see the shape of a finished audit before running your own. Output: A format reference only. Its facts are never reused for another brand.
+
+## Honest limits
+
+- It is a skill: instructions the agent follows, not enforced software.
+- It reports what it actually checked. Proxies are labelled as proxies, and anything unmeasurable is listed under not measured.
+- It does not execute JavaScript or collect AI answers by itself; it says what was checked and from which source.
+- It does not estimate how often buyers ask an AI a question; no assistant publishes that volume. Keyword priority uses a published heuristic, not invented search volume.
+- It cannot force any AI system to recommend you, and it will not pretend to.
+- It refuses manipulation: cloaking, hidden text, fake reviews and prompt injection aimed at models.
+
+## Frequently asked questions
+
+### Is Sage free?
+
+Yes. It is free and open source under the MIT license. There is no paid tier, no account and no API key. Your agent's own model and web-search usage is billed by whoever provides your agent.
+
+### What is the difference between SEO, AEO and GEO?
+
+SEO (Search Engine Optimization) is about being found and ranked in classic search results. AEO (Answer Engine Optimization) is about being the direct answer to a question, in featured snippets, local results and AI assistants. GEO (Generative Engine Optimization) is about being included, cited and recommended in AI-generated answers such as Google AI Overviews, AI Mode, ChatGPT, Perplexity, Claude and Copilot. They share most of their foundation, so this skill treats them as one discipline.
+
+### Which AI agents does it work with?
+
+Any host that follows the open Agent Skills format, including Claude Code, Codex, Cursor, OpenCode and Antigravity. It is plain Markdown with no runtime dependency, so it needs nothing beyond an agent that can read and write files and fetch web pages.
+
+### Does it need API keys or paid SEO tools?
+
+No. The core workflow uses only the host agent's tools: reading and writing files, fetching pages, web search and running code. If your host already has Search Console access, a browser tool or paid keyword data, the skill may use it as a sharper evidence source and says so. Third-party numbers are recorded with the tool name and date.
+
+### Can it guarantee AI citations or rankings?
+
+No, and it will not pretend to. It fixes what is controllable (crawler access, clear answer structure, evidence, entity consistency, tracking) and says plainly what is not (what any model answers). It refuses cloaking, hidden text, fake reviews and prompt injection aimed at models.
+
+### How does it measure AI visibility?
+
+It builds a frozen set of buyer questions with stable IDs and intent types (vendor selection, comparison, specific need, educational, plus separate brand-validation questions). Questions run on each engine at least three times per check date and are logged as counts (k/n) for three separate things: whether the brand is named, whether its own domain is cited, and whether it is recommended. Without a real assistant tool it uses a clearly labelled web-search proxy and never fabricates a platform score.
+
+### Does adding llms.txt help AI search visibility?
+
+Google's documentation says Google Search ignores llms.txt and similar AI text files: they neither help nor hurt Google visibility. No major AI search system has confirmed using it. The skill reports llms.txt as optional and never scores it. It can still generate a short valid one if you want the optionality for non-Google tools.
+
+### How is it different from paid AI-visibility trackers or other GEO skills?
+
+Trackers show a dashboard of mentions; they tell you the score, not what to change. Sage keeps a persistent brand file, explains the evidence behind each finding, gives exact fixes and measures changes honestly. If you use a tracker, its export can be added as a data source.
+
+### What is seo-geo.md?
+
+A plain Markdown file at your project root that acts as the brand's memory: brand snapshot, audience, positioning, canonical facts, voice, profiles, frozen buyer question set, keyword clusters, competitors, access policy, visibility history, probe log, findings, actions, open questions, recheck schedule and experiments log. You can open and edit it at any time.
+
+### Can I use it for my clients or my own website?
+
+Yes. Run it in each client's project folder with its own seo-geo.md. The MIT license lets you use, modify and share it, provided the copyright notice is kept.
+
+## Plain files
+
+- [Full text for assistants](https://chethankumar443.github.io/sage/llms-full.txt)
+- [Sitemap](https://chethankumar443.github.io/sage/sitemap.xml)
+- [Source repository](https://github.com/Chethankumar443/sage)

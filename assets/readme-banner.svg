@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420" role="img" aria-label="Sage: found, answered, cited, remembered, converted">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0c2a1f"/>
+      <stop offset="1" stop-color="#123b2c"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="420" rx="26" fill="url(#bg)"/>
+  <g opacity="0.12" stroke="#f2f4ec" stroke-width="1">
+    <path d="M0 70H1280M0 140H1280M0 210H1280M0 280H1280M0 350H1280"/>
+  </g>
+  <g transform="translate(68 62)">
+    <rect x="0" y="0" width="122" height="122" rx="28" fill="#f2f4ec"/>
+    <g transform="translate(-94.5 -94.5) scale(0.3)">
+      <path d="M1000 550L1000 750A50 50 0 0 1 950 800A50 50 0 0 1 900 750L900 650A50 50 0 0 0 850 600L750 600A50 50 0 0 0 700 650A50 50 0 0 0 750 700A50 50 0 0 1 800 750A50 50 0 0 1 750 800A50 50 0 0 1 700 750A50 50 0 0 0 650 700A50 50 0 0 0 600 750L600 850A50 50 0 0 0 650 900L750 900A50 50 0 0 1 800 950A50 50 0 0 1 750 1000L550 1000A50 50 0 0 1 500 950L500 750A50 50 0 0 1 550 700A50 50 0 0 0 600 650A50 50 0 0 1 650 600A50 50 0 0 0 700 550A50 50 0 0 1 750 500L950 500A50 50 0 0 1 1000 550Z" fill="#123b2c"/>
+    </g>
+  </g>
+  <text x="222" y="118" font-family="Georgia, 'Times New Roman', serif" font-size="64" fill="#f2f4ec">Sage</text>
+  <text x="224" y="160" font-family="Arial, Helvetica, sans-serif" font-size="17" letter-spacing="3" fill="#e0c48d">SEO · AEO · GEO · AIO · SXO</text>
+  <text x="68" y="272" font-family="Georgia, 'Times New Roman', serif" font-size="49" fill="#f2f4ec">Be the answer. <tspan fill="#e0c48d">Keep the record.</tspan></text>
+  <text x="70" y="316" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#cfe0d2">A free, MIT-licensed Agent Skill. One living brand profile: seo-geo.md.</text>
+  <g transform="translate(68 356)" font-family="Arial, Helvetica, sans-serif" font-size="16">
+    <rect x="0" y="-22" width="112" height="38" rx="19" fill="#c19a55"/>
+    <text x="56" y="3" text-anchor="middle" fill="#0c2a1f">Found</text>
+    <rect x="126" y="-22" width="146" height="38" rx="19" fill="none" stroke="#cfe0d2" stroke-opacity="0.5"/>
+    <text x="199" y="3" text-anchor="middle" fill="#cfe0d2">Answered</text>
+    <rect x="286" y="-22" width="112" height="38" rx="19" fill="none" stroke="#cfe0d2" stroke-opacity="0.5"/>
+    <text x="342" y="3" text-anchor="middle" fill="#cfe0d2">Cited</text>
+    <rect x="412" y="-22" width="196" height="38" rx="19" fill="none" stroke="#cfe0d2" stroke-opacity="0.5"/>
+    <text x="510" y="3" text-anchor="middle" fill="#cfe0d2">Remembered</text>
+    <rect x="622" y="-22" width="158" height="38" rx="19" fill="none" stroke="#cfe0d2" stroke-opacity="0.5"/>
+    <text x="701" y="3" text-anchor="middle" fill="#cfe0d2">Converted</text>
+  </g>
+  <g transform="translate(1038 62)" fill="none" stroke="#c19a55" opacity="0.85">
+    <circle cx="96" cy="96" r="92" stroke-width="2.4"/>
+    <circle cx="96" cy="96" r="80" stroke-width="1"/>
+    <text x="96" y="89" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="29" fill="#e0c48d" stroke="none">Sage</text>
+    <text x="96" y="116" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" letter-spacing="2" fill="#e0c48d" stroke="none">v2.2.0 · 2026</text>
+  </g>
+</svg>

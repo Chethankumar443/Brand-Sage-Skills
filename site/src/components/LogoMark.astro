@@ -1,0 +1,33 @@
+---
+import { LOGO_PATH, LOGO_VIEWBOX } from "@/data/logo";
+
+interface Props {
+  class?: string;
+  size?: number | string;
+  title?: string;
+  strokeWidth?: number;
+}
+
+const { class: className = "", size = 28, title, strokeWidth } = Astro.props;
+---
+
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox={LOGO_VIEWBOX}
+  width={size}
+  height={size}
+  class={className}
+  fill="none"
+  role={title ? "img" : undefined}
+  aria-hidden={title ? undefined : "true"}
+  aria-label={title}
+>
+  {title && <title>{title}</title>}
+  <path
+    d={LOGO_PATH}
+    fill="currentColor"
+    stroke={strokeWidth ? "currentColor" : undefined}
+    stroke-width={strokeWidth}
+    stroke-linejoin="round"
+  />
+</svg>

@@ -1,6 +1,12 @@
 # Reference material used while writing the brand foundations; not part of the skill.
 Brand-building-skills/
 
+# Local design tooling output
+.hallmark/
+
+# Astro build cache
+.astro/
+
 # Local junk
 .DS_Store
 Thumbs.db

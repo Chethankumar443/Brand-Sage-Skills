@@ -1,13 +1,14 @@
-# AI Optimization Ledger - Brand Guidelines (v2.1)
+# Sage - Brand Guidelines (v2.2)
 
-The one-page standard for anyone writing AI Optimization Ledger content or extending the skill.
+The one-page standard for anyone writing Sage content or extending the skill.
 
 ## 1. Foundation
 
-- **Name**: AI Optimization Ledger (three words, capital A, O and L). The skill id, folder and repo name are always `ai-optimization-ledger`. Never shorten the name in prose or headings; the tagline carries the "answer" idea: Be the answer. Keep the record.
-- **Skill id**: `ai-optimization-ledger` (lowercase, used in folder names and frontmatter `name`).
+- **Name**: Sage (one word, capital S). The skill id, folder and repo name are always `sage`. Formerly AI Optimization Ledger (v2.1.x). Never shorten the name in prose or headings; the tagline carries the "answer" idea: Be the answer. Keep the record.
+- **Skill id**: `sage` (lowercase, used in folder names and frontmatter `name`).
 - **Owner / author**: Chethan Kumar Jagadish Ulavi, GitHub [@Chethankumar443](https://github.com/Chethankumar443).
-- **Home**: `https://github.com/Chethankumar443/ai-optimization-ledger`.
+- **Home**: `https://github.com/Chethankumar443/sage`.
+- **Website**: `https://chethankumar443.github.io/sage/`.
 - **License**: MIT (c) 2026 Chethan Kumar Jagadish Ulavi.
 - **Mission**: Help every brand become the answer its customers are looking for - honestly, measurably, and with a record of what changed.
 - **Essence**: Be the answer. Keep the record.
@@ -31,7 +32,7 @@ The one-page standard for anyone writing AI Optimization Ledger content or exten
 ## 4. Messaging
 
 - **Core message**: Be the answer. Keep the record.
-- **Key messages**: (1) It knows your brand before you ask. (2) It fixes what stops you being quoted. (3) It tells the truth about what it found. (4) It compounds - every run updates `seo-geo.md`.
+- **Key messages**: (1) It knows your brand before you ask. (2) It covers the whole chain: SEO (found), AEO (answered), GEO (cited), AIO (remembered right) and SXO (converted). (3) It tells the truth about what it found. (4) It compounds - every run updates `seo-geo.md`.
 - **Never say**: any guaranteed ranking or citation outcome, fake precision, "AI secret index", or "just add llms.txt".
 
 ## 5. The Answer Readiness Score (one model, everywhere)
@@ -60,8 +61,9 @@ Rules: total 100. Score only what was measured; a dimension that could not be me
 - Don't copy third-party text into the skill. Facts are cited; prose is ours.
 - Don't claim the skill can force any AI system to recommend a brand.
 - Don't add emoji, exclamation marks, or hype to any brand-owned text.
-- Don't publish `Brand-building-skills/` - it is reference material, not part of AI Optimization Ledger.
+- Don't publish `Brand-building-skills/` - it is reference material, not part of Sage.
+- Don't treat the five disciplines as one thing: skip one and the chain breaks. Say which one a finding belongs to.
 
-## 8. Visual identity (proposed, not final)
+## 8. Visual identity
 
-Text-first brand. Where colour is needed in docs or pages: Ink `#111827`, Paper `#F9FAFB`, Signal `#0F766E` (used sparingly for verified marks), Muted `#6B7280`. Type: any clean system sans (Inter, Segoe UI, system-ui). Mark: the wordmark **AI Optimization Ledger** set in semibold; no icon required.
+The website follows "The Ledger" direction: porcelain celadon paper `#f2f4ec`, ink `#1d1c1a`, deep bottle green `#123b2c`, brass `#c19a55`, margin red `#b03a2a`. Type: Newsreader (display), Hanken Grotesk (body), DM Mono (code and figures only). Mark: the knot logomark from `logo.svg`, shown in `site/public/favicon.svg` and `assets/readme-logo.svg` beside the **Sage** wordmark. Documentation and diagrams stay text-first; no emoji, no tracked-caps eyebrows.

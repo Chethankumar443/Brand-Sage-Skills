@@ -1,0 +1,32 @@
+---
+interface Props {
+  command: string;
+  label?: string;
+  note?: string;
+  wrap?: boolean;
+}
+
+const { command, label, note, wrap = true } = Astro.props;
+---
+
+<div class="cmd-astro">
+  {label && <p class="cmd__label">{label}</p>}
+  <div class:list={["cmd__row", { "cmd__row--wrap": wrap }]}>
+    <pre class="cmd__code"><code>{command}</code></pre>
+    <button
+      type="button"
+      class="copy-btn copy-btn--dark"
+      data-copy={command}
+      aria-label={`Copy command: ${command}`}
+    >
+      <span class="copy-btn__icon" aria-hidden="true">
+        <svg viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="5.4" y="5.4" width="8" height="8" rx="1.4"></rect>
+          <path d="M10.6 5.4V4A1.4 1.4 0 0 0 9.2 2.6H4A1.4 1.4 0 0 0 2.6 4v5.2A1.4 1.4 0 0 0 4 10.6h1.4"></path>
+        </svg>
+      </span>
+      <span class="copy-btn__text">Copy</span>
+    </button>
+  </div>
+  {note && <p class="cmd__note">{note}</p>}
+</div>

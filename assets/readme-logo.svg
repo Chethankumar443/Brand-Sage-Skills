@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="220" viewBox="0 0 720 220" role="img" aria-label="Sage, a free SEO, AEO, GEO, AIO and SXO Agent Skill">
+  <g transform="translate(108 28)">
+    <rect x="0" y="0" width="108" height="108" rx="24" fill="#123b2c"/>
+    <g transform="translate(-83.6 -83.6) scale(0.266)">
+      <path d="M1000 550L1000 750A50 50 0 0 1 950 800A50 50 0 0 1 900 750L900 650A50 50 0 0 0 850 600L750 600A50 50 0 0 0 700 650A50 50 0 0 0 750 700A50 50 0 0 1 800 750A50 50 0 0 1 750 800A50 50 0 0 1 700 750A50 50 0 0 0 650 700A50 50 0 0 0 600 750L600 850A50 50 0 0 0 650 900L750 900A50 50 0 0 1 800 950A50 50 0 0 1 750 1000L550 1000A50 50 0 0 1 500 950L500 750A50 50 0 0 1 550 700A50 50 0 0 0 600 650A50 50 0 0 1 650 600A50 50 0 0 0 700 550A50 50 0 0 1 750 500L950 500A50 50 0 0 1 1000 550Z" fill="#f2f4ec"/>
+    </g>
+  </g>
+  <text x="240" y="106" font-family="Georgia, 'Times New Roman', serif" font-size="88" fill="#1d1c1a">Sage</text>
+  <text x="360" y="164" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="25" fill="#4d4a43">Be the answer. <tspan fill="#123b2c">Keep the record.</tspan></text>
+  <text x="360" y="202" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" letter-spacing="3" fill="#123b2c">SEO · AEO · GEO · AIO · SXO</text>
+</svg>
