@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/readme-header.svg" alt="Sage — Brand Sage Skill (Search, Answer, GEO Engine)" width="100%" />
+  <img src="assets/readme-header.svg" alt="Sage — Brand Sage Skill (Search, Answer, Generate, Engine)" width="100%" />
 </p>
 
 <p align="center">
