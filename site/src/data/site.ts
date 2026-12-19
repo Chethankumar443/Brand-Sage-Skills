@@ -23,7 +23,7 @@ export const site = {
     handle: "Chethankumar443",
     handleAt: "@Chethankumar443",
     github: "https://github.com/Chethankumar443",
-    email: "chethan.ulavi.00075@gmail.com",
+    email: "chethankumar.ulavi.00075@gmail.com",
   },
   shortDescription:
     "Free, open-source Agent Skill that helps your product get found, trusted, and ranked across search and AI, backed by a living brand profile in seo-geo.md.",
