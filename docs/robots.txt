@@ -1,6 +1,6 @@
-# Sage: https://chethankumar443.github.io/Brand-Sage-Skills/
+# Sage: https://chethankumar443.github.io/
 User-agent: *
 Allow: /
 
-Sitemap: https://chethankumar443.github.io/Brand-Sage-Skills/sitemap.xml
-# Plain text for assistants: https://chethankumar443.github.io/Brand-Sage-Skills/llms.txt
+Sitemap: https://chethankumar443.github.io/sitemap.xml
+# Plain text for assistants: https://chethankumar443.github.io/llms.txt

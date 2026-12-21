@@ -8,7 +8,7 @@ The one-page standard for anyone writing Sage content or extending the skill.
 - **Skill id**: `sage` (lowercase, used in folder names and frontmatter `name`).
 - **Owner / author**: Chethan Kumar Jagadish Ulavi, GitHub [@Chethankumar443](https://github.com/Chethankumar443).
 - **Home**: `https://github.com/Chethankumar443/Brand-Sage-Skills`.
-- **Website**: `https://chethankumar443.github.io/Brand-Sage-Skills/`.
+- **Website**: `https://chethankumar443.github.io/`.
 - **License**: MIT (c) 2026 Chethan Kumar Jagadish Ulavi.
 - **Mission**: Help every brand become the answer its customers are looking for - honestly, measurably, and with a record of what changed.
 - **Essence**: Be the answer. Keep the record.

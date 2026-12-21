@@ -1,4 +1,4 @@
-// GitHub Pages project site lives under /sage/.
+// GitHub Pages user site lives at the host root.
 // Astro exposes that base as import.meta.env.BASE_URL; every internal link
 // and every absolute URL on the site is built through these two helpers.
 const rawBase = import.meta.env.BASE_URL || "/";

@@ -87,7 +87,7 @@ export const GET: APIRoute = () => {
   lines.push("```");
   lines.push(`npx skills add ${site.repoSlug}`);
   lines.push(`npx skills add ${site.repoSlug} --global`);
-  lines.push(`${site.repoSlug} --agent claude-code opencode --yes`);
+  lines.push(`npx skills add ${site.repoSlug} --agent claude-code opencode --yes`);
   lines.push("npx skills list");
   lines.push("npx skills update");
   lines.push("npx skills remove sage --yes");

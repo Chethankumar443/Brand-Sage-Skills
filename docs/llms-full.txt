@@ -1,7 +1,7 @@
 # Sage
 Be the answer. Keep the record.
 
-URL: https://chethankumar443.github.io/Brand-Sage-Skills/
+URL: https://chethankumar443.github.io/
 Repository: https://github.com/Chethankumar443/Brand-Sage-Skills
 Author: Chethan Kumar Jagadish Ulavi (https://github.com/Chethankumar443, chethankumar.ulavi.00075@gmail.com)
 License: MIT, copyright 2026 Chethan Kumar Jagadish Ulavi
@@ -195,7 +195,7 @@ Requires Node.js 22.20 or newer for the skills CLI.
 ```
 npx skills add Chethankumar443/Brand-Sage-Skills
 npx skills add Chethankumar443/Brand-Sage-Skills --global
-Chethankumar443/Brand-Sage-Skills --agent claude-code opencode --yes
+npx skills add Chethankumar443/Brand-Sage-Skills --agent claude-code opencode --yes
 npx skills list
 npx skills update
 npx skills remove sage --yes

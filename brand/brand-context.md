@@ -8,7 +8,7 @@ Foundation file. Every other brand document and the skill itself are written fro
 - **Skill id**: `sage`
 - **Owner / author**: Chethan Kumar Jagadish Ulavi ([github.com/Chethankumar443](https://github.com/Chethankumar443))
 - **Home**: `https://github.com/Chethankumar443/Brand-Sage-Skills`
-- **Website**: `https://chethankumar443.github.io/Brand-Sage-Skills/`
+- **Website**: `https://chethankumar443.github.io/`
 - **Former name**: AI Optimization Ledger (renamed to Sage in v2.2.0 on 2026-12-17)
 - **Category**: Search and answer visibility for brands (SEO + AEO + GEO + AIO + SXO, one chain)
 - **Description**: A brand-aware skill that turns a company's own documents into a living profile (`seo-geo.md`), then audits and improves how the brand shows up in classic search and in AI answers across five disciplines: found (SEO), answered (AEO), cited (GEO), remembered right (AIO) and converted (SXO). It keeps a dated record of every check.

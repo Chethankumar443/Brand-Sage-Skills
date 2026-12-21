@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <a href="https://chethankumar443.github.io/Brand-Sage-Skills/"><img alt="Live Website" src="https://img.shields.io/badge/Website-Brand--Sage--Skills-123b2c?style=flat-square"></a>
+  <a href="https://chethankumar443.github.io/"><img alt="Live Website" src="https://img.shields.io/badge/Website-Sage-123b2c?style=flat-square"></a>
   <a href="https://github.com/Chethankumar443/Brand-Sage-Skills/releases"><img alt="Version" src="https://img.shields.io/badge/Version-2.3.0-1d5942?style=flat-square"></a>
   <a href="https://skills.sh/chethankumar443/brand-sage-skills"><img alt="skills.sh" src="https://skills.sh/b/chethankumar443/brand-sage-skills"></a>
   <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/License-MIT-123b2c?style=flat-square"></a>
@@ -17,11 +17,11 @@
 </p>
 
 <p align="center">
-  <a href="https://chethankumar443.github.io/Brand-Sage-Skills/">Website</a> ·
-  <a href="https://chethankumar443.github.io/Brand-Sage-Skills/install/">Install Guide</a> ·
-  <a href="https://chethankumar443.github.io/Brand-Sage-Skills/playbooks/">13 Playbooks</a> ·
+  <a href="https://chethankumar443.github.io/">Website</a> ·
+  <a href="https://chethankumar443.github.io/install/">Install Guide</a> ·
+  <a href="https://chethankumar443.github.io/playbooks/">13 Playbooks</a> ·
   <a href="#use">Use</a> ·
-  <a href="https://chethankumar443.github.io/Brand-Sage-Skills/install/#update">Update &amp; Uninstall</a> ·
+  <a href="https://chethankumar443.github.io/install/#update">Update &amp; Uninstall</a> ·
   <a href="#faq">FAQ</a>
 </p>
 
@@ -93,7 +93,7 @@ Full mapping: [`skills/sage/references/five-disciplines.md`](skills/sage/referen
 
 ## Install
 
-Full guide: **[chethankumar443.github.io/Brand-Sage-Skills/install/](https://chethankumar443.github.io/Brand-Sage-Skills/install/)**
+Full guide: **[chethankumar443.github.io/install/](https://chethankumar443.github.io/install/)**
 
 | Route | Best for | Requirement |
 |---|---|---|
@@ -161,7 +161,7 @@ Ask in plain language—Sage reads `seo-geo.md` first and writes back last:
 
 ## The 13 Playbooks
 
-Browse interactively at **[chethankumar443.github.io/Brand-Sage-Skills/playbooks/](https://chethankumar443.github.io/Brand-Sage-Skills/playbooks/)**:
+Browse interactively at **[chethankumar443.github.io/playbooks/](https://chethankumar443.github.io/playbooks/)**:
 
 1. `onboarding.md` — Brand onboarding
 2. `seo-geo-file.md` — Living profile rules & write-back
