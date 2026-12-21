@@ -42,4 +42,4 @@ npm run build          # writes ../docs
 node "C:/Users/cheth/.agents/skills/hallmark/scripts/sloplint.mjs" src --scope app --stage page
 ```
 
-Commit the built `docs/` together with the source changes. Deploy `docs/` to the Cloudflare Workers project `brand-sage-skills` so the canonical site at `https://brand-sage-skills.chethankumar-ulavi-00075.workers.dev/` updates. The root `Chethankumar443/Chethankumar443.github.io` repository serves the GitHub Pages mirror from its `main` branch root; after building, run `npm run deploy:pages` inside `site/` to sync `docs/` there and let GitHub Pages redeploy.
+Commit the built `docs/` together with the source changes. Pushing to `Brand-Sage-Skills` `main` auto-deploys `docs/` to the Cloudflare Workers project `brand-sage-skills`, so the canonical site at `https://brand-sage-skills.chethankumar-ulavi-00075.workers.dev/` updates. The root `Chethankumar443/Chethankumar443.github.io` repository serves the GitHub Pages mirror from its `main` branch root; after building, run `npm run deploy:pages` inside `site/` to sync `docs/` there and let GitHub Pages redeploy.
