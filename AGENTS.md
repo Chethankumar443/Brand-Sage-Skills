@@ -41,4 +41,4 @@ npm run build          # writes ../docs
 node "C:/Users/cheth/.agents/skills/hallmark/scripts/sloplint.mjs" src --scope app --stage page
 ```
 
-Commit the built `docs/` together with the source changes. The root `Chethankumar443/Chethankumar443.github.io` repository deploys the site from `docs/` through GitHub Actions.
+Commit the built `docs/` together with the source changes. The root `Chethankumar443/Chethankumar443.github.io` repository serves the site from its `main` branch root; after building, run `npm run deploy:pages` inside `site/` to sync `docs/` there and let GitHub Pages redeploy.
