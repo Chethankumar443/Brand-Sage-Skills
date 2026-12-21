@@ -10,6 +10,7 @@
 <p align="center">
   <a href="https://chethankumar443.github.io/Brand-Sage-Skills/"><img alt="Live Website" src="https://img.shields.io/badge/Website-Brand--Sage--Skills-123b2c?style=flat-square"></a>
   <a href="https://github.com/Chethankumar443/Brand-Sage-Skills/releases"><img alt="Version" src="https://img.shields.io/badge/Version-2.3.0-1d5942?style=flat-square"></a>
+  <a href="https://skills.sh/chethankumar443/brand-sage-skills"><img alt="skills.sh" src="https://skills.sh/b/chethankumar443/brand-sage-skills"></a>
   <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/License-MIT-123b2c?style=flat-square"></a>
   <img alt="Runtime: Plain Markdown" src="https://img.shields.io/badge/Runtime-Plain%20Markdown-1a1917?style=flat-square">
   <img alt="API Keys: None" src="https://img.shields.io/badge/API%20Keys-None-1a1917?style=flat-square">
@@ -22,6 +23,12 @@
   <a href="#use">Use</a> ·
   <a href="https://chethankumar443.github.io/Brand-Sage-Skills/install/#update">Update &amp; Uninstall</a> ·
   <a href="#faq">FAQ</a>
+</p>
+
+<p align="center">
+  <strong>Install with one command</strong><br>
+  <code>npx skills add Chethankumar443/Brand-Sage-Skills</code><br>
+  <sub>Add <code>--global</code> to install for every project. Listed on <a href="https://skills.sh/chethankumar443/brand-sage-skills">skills.sh</a>.</sub>
 </p>
 
 Author: **Chethan Kumar Jagadish Ulavi** ([@Chethankumar443](https://github.com/Chethankumar443)) · Repository: **https://github.com/Chethankumar443/Brand-Sage-Skills** · License: **MIT** · Version: **2.3.0**
@@ -102,6 +109,9 @@ npx skills add Chethankumar443/Brand-Sage-Skills
 
 # Or install globally across projects
 npx skills add Chethankumar443/Brand-Sage-Skills --global
+
+# Or target specific agents non-interactively
+npx skills add Chethankumar443/Brand-Sage-Skills --agent claude-code opencode --yes
 ```
 
 ### Route B: Claude Code plugin

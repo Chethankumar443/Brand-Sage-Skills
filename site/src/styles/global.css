@@ -2481,6 +2481,7 @@
     font-size: var(--text-tiny);
     color: var(--ink-soft);
     text-decoration: none;
+    white-space: nowrap;
     transition: border-color 160ms ease, color 160ms ease;
   }
 

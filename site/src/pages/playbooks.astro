@@ -16,6 +16,11 @@ const playbookBranches: TocBranchItem[] = playbookFamilies.map((family) => ({
     .filter((p) => p.family === family.name)
     .map((p) => ({ value: p.slug, label: `${p.number} ${p.title}` })),
 }));
+
+const routes = playbookFamilies.map((family, index) => ({
+  no: String(index + 1).padStart(2, "0"),
+  name: family.name,
+}));
 ---
 
 <BaseLayout
@@ -38,9 +43,9 @@ const playbookBranches: TocBranchItem[] = playbookFamilies.map((family) => ({
         </p>
         <nav class="page-hero__routes" aria-label="Playbook families on this page">
           {
-            playbookFamilies.map((family, index) => (
-              <a class="coss-btn coss-btn--outline coss-btn--sm" style="white-space: nowrap" href={`#family-${index + 1}`}>
-                <span>{String(index + 1).padStart(2, "0")}</span> {family.name}
+            routes.map((route, index) => (
+              <a class="coss-btn coss-btn--outline coss-btn--sm" href={`#family-${index + 1}`}>
+                <span>{route.no}</span> {route.name}
               </a>
             ))
           }
