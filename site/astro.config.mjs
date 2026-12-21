@@ -3,11 +3,11 @@ import { defineConfig } from 'astro/config';
 import react from '@astrojs/react';
 import tailwindcss from '@tailwindcss/vite';
 
-// GitHub Pages user site: https://chethankumar443.github.io/
+// Canonical site: https://brand-sage-skills.chethankumar-ulavi-00075.workers.dev/
 // `astro build` writes the static site straight into ../docs.
-// The root Pages repo deploys that build from GitHub Actions.
+// docs/ is deployed to Cloudflare Workers and mirrored to GitHub Pages.
 export default defineConfig({
-  site: 'https://chethankumar443.github.io',
+  site: 'https://brand-sage-skills.chethankumar-ulavi-00075.workers.dev',
   base: '/',
   trailingSlash: 'always',
   outDir: '../docs',

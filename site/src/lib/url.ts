@@ -1,10 +1,10 @@
-// GitHub Pages user site lives at the host root.
+// Canonical production site lives at the Cloudflare Workers host root.
 // Astro exposes that base as import.meta.env.BASE_URL; every internal link
 // and every absolute URL on the site is built through these two helpers.
 const rawBase = import.meta.env.BASE_URL || "/";
 const BASE = rawBase.endsWith("/") ? rawBase : `${rawBase}/`;
 
-export const SITE_ORIGIN = "https://chethankumar443.github.io";
+export const SITE_ORIGIN = "https://brand-sage-skills.chethankumar-ulavi-00075.workers.dev";
 
 export function href(path = ""): string {
   if (/^(https?:|mailto:|tel:|#)/.test(path)) return path;

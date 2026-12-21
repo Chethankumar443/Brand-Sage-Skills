@@ -6,9 +6,9 @@ Version 2.3.0, reviewed 17 Dec 2026. License: MIT. Author: Chethan Kumar Jagadis
 
 ## Pages
 
-- [Overview](https://chethankumar443.github.io/): what the skill is, how the loop works, the Answer Readiness Score and honest limits.
-- [Install and update](https://chethankumar443.github.io/install/): install, use, update, uninstall and troubleshoot with npx skills, the Claude Code plugin or a manual copy.
-- [Playbooks](https://chethankumar443.github.io/playbooks/): the 13 reference files, when to use each and what it returns.
+- [Overview](https://brand-sage-skills.chethankumar-ulavi-00075.workers.dev/): what the skill is, how the loop works, the Answer Readiness Score and honest limits.
+- [Install and update](https://brand-sage-skills.chethankumar-ulavi-00075.workers.dev/install/): install, use, update, uninstall and troubleshoot with npx skills, the Claude Code plugin or a manual copy.
+- [Playbooks](https://brand-sage-skills.chethankumar-ulavi-00075.workers.dev/playbooks/): the 13 reference files, when to use each and what it returns.
 
 ## Five disciplines
 
@@ -28,31 +28,31 @@ Requires an agent that can read and write files and fetch web pages. No scripts,
 
 ### Set the foundation
 
-- [Brand onboarding](https://chethankumar443.github.io/playbooks/#onboarding): You are starting fresh, rebuilding, or refreshing seo-geo.md from the documents you already have. Output: A filled seo-geo.md built from real sources, with any real gaps listed as questions.
-- [The profile file](https://chethankumar443.github.io/playbooks/#seo-geo-file): You need to update the profile, check its schema, or know exactly what gets written back after a task. Output: Updated profile sections, history, findings, actions and recheck dates.
+- [Brand onboarding](https://brand-sage-skills.chethankumar-ulavi-00075.workers.dev/playbooks/#onboarding): You are starting fresh, rebuilding, or refreshing seo-geo.md from the documents you already have. Output: A filled seo-geo.md built from real sources, with any real gaps listed as questions.
+- [The profile file](https://brand-sage-skills.chethankumar-ulavi-00075.workers.dev/playbooks/#seo-geo-file): You need to update the profile, check its schema, or know exactly what gets written back after a task. Output: Updated profile sections, history, findings, actions and recheck dates.
 
 ### Audit and fix
 
-- [Visibility audit](https://chethankumar443.github.io/playbooks/#visibility-audit): You want to know whether a page or a whole site is ready to be found, understood and cited in search and AI answers. Output: The Answer Readiness Score, findings with evidence IDs, a blind-answer test and an answer probe.
-- [AI crawler access](https://chethankumar443.github.io/playbooks/#ai-access): You need to know whether search and answer-engine crawlers can fetch and read your pages, and what your Search Console controls say. Output: Exact robots.txt directives, rendering checks, verification steps and an honest list of what could not be checked.
-- [Structured data](https://chethankumar443.github.io/playbooks/#structured-data): You want your JSON-LD validated, fixed or written from verified brand facts, with no placeholders. Output: A schema inventory, a field-by-field parity check against the visible page, and ready-to-ship JSON-LD.
-- [Answer-ready content](https://chethankumar443.github.io/playbooks/#answer-content): A page needs to answer real buyer questions clearly, in a shape an answer engine can quote. Output: A content scorecard, rewritten before-and-after passages and an editorial content-shape check.
-- [Answer-first brief](https://chethankumar443.github.io/playbooks/#answer-brief): You are planning a new page, or rebuilding an existing one, and want the answer and proof settled before drafting. Output: A content brief with the question, direct answer, proof needed, structure and claims to avoid.
+- [Visibility audit](https://brand-sage-skills.chethankumar-ulavi-00075.workers.dev/playbooks/#visibility-audit): You want to know whether a page or a whole site is ready to be found, understood and cited in search and AI answers. Output: The Answer Readiness Score, findings with evidence IDs, a blind-answer test and an answer probe.
+- [AI crawler access](https://brand-sage-skills.chethankumar-ulavi-00075.workers.dev/playbooks/#ai-access): You need to know whether search and answer-engine crawlers can fetch and read your pages, and what your Search Console controls say. Output: Exact robots.txt directives, rendering checks, verification steps and an honest list of what could not be checked.
+- [Structured data](https://brand-sage-skills.chethankumar-ulavi-00075.workers.dev/playbooks/#structured-data): You want your JSON-LD validated, fixed or written from verified brand facts, with no placeholders. Output: A schema inventory, a field-by-field parity check against the visible page, and ready-to-ship JSON-LD.
+- [Answer-ready content](https://brand-sage-skills.chethankumar-ulavi-00075.workers.dev/playbooks/#answer-content): A page needs to answer real buyer questions clearly, in a shape an answer engine can quote. Output: A content scorecard, rewritten before-and-after passages and an editorial content-shape check.
+- [Answer-first brief](https://brand-sage-skills.chethankumar-ulavi-00075.workers.dev/playbooks/#answer-brief): You are planning a new page, or rebuilding an existing one, and want the answer and proof settled before drafting. Output: A content brief with the question, direct answer, proof needed, structure and claims to avoid.
 
 ### Find and track demand
 
-- [Keyword research](https://chethankumar443.github.io/playbooks/#keyword-research): You need to decide what to target, which topics matter, and which page should own each cluster. Output: A prioritized keyword map scored with a published 0 to 125 heuristic and mapped to pages. No invented search volume.
-- [Buyer question set](https://chethankumar443.github.io/playbooks/#question-set): You want a fixed, repeatable way to track whether assistants name, cite or recommend your brand. Output: A frozen question table with stable IDs, intent types, a CSV export and a protocol for k/n repeats.
+- [Keyword research](https://brand-sage-skills.chethankumar-ulavi-00075.workers.dev/playbooks/#keyword-research): You need to decide what to target, which topics matter, and which page should own each cluster. Output: A prioritized keyword map scored with a published 0 to 125 heuristic and mapped to pages. No invented search volume.
+- [Buyer question set](https://brand-sage-skills.chethankumar-ulavi-00075.workers.dev/playbooks/#question-set): You want a fixed, repeatable way to track whether assistants name, cite or recommend your brand. Output: A frozen question table with stable IDs, intent types, a CSV export and a protocol for k/n repeats.
 
 ### Change and measure
 
-- [Migration guard](https://chethankumar443.github.io/playbooks/#change-guard): You are changing domains, URLs, templates or platforms, or you have just relaunched and need to know nothing broke. Output: A no-JS baseline, redirect and parity checks, a robots diff and one prioritized list of launch blockers.
-- [Experiments and attribution](https://chethankumar443.github.io/playbooks/#experiments-and-attribution): You changed something and want to know whether it actually worked, or what return you are getting from AI. Output: A pre-registered test with test and control pages, an honest readout and an attribution ladder.
+- [Migration guard](https://brand-sage-skills.chethankumar-ulavi-00075.workers.dev/playbooks/#change-guard): You are changing domains, URLs, templates or platforms, or you have just relaunched and need to know nothing broke. Output: A no-JS baseline, redirect and parity checks, a robots diff and one prioritized list of launch blockers.
+- [Experiments and attribution](https://brand-sage-skills.chethankumar-ulavi-00075.workers.dev/playbooks/#experiments-and-attribution): You changed something and want to know whether it actually worked, or what return you are getting from AI. Output: A pre-registered test with test and control pages, an honest readout and an attribution ladder.
 
 ### Keep it current
 
-- [Policy refresh](https://chethankumar443.github.io/playbooks/#policy-refresh): Platform rules for SEO, AEO, GEO, AIO or SXO may have changed, or the skill's last review date is more than 90 days old. Output: Dated volatile-facts tables for all five disciplines, a primary-source watchlist and a change report with sources.
-- [Worked example](https://chethankumar443.github.io/playbooks/#worked-example): You want to see the shape of a finished audit before running your own. Output: A format reference only. Its facts are never reused for another brand.
+- [Policy refresh](https://brand-sage-skills.chethankumar-ulavi-00075.workers.dev/playbooks/#policy-refresh): Platform rules for SEO, AEO, GEO, AIO or SXO may have changed, or the skill's last review date is more than 90 days old. Output: Dated volatile-facts tables for all five disciplines, a primary-source watchlist and a change report with sources.
+- [Worked example](https://brand-sage-skills.chethankumar-ulavi-00075.workers.dev/playbooks/#worked-example): You want to see the shape of a finished audit before running your own. Output: A format reference only. Its facts are never reused for another brand.
 
 ## Honest limits
 
@@ -107,6 +107,6 @@ Yes. Run it in each client's project folder with its own seo-geo.md. The MIT lic
 
 ## Plain files
 
-- [Full text for assistants](https://chethankumar443.github.io/llms-full.txt)
-- [Sitemap](https://chethankumar443.github.io/sitemap.xml)
+- [Full text for assistants](https://brand-sage-skills.chethankumar-ulavi-00075.workers.dev/llms-full.txt)
+- [Sitemap](https://brand-sage-skills.chethankumar-ulavi-00075.workers.dev/sitemap.xml)
 - [Source repository](https://github.com/Chethankumar443/Brand-Sage-Skills)

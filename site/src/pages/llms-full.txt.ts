@@ -146,7 +146,7 @@ export const GET: APIRoute = () => {
   lines.push("- skills/sage/references/: 13 playbooks");
   lines.push("- skills/sage/assets/seo-geo.template.md: starter template");
   lines.push("- site/: Astro source for the website");
-  lines.push("- docs/: built static site served by GitHub Pages");
+  lines.push("- docs/: built static site deployed to Cloudflare Workers");
   lines.push("- .claude-plugin/: Claude Code plugin and marketplace manifests");
   lines.push("- README.md: full documentation and FAQ");
   lines.push("- LICENSE: MIT");

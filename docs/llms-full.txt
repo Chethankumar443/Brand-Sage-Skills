@@ -1,7 +1,7 @@
 # Sage
 Be the answer. Keep the record.
 
-URL: https://chethankumar443.github.io/
+URL: https://brand-sage-skills.chethankumar-ulavi-00075.workers.dev/
 Repository: https://github.com/Chethankumar443/Brand-Sage-Skills
 Author: Chethan Kumar Jagadish Ulavi (https://github.com/Chethankumar443, chethankumar.ulavi.00075@gmail.com)
 License: MIT, copyright 2026 Chethan Kumar Jagadish Ulavi
@@ -331,7 +331,7 @@ Yes. npx skills add links the same copy into each agent you select, and one manu
 - skills/sage/references/: 13 playbooks
 - skills/sage/assets/seo-geo.template.md: starter template
 - site/: Astro source for the website
-- docs/: built static site served by GitHub Pages
+- docs/: built static site deployed to Cloudflare Workers
 - .claude-plugin/: Claude Code plugin and marketplace manifests
 - README.md: full documentation and FAQ
 - LICENSE: MIT
