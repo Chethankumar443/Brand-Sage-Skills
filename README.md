@@ -31,10 +31,13 @@
   <sub>Add <code>--global</code> to install for every project. Listed on <a href="https://skills.sh/chethankumar443/brand-sage-skills">skills.sh</a>.</sub>
 </p>
 
+<p align="center">
 Author: **Chethan Kumar Jagadish Ulavi** ([@Chethankumar443](https://github.com/Chethankumar443)) · Repository: **https://github.com/Chethankumar443/Brand-Sage-Skills** · License: **MIT** · Version: **2.3.0**
+</p>
 
+<p align="center">
 > **Repository URL:** Every install, plugin, and marketplace command uses `https://github.com/Chethankumar443/Brand-Sage-Skills`, not the profile URL.
-
+</p>
 ---
 
 ## Quick Start
